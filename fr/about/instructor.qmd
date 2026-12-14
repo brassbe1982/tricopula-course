@@ -1,0 +1,37 @@
+---
+title: "Responsable du cours"
+description: "Pr Ibrahim Niankara, professeur d'économie appliquée et d'innovation numérique, Université d'Al Ain."
+---
+
+**Le Pr Ibrahim Niankara, PhD,** est professeur d'économie appliquée et d'innovation numérique au département Finance et Banque du College of Business de l'Université d'Al Ain (campus d'Abou Dabi), aux Émirats arabes unis. Il a fondé et dirige le BRASS Digital Lab, une entreprise RegTech et SupTech au service des établissements d'enseignement supérieur accrédités des Émirats.
+
+Ses travaux empiriques portent sur l'économétrie appliquée, la finance numérique et l'inclusion financière, l'innovation ouverte, l'orientation stratégique et l'économie du développement, avec un intérêt régional pour le Golfe et l'Afrique subsaharienne. Une grande partie d'entre eux modélise conjointement plusieurs décisions de ménages ou d'entreprises. Il est l'auteur du package R TriCopula, sur lequel repose ce cours, et des articles qui l'accompagnent sur les résultats conjoints de développement durable.
+
+Il est titulaire d'un PhD en économie de l'Oklahoma State University (2011), d'un MS en économie avec une mineure en statistique (2009) et d'un BS en économie (2007). Avant l'Université d'Al Ain, il a exercé à l'University of Illinois College of Medicine at Peoria, à l'University of Houston-Downtown et à l'Université Aube Nouvelle (Burkina Faso).
+
+À l'Université d'Al Ain, il enseigne aux niveaux doctoral, master et licence, notamment l'économie avancée de la stratégie, l'économie managériale, les principes de micro- et de macroéconomie, la statistique pour la décision et la méthodologie de la recherche. Son enseignement associe une théorie rigoureuse à des méthodes de calcul appliquées sur données réelles.
+
+## Publications liées
+
+Ces études appliquées modélisent plusieurs décisions conjointement, et elles ont motivé le package :
+
+- Niankara et Traoret (2019), *International Journal of Education Economics and Development* 10(2), 148-172 : alphabétisation, participation au marché du travail et pauvreté au Burkina Faso. [doi:10.1504/IJEED.2019.098679](https://doi.org/10.1504/IJEED.2019.098679)
+- Niankara (2022), *Journal of Open Innovation* 8(1), 26 : l'offre et la demande mondiales de financement entrepreneurial. [doi:10.3390/joitmc8010026](https://doi.org/10.3390/joitmc8010026)
+- Niankara (2022), *International Journal of Finance & Economics* 27(4), 4018-4047 : transferts électroniques et inclusion financière dans la CEDEAO. [doi:10.1002/ijfe.2357](https://doi.org/10.1002/ijfe.2357)
+- Niankara, Zoungrana et Traoret (2023), *International Journal of Economic Policy in Emerging Economies* 17(3), 307-332 : énergie, eau et assainissement au Burkina Faso. [doi:10.1504/IJEPEE.2023.131037](https://doi.org/10.1504/IJEPEE.2023.131037)
+- Niankara, Zoungrana et Traoret (2024), gDigiHealth.KEE, IEEE, 1-13 : politiques et comportements de prévention de la COVID-19. [doi:10.1109/gDigiHealth.KEE62309.2024.10761690](https://doi.org/10.1109/gDigiHealth.KEE62309.2024.10761690)
+- Niankara, Rahrouh et Traoret (2025), *Human Behavior and Emerging Technologies* 2025(1), 6040068 : services financiers mobiles chez les femmes. [doi:10.1155/hbe2/6040068](https://doi.org/10.1155/hbe2/6040068)
+
+## Contact et profils
+
+| | |
+|---|---|
+| Courriel | <Ibrahim.niankara@aau.ac.ae> |
+| Site personnel | <https://brassbe1982.github.io/> |
+| ORCID | [0000-0001-7049-0859](https://orcid.org/0000-0001-7049-0859) |
+| GitHub | [brassbe1982](https://github.com/brassbe1982) |
+| Permanences | Sur rendez-vous, par courriel |
+
+## Équipe pédagogique
+
+Le responsable du cours assure toutes les séances de concepts et tous les TP. Il n'y a pas d'assistants d'enseignement.

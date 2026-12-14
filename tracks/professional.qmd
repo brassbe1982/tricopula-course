@@ -1,0 +1,42 @@
+---
+title: "Professional certificate"
+description: "The same course for analysts who track several outcomes at once, with a workplace capstone."
+---
+
+::: {.lead}
+For analysts and data scientists in banking, insurance, consulting, sustainability reporting and public agencies who must say how likely it is that several targets are met, or several risks realised, at the same time.
+:::
+
+## What you will be able to do
+
+- Model three indicators of the same unit jointly (profit, employment and emissions; income, health and environment; loss frequency, severity and duration) with the right distribution for each.
+- Compute the probability that all targets are met, or that all go wrong together, with an interval, and compare it with what treating them as independent would say.
+- Tell whether joint extremes are more likely than averages suggest (tail dependence), and choose a model that says so honestly.
+- Follow units over time: persistence, changing dependence, and the probability of leaving or staying in joint deprivation.
+- Map joint risk across regions with its uncertainty, and flag areas where it is rising.
+- Build a small reproducible tool, a Quarto report or a Shiny app, for a question from your organisation.
+
+## Format
+
+- The certificate track uses the same learning outcomes, materials and assessments.
+- Delivery: seven fortnightly blocks, or a five-day intensive followed by four online labs. The format is chosen when the course is adopted.
+- The capstone addresses a question from the participant's own organisation. Confidential data may be replaced by simulated data from the package's simulators.
+
+| | |
+|---|---|
+| Time | About 10 hours a week over 14 weeks, or the block format above |
+| Materials | The same slides, labs and assessments as the master's track |
+| Capstone | A question from your organisation; simulated data if the real data are confidential |
+| Certificate | Awarded by Al Ain University; 3 credit hours |
+| Prerequisites | Regression and basic maximum likelihood; R at a working level |
+
+## Workplace capstone examples
+
+- What share of our branches meet their profit, service and emission targets together, and how does that change with size?
+- Are joint defaults of three loan types more likely in bad years than their separate default rates suggest?
+- How likely is a region to leave joint deprivation within five years, and does the answer change with an investment scenario?
+- Which districts show rising joint risk this year, with what uncertainty, for a monitoring report?
+
+::: {.callout-cta}
+[Register interest](register.qmd){.btn .btn-primary} [Download the brochure](../brochure.qmd){.btn .btn-outline-primary}
+:::

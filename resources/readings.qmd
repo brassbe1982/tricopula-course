@@ -1,0 +1,18 @@
+---
+title: "Readings"
+description: "Core, recommended and extension readings for every week."
+---
+
+The core texts for every week are the TriCopula article for the Journal of Statistical Software (version 3.0.0), the package's vignettes and reference manual, and the package's articles on joint sustainability outcomes (drafts), with the sections given below. Entries come from the bibliographies of these articles, plus a guide to simulation studies, Heckman on state dependence and Wooldridge's textbook.
+
+Downloads: <a href="../materials/docs/Reading_list.docx" download>Reading list (Word)</a> · <a href="../materials/docs/readings.bib" download>BibTeX (readings.bib)</a>
+
+```{r}
+source("../R/site.R")
+md(paste(vapply(seq_along(course$weeks), function(n) {
+  w <- wk(n); r <- w$readings
+  paste0("## Week ", n, ". ", w$title, "\n\n**Core.** ", r$core, "\n\n**Recommended**\n\n",
+         paste0("- ", unlist(r$recommended), collapse = "\n"), "\n\n**Extension**\n\n",
+         paste0("- ", unlist(r$extension), collapse = "\n"), "\n")
+}, ""), collapse = "\n"))
+```

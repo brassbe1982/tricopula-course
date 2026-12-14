@@ -1,0 +1,518 @@
+# Course data: the only file to edit for weekly content, dates and release.
+# Generated from 08_Course materials by tools/build_data.R; edit here or re-run that script.
+# 'model' is the block of the course ladder; 'monograph' holds the sources of the week.
+title: 'Joint Outcomes with Copula Regression in R: Trivariate Distributional Models
+  for Cross-sections, Panels and Maps'
+short: Joint Outcomes with Copula Regression in R
+subtitle: A master's and doctoral course built on the TriCopula R package
+leader: Prof. Ibrahim Niankara
+lab: BRASS Digital Lab
+package: TriCopula 3.0.0
+start_date: null
+release_through: 14
+weeks:
+  - week: 1
+    title: 'Orientation: joint outcomes, margins and copulas, the model ladder and
+      labels'
+    model: Foundations
+    monograph: JSS article §1-2; vignette TriCopula
+    functions: tc_families, tc_spec, tc_simulate, tc_data, tc_outcome, tc_data_report
+    due: Lab 1; quiz 1
+    deck: D01_orient_Joint_outcomes_and_the_model_ladder
+    lab: Lab01_orient
+    objectives:
+      - Explain why three outcomes of the same unit need a joint model, and what separate
+        regressions cannot deliver (Explain)
+      - 'Describe the structure of a TriCopula model: three margins with their own
+        predictors, joined by a copula (Describe)'
+      - Classify every reported number as est, sim, truth, MC or diag, and justify
+        the label (Classify)
+      - Locate each week of the course on the ladder cross-section → panel → map (Locate)
+      - Install TriCopula 3.0.0, load tc_regions and compute a joint exceedance frequency
+        (Apply)
+    readings:
+      core: JSS article §1-2; vignette TriCopula; Abe Sklar (1959). Fonctions de Répartition
+        à n Dimensions et Leurs Marges. _Publications de l'Institut de Statistique
+        de l'Université de Paris_ 8, 229–231.; Roger B. Nelsen (2006). An Introduction
+        to Copulas. _Springer-Verlag_. doi:10.1007/0-387-28678-0
+      recommended:
+        - Harry Joe (1997). Multivariate Models and Dependence Concepts. _Chapman
+          & Hall_.
+        - Giampiero Marra and Rosalba Radice (2017). Bivariate Copula Additive Models
+          for Location, Scale and Shape. _Computational Statistics & Data Analysis_
+          112, 99–113. doi:10.1016/j.csda.2017.03.004
+      extension:
+        - 'Kate Raworth (2017). A Doughnut for the Anthropocene: humanity''s compass
+          in the 21st century. _The Lancet Planetary Health_ 1, e48–e49. doi:10.1016/S2542-5196(17)30028-1'
+        - 'OECD, European Union and Joint Research Centre – European Commission (2008).
+          Handbook on Constructing Composite Indicators: Methodology and User Guide.
+          _OECD Publishing_. doi:10.1787/9789264043466-en'
+  - week: 2
+    title: 'Margins: distributional regression and PIT checks'
+    model: Foundations
+    monograph: JSS article §2; vignette sustainability-core
+    functions: tricopula, tc_check_support, tc_pit, tc_pit_tests, tc_margin_sensitivity
+    due: Lab 2; quiz 2
+    deck: D02_marg_Margins_and_distributional_regression
+    lab: Lab02_marg
+    objectives:
+      - Match each outcome to families that respect its support (real line, positive,
+        unit interval) (Match)
+      - Specify predictors for the location, scale and shape of a margin, and choose
+        a link (Specify)
+      - Fit three margins inside tricopula() and read their coefficient tables (Apply)
+      - Evaluate a margin from its probability integral transforms with tc_pit() and
+        tc_pit_tests() (Evaluate)
+      - Compare alternative families with tc_margin_sensitivity() and say what the
+        ranking does and does not show (Compare)
+    readings:
+      core: 'JSS article §2; vignette sustainability-core; Robert A. Rigby and D.
+        Mikis Stasinopoulos (2005). Generalized Additive Models for Location, Scale
+        and Shape. _Journal of the Royal Statistical Society C_ 54, 507–554. doi:10.1111/j.1467-9876.2005.00510.x;
+        Nadja Klein and Thomas Kneib (2016). Simultaneous Inference in Structured
+        Additive Conditional Copula Regression Models: A Unifying Bayesian Approach.
+        _Statistics and Computing_ 26, 841–860. doi:10.1007/s11222-015-9573-6'
+      recommended:
+        - Christian Kleiber and Samuel Kotz (2003). Statistical Size Distributions
+          in Economics and Actuarial Sciences. _John Wiley & Sons_. doi:10.1002/0471457175
+        - 'Camilo Dagum (1977). A New Model of Personal Income Distribution: Specification
+          and Estimation. _Économie Appliquée_ 30, 413–437. doi:10.3406/ecoap.1977.4213'
+        - S. K. Singh and G. S. Maddala (1976). A Function for Size Distribution of
+          Incomes. _Econometrica_ 44, 963–970. doi:10.2307/1911538
+      extension:
+        - 'Thomas W. Yee (2015). Vector Generalized Linear and Additive Models: With
+          an Implementation in R. _Springer-Verlag_. doi:10.1007/978-1-4939-2818-7'
+        - Stuart Coles (2001). An Introduction to Statistical Modeling of Extreme
+          Values. _Springer-Verlag_. doi:10.1007/978-1-4471-3675-0
+  - week: 3
+    title: 'Copulas I: Gaussian and Student-t, rank and tail dependence'
+    model: Foundations
+    monograph: JSS article §2.2, §5.2
+    functions: tc_rcopula, tc_tau, tc_rho_s, tc_taildep, tc_dependence, tc_lrtest
+    due: Lab 3; quiz 3
+    deck: D03_cop1_Gaussian_and_Student-t_copulas
+    lab: Lab03_cop1
+    objectives:
+      - Explain Sklar's theorem and why a copula separates the margins from the dependence
+        (Explain)
+      - Compute Kendall's τ and Spearman's ρₛ of the Gaussian and Student-t copulas
+        from their parameters (Compute)
+      - Show that Pearson's correlation changes under monotone transformations while
+        τ does not (Show)
+      - Compare the tail dependence of the Gaussian and Student-t copulas, and its
+        dependence on the degrees of freedom (Compare)
+      - Fit Gaussian and Student-t copulas to tc_regions and report τ, tail dependence
+        and their uncertainty (Apply)
+    readings:
+      core: JSS article §2.2, §5.2; Roger B. Nelsen (2006). An Introduction to Copulas.
+        _Springer-Verlag_. doi:10.1007/0-387-28678-0; Stefano Demarta and Alexander
+        J. McNeil (2005). The t Copula and Related Copulas. _International Statistical
+        Review_ 73, 111–129. doi:10.1111/j.1751-5823.2005.tb00254.x
+      recommended:
+        - Harry Joe (2014). Dependence Modeling with Copulas. _Chapman & Hall/CRC_.
+          doi:10.1201/b17116
+        - Christian Genest and Anne-Catherine Favre (2007). Everything you always
+          wanted to know about copula modeling but were afraid to ask. _Journal of
+          Hydrologic Engineering_ 12, 347–368. doi:10.1061/(ASCE)1084-0699(2007)12:4(347)
+      extension:
+        - Harry Joe and James Jianmeng Xu (1996). The Estimation Method of Inference
+          Functions for Margins for Multivariate Models. _Department of Statistics,
+          University of British Columbia_.
+        - Alan Genz and Frank Bretz (2009). Computation of Multivariate Normal and
+          t Probabilities. _Springer-Verlag_. doi:10.1007/978-3-642-01689-9
+  - week: 4
+    title: 'Copulas II: vines and dependence that varies with covariates'
+    model: Foundations
+    monograph: JSS article §2.3, §7
+    functions: tc_rpcc, tc_spec, tc_simplifying_test, tc_smooth
+    due: Lab 4; quiz 4
+    deck: D04_cop2_Vines_and_covariate-dependent_dependence
+    lab: Lab04_cop2
+    objectives:
+      - Construct the trivariate C-vine density from two unconditional pairs and one
+        conditional pair (Construct)
+      - Compare Clayton, Gumbel, Frank, Joe and their rotations by Kendall's τ and
+        the corner of their tail dependence (Compare)
+      - Simulate a PCC with tc_spec() and fit it with tricopula(copula = "pcc", families
+        = ) (Apply)
+      - Analyse a dependence parameter that varies with a covariate (dependence =
+        list(~ x, ...)) (Analyse)
+      - Evaluate the simplifying assumption with tc_simplifying_test() and say what
+        simplified = FALSE changes (Evaluate)
+    readings:
+      core: 'JSS article §2.3, §7; Kjersti Aas et al. (2009). Pair-Copula Constructions
+        of Multiple Dependence. _Insurance: Mathematics and Economics_ 44, 182–198.
+        doi:10.1016/j.insmatheco.2007.02.001; Claudia Czado (2019). Analyzing Dependent
+        Data with Vine Copulas: A Practical Guide with R. _Springer-Verlag_. doi:10.1007/978-3-030-13785-4'
+      recommended:
+        - 'Tim Bedford and Roger M. Cooke (2002). Vines: A New Graphical Model for
+          Dependent Random Variables. _The Annals of Statistics_ 30, 1031–1068. doi:10.1214/aos/1031689016'
+        - Jeffrey Diand Eike Christian Brechmann, Claudia Czado and Dorota Kurowicka
+          (2013). Selecting and Estimating Regular Vine Copulae and Application to
+          Financial Returns. _Computational Statistics & Data Analysis_ 59, 52–69.
+          doi:10.1016/j.csda.2012.08.010
+      extension:
+        - Elif F. Acar, Christian Genest and Johanna Nešlehová (2012). Beyond Simplified
+          Pair-Copula Constructions. _Journal of Multivariate Analysis_ 110, 74–90.
+          doi:10.1016/j.jmva.2012.02.001
+        - Jakob Stöber, Harry Joe and Claudia Czado (2013). Simplified Pair Copula
+          Constructions – Limitations and Extensions. _Journal of Multivariate Analysis_
+          119, 101–118. doi:10.1016/j.jmva.2013.04.014
+  - week: 5
+    title: 'Estimation and inference: FML, IFM, sandwich, bootstrap'
+    model: Inference
+    monograph: JSS article §3-4; WP1.6 report
+    functions: tc_diagnostics, tc_lrtest, tc_bootstrap, tc_spec
+    due: Lab 5; quiz 5
+    deck: D05_inf_Estimation_and_inference
+    lab: Lab05_inf
+    objectives:
+      - Explain full maximum likelihood (FML) and inference functions for margins
+        (IFM), and the trade-off between them (Explain)
+      - 'Read tc_diagnostics(): convergence, gradient, information matrix, the gain
+        of joint estimation (Apply)'
+      - Compare observed-information, sandwich, Godambe and bootstrap standard errors,
+        and say when they should differ (Compare)
+      - Test nested models with tc_lrtest() and build bootstrap intervals with tc_bootstrap()
+        (Apply)
+      - Evaluate inference on the copula degrees of freedom near the Gaussian limit
+        (accepted deviation D7) (Evaluate)
+    readings:
+      core: JSS article §3-4; WP1.6 report; Harry Joe (2005). Asymptotic Efficiency
+        of the Two-Stage Estimation Method for Copula-Based Models. _Journal of Multivariate
+        Analysis_ 94, 401–419. doi:10.1016/j.jmva.2004.06.003; Halbert White (1982).
+        Maximum Likelihood Estimation of Misspecified Models. _Econometrica_ 50, 1–25.
+        doi:10.2307/1912526
+      recommended:
+        - V. P. Godambe (1960). An optimum property of regular maximum likelihood
+          estimation. _The Annals of Mathematical Statistics_ 31, 1208–1211. doi:10.1214/aoms/1177705693
+        - Bradley Efron and Robert J. Tibshirani (1993). An Introduction to the Bootstrap.
+          _Chapman & Hall_. doi:10.1007/978-1-4899-4541-9
+      extension:
+        - Jorge Nocedal and Stephen J. Wright (2006). Numerical Optimization. _Springer-Verlag_.
+          doi:10.1007/978-0-387-40065-5
+        - Andrew J. Patton (2006). Modelling Asymmetric Exchange Rate Dependence.
+          _International Economic Review_ 47, 527–556. doi:10.1111/j.1468-2354.2006.00387.x
+  - week: 6
+    title: Model choice and inference after selection
+    model: Inference
+    monograph: JSS article §4.5, §7 (Table 11)
+    functions: tc_select, tc_compare, tc_bootstrap, tc_taildep, tc_diagnostics
+    due: Lab 6; quiz 6
+    deck: D06_sel_Model_choice_and_inference_after_selection
+    lab: Lab06_sel
+    objectives:
+      - Select pair families, the root and the copula type with tc_select() and read
+        its selection table (Apply)
+      - Compare non-nested fits with tc_compare() and state what an AIC difference
+        of 2 does and does not mean (Compare)
+      - Explain why selection makes naive intervals too short for tail dependence
+        and joint tail probabilities, but not for coefficients and τ (Explain)
+      - Apply sample splitting (tc_select(split = )) and the bootstrap with selection
+        (tc_bootstrap(select = TRUE)) (Apply)
+      - Evaluate a selected model with tc_diagnostics() before reporting it (Evaluate)
+    readings:
+      core: 'JSS article §4.5, §7 (Table 11); Richard Berk et al. (2013). Valid Post-Selection
+        Inference. _The Annals of Statistics_ 41, 802–837. doi:10.1214/12-aos1077;
+        Hannes Leeb and Benedikt M. Pötscher (2005). Model Selection and Inference:
+        Facts and Fiction. _Econometric Theory_ 21, 21–59. doi:10.1017/s0266466605050036'
+      recommended:
+        - 'Eike Christian Brechmann and Ulf Schepsmeier (2013). Modeling Dependence
+          with C- and D-Vine Copulas: The R Package CDVine. _Journal of Statistical
+          Software_ 52, 1–27. doi:10.18637/jss.v052.i03'
+        - Bradley Efron (2014). Estimation and Accuracy after Model Selection. _Journal
+          of the American Statistical Association_ 109, 991–1007. doi:10.1080/01621459.2013.823775
+      extension: 'Thomas Nagler et al. (2024). VineCopula: Statistical Inference of
+        Vine Copulas. __. doi:10.32614/CRAN.package.VineCopula'
+  - week: 7
+    title: 'Application: output, employment and wages of Spanish firms'
+    model: Applications
+    monograph: JSS article §8
+    functions: tricopula, tc_dependence, tc_effects, tc_jointprob, tc_taildep
+    due: Lab 7; quiz 7; midterm released (48 h)
+    deck: D07_firm_Application_Spanish_firms
+    lab: Lab07_firm
+    objectives:
+      - 'Apply the full TriCopula workflow to a real cross-section: margins, copula,
+        extensions, checks (Apply)'
+      - Interpret the partial correlation of employment and wages given output, and
+        its economic reading (Interpret)
+      - Analyse how the output-wage dependence changes with the capital stock (Analyse)
+      - Compute average marginal effects and joint probabilities, and compare them
+        with independence (Compute)
+      - Evaluate the fit with sandwich standard errors and the joint-against-two-stage
+        comparison (Evaluate)
+    readings:
+      core: 'JSS article §8; César Alonso-Borrego and Manuel Arellano (1999). Symmetrically
+        Normalized Instrumental-Variable Estimation Using Panel Data. _Journal of
+        Business & Economic Statistics_ 17, 36–49. doi:10.1080/07350015.1999.10524795;
+        Yves Croissant and Giovanni Millo (2008). Panel Data Econometrics in R: The
+        plm Package. _Journal of Statistical Software_ 27, 1–43. doi:10.18637/jss.v027.i02'
+      recommended: Giampiero Marra and Rosalba Radice (2020). Copula Link-Based Additive
+        Models for Right-Censored Event Time Data. _Journal of the American Statistical
+        Association_ 115, 886–895. doi:10.1080/01621459.2019.1593178
+      extension: A. Colin Cameron, Jonah B. Gelbach and Douglas L. Miller (2008).
+        Bootstrap-based improvements for inference with clustered errors. _Review
+        of Economics and Statistics_ 90, 414–427. doi:10.1162/rest.90.3.414
+  - week: 8
+    title: 'Extensions: smooth terms, weights, missing data, censoring'
+    model: Applications
+    monograph: JSS article §2.4-2.6, §7
+    functions: tc_smooth, tc_cens_check, tricopula
+    due: Lab 8; quiz 8
+    deck: D08_ext_Smooths_weights_missing_data_censoring
+    lab: Lab08_ext
+    objectives:
+      - Apply a penalized smooth s() in a mean and in a dependence predictor, and
+        plot it with tc_smooth() (Apply)
+      - Explain frequency against sampling weights, and why sampling weights get sandwich
+        standard errors (Explain)
+      - Compare complete-case analysis with missing = "likelihood" when one response
+        is missing at random (Compare)
+      - Apply a right-censored (top-coded) response through censoring =  and check
+        the integration with tc_cens_check() (Apply)
+      - Evaluate the limits of each extension as listed in ?tc_limitations (Evaluate)
+    readings:
+      core: 'JSS article §2.4-2.6, §7; Simon N. Wood (2017). Generalized Additive
+        Models: An Introduction with R. _Chapman & Hall/CRC_. doi:10.1201/9781315370279;
+        Roderick J. A. Little and Donald B. Rubin (2019). Statistical Analysis with
+        Missing Data. _John Wiley & Sons_. doi:10.1002/9781119482260'
+      recommended:
+        - Giampiero Marra and Simon N. Wood (2012). Coverage Properties of Confidence
+          Intervals for Generalized Additive Model Components. _Scandinavian Journal
+          of Statistics_ 39, 53–74. doi:10.1111/j.1467-9469.2011.00760.x
+        - Simon N. Wood, Natalya Pya and Benjamin Säfken (2016). Smoothing Parameter
+          and Model Selection for General Smooth Models. _Journal of the American
+          Statistical Association_ 111, 1548–1563. doi:10.1080/01621459.2016.1180986
+        - 'John P. Klein and Melvin L. Moeschberger (2003). Survival Analysis: Techniques
+          for Censored and Truncated Data. _Springer-Verlag_. doi:10.1007/b97377'
+      extension:
+        - Donald B. Rubin (1976). Inference and Missing Data. _Biometrika_ 63, 581–592.
+          doi:10.1093/biomet/63.3.581
+        - Paul H. C. Eilers and Brian D. Marx (1996). Flexible Smoothing with B-Splines
+          and Penalties. _Statistical Science_ 11, 89–121. doi:10.1214/ss/1038425655
+  - week: 9
+    title: 'Joint attainment: thresholds, orthants and reports'
+    model: Applications
+    monograph: Article 1; vignette sustainability-core
+    functions: tc_threshold, tc_joint_risk, tc_contract, tc_data, tc_report_basic
+    due: Lab 9; quiz 9; capstone proposal
+    deck: D09_sus_Joint_attainment_and_reports
+    lab: Lab09_sus
+    objectives:
+      - Define joint attainment, joint deprivation and any shortfall as orthant probabilities
+        of a fitted joint model (Define)
+      - Apply thresholds with tc_threshold() (values, direction, provenance) and risks
+        with tc_joint_risk() (Apply)
+      - Compare joint attainment with its value under independence, and the Student-t
+        with the Gaussian copula (Compare)
+      - Explain why a composite index does not measure whether all thresholds are
+        met (Explain)
+      - Create a reproducible report with a data contract (tc_contract(), tc_data())
+        and tc_report_basic() (Create)
+    readings:
+      core: Article 1; vignette sustainability-core; Sabina Alkire and James Foster
+        (2011). Counting and multidimensional poverty measurement. _Journal of Public
+        Economics_ 95, 476–487. doi:10.1016/j.jpubeco.2010.11.006; Koen Decancq (2014).
+        Copula-based measurement of dependence between dimensions of well-being. _Oxford
+        Economic Papers_ 66, 681–701. doi:10.1093/oep/gpt038
+      recommended:
+        - Martin Ravallion (2012). Mashup indices of development. _The World Bank
+          Research Observer_ 27, 1–32. doi:10.1093/wbro/lkr009
+        - Daniel W. O'Neill et al. (2018). A good life for all within planetary boundaries.
+          _Nature Sustainability_ 1, 88–95. doi:10.1038/s41893-018-0021-4
+      extension:
+        - Jeroen Smits and Iñaki Permanyer (2019). The Subnational Human Development
+          Database. _Scientific Data_ 6, 190038. doi:10.1038/sdata.2019.38
+        - 'Will Steffen et al. (2015). Planetary boundaries: guiding human development
+          on a changing planet. _Science_ 347, 1259855. doi:10.1126/science.1259855'
+  - week: 10
+    title: 'Panels I: gaps, lags and dynamic margins'
+    model: Panels
+    monograph: Article 2 §2-3; vignette sustainability-panel
+    functions: tc_panel_data, tc_gap_report, tc_lag, tc_check_leakage, tricopula_panel,
+      tc_dynamics, tc_panel_select
+    due: Lab 10; quiz 10; methods brief
+    deck: D10_pan1_Panel_data_and_dynamic_margins
+    lab: Lab10_pan1
+    objectives:
+      - Declare a panel with tc_panel_data() and read its gap report (Apply)
+      - Explain why cross-sectional tricopula() refuses panel data and which model
+        replaces it (Explain)
+      - Compare the gap policies of tc_lag() and check a lag with tc_check_leakage()
+        (Compare)
+      - Fit AR(1) margins with tricopula_panel() and read tc_dynamics() against the
+        simulator truth (Apply)
+      - Evaluate the choice of lag order with tc_panel_select() and of the initial-condition
+        treatment (Evaluate)
+    readings:
+      core: Article 2 §2-3; vignette sustainability-panel; Jeffrey M. Wooldridge (2005).
+        Simple solutions to the initial conditions problem in dynamic, nonlinear panel
+        data models with unobserved heterogeneity. _Journal of Applied Econometrics_
+        20, 39–54. doi:10.1002/jae.770; James J. Heckman (1981). Heterogeneity and
+        State Dependence. _Studies in Labor Markets_, 91–140.
+      recommended:
+        - Stephen Nickell (1981). Biases in dynamic models with fixed effects. _Econometrica_
+          49, 1417–1426. doi:10.2307/1911408
+        - Jeffrey M. Wooldridge (2010). Econometric Analysis of Cross Section and
+          Panel Data. _MIT Press_.
+      extension: Andrew J. Patton (2006). Modelling asymmetric exchange rate dependence.
+        _International Economic Review_ 47, 527–556. doi:10.1111/j.1468-2354.2006.00387.x
+  - week: 11
+    title: 'Panels II: changing dependence, country effects, transitions and resilience'
+    model: Panels
+    monograph: Article 2 §2-5
+    functions: tc_trend, tc_step, VarCorr, tc_icc, tc_serial_check, tc_transition,
+      tc_exit, tc_resilience
+    due: Lab 11; quiz 11
+    deck: D11_pan2_Random_effects_transitions_resilience
+    lab: Lab11_pan2
+    objectives:
+      - Specify a copula parameter that changes over time with tc_trend() or tc_step()
+        (Specify)
+      - Interpret country random effects (VarCorr(), tc_icc()) and their effect on
+        persistence estimates (Interpret)
+      - Evaluate remaining serial dependence with tc_serial_check() (Evaluate)
+      - Compute transition, exit and resilience probabilities with parameter-draw
+        uncertainty (Compute)
+      - Distinguish persistent (random effects), dynamic (AR margins) and contemporaneous
+        (copula) dependence (Distinguish)
+    readings:
+      core: Article 2 §2-5; José C. Pinheiro and Douglas M. Bates (1995). Approximations
+        to the log-likelihood function in the nonlinear mixed-effects model. _Journal
+        of Computational and Graphical Statistics_ 4, 12–35. doi:10.1080/10618600.1995.10474663;
+        Qing Liu and Donald A. Pierce (1994). A note on Gauss–Hermite quadrature.
+        _Biometrika_ 81, 624–629. doi:10.1093/biomet/81.3.624
+      recommended:
+        - Cristiano Varin, Nancy Reid and David Firth (2011). An overview of composite
+          likelihood methods. _Statistica Sinica_ 21, 5–42.
+        - Itzhak Krinsky and A. Leslie Robb (1986). On approximating the statistical
+          properties of elasticities. _The Review of Economics and Statistics_ 68,
+          715–719. doi:10.2307/1924536
+      extension:
+        - Luke Tierney and Joseph B. Kadane (1986). Accurate approximations for posterior
+          moments and marginal densities. _Journal of the American Statistical Association_
+          81, 82–86. doi:10.1080/01621459.1986.10478240
+        - Douglas Bates et al. (2015). Fitting linear mixed-effects models using lme4.
+          _Journal of Statistical Software_ 67, 1–48. doi:10.18637/jss.v067.i01
+  - week: 12
+    title: 'Maps: spatial fields and joint risk surfaces'
+    model: Maps
+    monograph: Article 3; vignette sustainability-spatial
+    functions: tc_nb, tc_nb_summary, tricopula_spatial, tc_risk_surface, tc_map, tc_lisa,
+      tc_early_warning
+    due: Lab 12; quiz 12
+    deck: D12_spat_Spatial_fields_and_risk_surfaces
+    lab: Lab12_spat
+    objectives:
+      - Construct a neighbourhood graph with tc_nb() (contiguity, distance, k-nearest)
+        and an explicit island policy (Construct)
+      - 'Explain the BYM2 field: a spatially structured and an unstructured part,
+        a total SD and a mixing share ψ (Explain)'
+      - 'Interpret a spatial copula panel fitted with tricopula_spatial(): dynamics,
+        field SDs and shares (Interpret)'
+      - Apply joint risk surfaces with uncertainty (tc_risk_surface()), maps (tc_map()),
+        clusters (tc_lisa()) and early warnings (Apply)
+      - Evaluate the robustness of a map to the choice of neighbours (tc_nb_sensitivity())
+        (Evaluate)
+    readings:
+      core: Article 3; vignette sustainability-spatial; Julian Besag, Jeremy York
+        and Annie Mollié (1991). Bayesian image restoration, with two applications
+        in spatial statistics. _Annals of the Institute of Statistical Mathematics_
+        43, 1–20. doi:10.1007/BF00116466; Andrea Riebler et al. (2016). An intuitive
+        Bayesian spatial model for disease mapping that accounts for scaling. _Statistical
+        Methods in Medical Research_ 25, 1145–1165. doi:10.1177/0962280216660421
+      recommended:
+        - 'Hand Martino Rue and Nicolas Chopin (2009). Approximate Bayesian inference
+          for latent Gaussian models by using integrated nested Laplace approximations.
+          _Journal of the Royal Statistical Society: Series B (Statistical Methodology)_
+          71, 319–392. doi:10.1111/j.1467-9868.2008.00700.x'
+        - Luc Anselin (1995). Local indicators of spatial association–-LISA. _Geographical
+          Analysis_ 27, 93–115. doi:10.1111/j.1538-4632.1995.tb00338.x
+      extension: Roger S. Bivand, Edzer Pebesma and Virgilio Gómez-Rubio (2013).
+        Applied Spatial Data Analysis with R. _Springer_. doi:10.1007/978-1-4614-7618-4
+  - week: 13
+    title: 'Integration: Monte Carlo evidence, reporting standard and Shiny tools'
+    model: Integration
+    monograph: WP1.6, WP2.8, WP3.8 reports; ?tc_limitations
+    functions: tc_joint_logscore, tc_report_basic
+    due: Quiz 13; capstone clinic
+    deck: D13_integ_Monte_Carlo_reporting_and_Shiny
+    objectives:
+      - Compute the Monte Carlo standard error of a bias and of a coverage, and the
+        number of replications a claim needs (Compute)
+      - Interpret the recovery, coverage and efficiency results of the Generation
+        1-3 campaigns (Interpret)
+      - 'Diagnose a failed Monte Carlo cell: a package error, a script error, or a
+        different target? (Diagnose)'
+      - 'Apply the reporting standard: labels, diagnostics, provenance, data contract,
+        limitations (Apply)'
+      - Design a Shiny tool that shows diagnostics and labels next to every result
+        (Design)
+    readings:
+      core: WP1.6, WP2.8, WP3.8 reports; ?tc_limitations; Tim P. Morris, Ian R. White
+        and Michael J. Crowther (2019). Using Simulation Studies to Evaluate Statistical
+        Methods. _Statistics in Medicine_ 38, 2074–2102. doi:10.1002/sim.8086
+      recommended:
+        - 'Thomas Nagler et al. (2024). VineCopula: Statistical Inference of Vine
+          Copulas. __. doi:10.32614/CRAN.package.VineCopula'
+        - Thibault Vatter and Thomas Nagler (2018). Generalized Additive Models for
+          Pair-Copula Constructions. _Journal of Computational and Graphical Statistics_
+          27, 715–727. doi:10.1080/10618600.2018.1451338
+      extension: 'R Core Team (2026). R: A Language and Environment for Statistical
+        Computing. __.'
+  - week: 14
+    title: Research agenda and capstone presentations
+    model: Agenda
+    monograph: Limitations of the JSS article and Articles 1-3
+    functions: tricopula
+    due: Capstone presentation; final report in Week 15
+    deck: D14_agenda_Research_agenda_and_capstone
+    objectives:
+      - Identify the limitations of the package that matter for a given question,
+        from ?tc_limitations (Identify)
+      - 'Explain why each open item is hard: identification, computation or data (Explain)'
+      - Formulate a research question that follows from a limitation (Formulate)
+      - Present a capstone with labelled results, diagnostics and limitations (Present)
+    readings:
+      core: 'Limitations of the JSS article and Articles 1-3; Jason Hickel (2020).
+        The sustainable development index: measuring the ecological efficiency of
+        human development in the Anthropocene. _Ecological Economics_ 167, 106331.
+        doi:10.1016/j.ecolecon.2019.05.011'
+      recommended:
+        - Daniel Lewandowski, Dorota Kurowicka and Harry Joe (2009). Generating Random
+          Correlation Matrices Based on Vines and Extended Onion Method. _Journal
+          of Multivariate Analysis_ 100, 1989–2001. doi:10.1016/j.jmva.2009.04.008
+        - Dorota Kurowicka and Roger M. Cooke (2006). Uncertainty Analysis with High
+          Dimensional Dependence Modelling. _John Wiley & Sons_. doi:10.1002/0470863072
+      extension: Ingrid HobHaff, Kjersti Aas and Arnoldo Frigessi (2010). On the Simplified
+        Pair-Copula Construction – Simply Useful or Too Simplistic?. _Journal of Multivariate
+        Analysis_ 101, 1296–1310. doi:10.1016/j.jmva.2009.12.001
+assessment:
+  - component: Lab portfolio (best 10 of 12 labs)
+    weight: 25%
+    timing: Weekly
+    clos: 2, 3, 4, 5
+    format: Rendered Quarto file; code plus short labelled interpretations
+  - component: Concept quizzes
+    weight: 5%
+    timing: Weekly (13 quizzes)
+    clos: 1, 3, 4, 6
+    format: 10 items each, online
+  - component: Midterm examination
+    weight: 20%
+    timing: Week 7 (48-hour take-home)
+    clos: 1, 2, 3, 4
+    format: Six questions with an R component, Weeks 1-6
+  - component: Critical methods brief
+    weight: 15%
+    timing: Week 10
+    clos: 4, 6
+    format: 1,500 words appraising one published joint-outcome or copula study
+  - component: Capstone project
+    weight: 35%
+    timing: Proposal wk 9; presentation wk 14; report wk 15
+    clos: 5, 6, 7
+    format: Reproducible Quarto report or Shiny tool with a technical note; 15-minute
+      presentation
+

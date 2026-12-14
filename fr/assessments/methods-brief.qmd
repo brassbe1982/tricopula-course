@@ -1,0 +1,28 @@
+---
+title: "Note méthodologique critique"
+description: "Évaluer en 1 500 mots la modélisation et l'inférence d'une étude publiée de résultats conjoints ou par copules."
+---
+
+| | |
+|---|---|
+| Poids | 15 % |
+| Échéance | Semaine 10 |
+| Longueur | 1 500 mots, plus au plus un tableau et une figure |
+| Acquis visés | AA4, AA6 |
+
+## La tâche
+
+Choisir une étude empirique publiée qui modélise plusieurs résultats conjointement ou utilise une copule pour établir un résultat sur des entreprises, des ménages, des régions ou des marchés, et évaluer sa modélisation et son inférence. Une étude fondée sur un indice composite est aussi acceptée si vous évaluez ce qu'elle peut dire de l'atteinte conjointe.
+
+## La note doit
+
+- Énoncer le résultat en une phrase et la quantité qui le porte (un coefficient, un paramètre de dépendance, une probabilité conjointe ou de queue, une probabilité de transition, un indice).
+- Décrire le modèle : les marges, la dépendance (famille de copule, constante ou fonction des covariables, structure de vigne) et, pour les panels ou les cartes, la dynamique, les effets ou les champs.
+- L'évaluer avec les outils du cours : les marges sont-elles contrôlées ? La copule est-elle choisie par la théorie ou par le seul AIC, et le résultat dépend-il des queues ? Les intervalles restent-ils valides après le choix du modèle ? La persistance est-elle séparée de l'hétérogénéité ?
+- Classer chaque chiffre cité comme est, sim, truth, MC ou diag.
+- Proposer un contrôle que les auteurs pourraient faire avec TriCopula (par exemple `tc_pit_tests()`, un test du rapport de vraisemblance Student contre gaussienne, `tc_bootstrap(select = TRUE)`, `tc_simplifying_test()`, `tc_serial_check()` ou `tc_nb_sensitivity()`), et dire ce que signifierait chaque résultat possible.
+- Dire ce que l'étude n'établit pas.
+
+Le choix de l'étude doit être validé en semaine 8. Une annexe Quarto facultative avec une ré-analyse ou une simulation est bienvenue et n'entre pas dans le nombre de mots.
+
+<a href="../../materials/docs/Methods_brief.docx" download>Consignes (Word, en anglais)</a> · <a href="../../materials/docs/Rubrics.docx" download>Grille 3 (Word, en anglais)</a>

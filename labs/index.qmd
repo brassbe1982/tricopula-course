@@ -1,0 +1,22 @@
+---
+title: "Labs"
+description: "Twelve Quarto labs in three tiers, each checked against simulators with known truth."
+---
+
+Each lab is a Quarto document in three tiers: **Part A** (must master) is done in class, **Part B** (should understand) at home, **Part C** (extension) is optional on the master's track and compulsory on the doctoral track. You submit the rendered file; your best 10 of 12 labs make up 25% of the course mark.
+
+Before the first lab, follow the [setup guide](setup.qmd).
+
+```{r}
+source("../R/site.R")
+lab_table()
+```
+
+## How to work on a lab
+
+1. Download the `.qmd` file into your course project folder.
+2. Open it in RStudio or Positron and run the setup chunk.
+3. Write your code in the empty chunks and your answers under *Your answer*, with a label on every number.
+4. Render to HTML and submit both files.
+
+Most labs render in under two minutes. Lab 5 (a small Monte Carlo of FML and IFM) takes about 3 minutes, Lab 6 (selection and the bootstrap with selection) about 3 and Lab 9 (joint risks under a Student-t copula) about 7. In Labs 11 and 12 the slow random-effect and spatial fits are read from results stored with the package, and refitting them is home work. Solutions are released after each lab closes.

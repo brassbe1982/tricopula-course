@@ -1,0 +1,26 @@
+---
+title: "Master's elective"
+description: "A 14-week elective for business data analytics, economics, finance and sustainability programmes."
+---
+
+The course is proposed as an elective in the **MSc Business Data Analytics** at Al Ain University (subject to approval), and suits any master's programme in economics, finance, analytics or sustainability with the prerequisites below.
+
+| | |
+|---|---|
+| Level | Master's (EQF / FHEQ level 7) |
+| Length | 14 weeks; 3 contact hours a week (concept session and R lab) plus about 7 hours of study |
+| Credit | 3 credit hours |
+| Assessment | Labs 25%, quizzes 5%, midterm 20%, methods brief 15%, capstone 35% |
+| Prerequisites | Regression and maximum likelihood; distribution functions and quantiles; working R |
+
+## What graduates take away
+
+- A working command of joint models for three outcomes in R: distributional regression margins, Gaussian, Student-t and vine copulas, and dependence that changes with covariates, over time and across space.
+- Judgement about evidence: which intervals survive model selection, what the diagnostics say before a result is reported, and what each model cannot deliver.
+- A portfolio: twelve rendered Quarto labs, a methods brief on a published study, and a capstone report or Shiny tool on a joint question.
+
+See the [learning outcomes and programme map](../about/outcomes.qmd) and the [schedule](../schedule.qmd).
+
+::: {.callout-cta}
+[Register interest](register.qmd){.btn .btn-primary}
+:::

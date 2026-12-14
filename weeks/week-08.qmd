@@ -1,0 +1,8 @@
+---
+title: "Week 8. Extensions: smooth terms, weights, missing data, censoring"
+---
+
+```{r}
+source("../R/site.R")
+week_page(8)
+```

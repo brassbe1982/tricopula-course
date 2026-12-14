@@ -1,0 +1,8 @@
+---
+title: "Semaine 1. Orientation : résultats conjoints, marges et copules, l'échelle des modèles et les étiquettes"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(1, root = "../../")
+```

@@ -1,0 +1,28 @@
+---
+title: "Critical methods brief"
+description: "Appraise the modelling and inference of one published joint-outcome or copula study in 1,500 words."
+---
+
+| | |
+|---|---|
+| Weight | 15% |
+| Due | Week 10 |
+| Length | 1,500 words, plus at most one table and one figure |
+| CLOs | CLO4, CLO6 |
+
+## The task
+
+Choose one published empirical study that models several outcomes jointly or uses a copula to make a claim about firms, households, regions or markets, and appraise its modelling and inference. A composite-index study is also acceptable if you appraise what it can say about joint attainment.
+
+## The brief must
+
+- State the claim in one sentence and the quantity behind it (a coefficient, a dependence parameter, a joint or tail probability, a transition probability, an index).
+- Describe the model: the margins, the dependence (copula family, constant or covariate-dependent, vine structure) and, for panels or maps, the dynamics, effects or fields.
+- Appraise it with the course's tools: are the margins checked? Is the copula chosen by theory or by AIC alone, and does the claim depend on the tails? Are the intervals valid after the model choice? Is persistence separated from heterogeneity?
+- Classify every number you cite as est, sim, truth, MC or diag.
+- Propose one check the authors could run with TriCopula (for example `tc_pit_tests()`, a Student-t against Gaussian LR test, `tc_bootstrap(select = TRUE)`, `tc_simplifying_test()`, `tc_serial_check()` or `tc_nb_sensitivity()`), and say what each possible result would mean.
+- Say what the study does not establish.
+
+Studies must be approved in Week 8. An optional Quarto appendix with a reanalysis or a simulation is welcome and is not counted in the word limit.
+
+<a href="../materials/docs/Methods_brief.docx" download>Methods brief (Word)</a> · <a href="../materials/docs/Rubrics.docx" download>Rubric 3 (Word)</a>

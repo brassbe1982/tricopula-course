@@ -1,0 +1,47 @@
+---
+title: "Assessments"
+description: "Five components, each with an analytic rubric tied to the learning outcomes."
+---
+
+```{r}
+source("../R/site.R")
+assessment_table()
+```
+
+| Component | Brief | Rubric |
+|---|---|---|
+| Lab portfolio | [Labs](../labs/index.qmd) | Rubric 1 |
+| Weekly quizzes | 10 items a week, online | Automatic |
+| Midterm | [Midterm information](midterm.qmd) | Marking scheme 2 |
+| Critical methods brief | [Methods brief](methods-brief.qmd) | Rubric 3 |
+| Capstone project | [Capstone](capstone.qmd) | Rubrics 4-7 |
+
+All rubrics: <a href="../materials/docs/Rubrics.docx" download>Rubrics (Word)</a>. Every rubric has four levels: excellent, proficient, developing and insufficient.
+
+## Two rules that apply everywhere
+
+- A number presented as an estimate when it is a simulation input or output, or a fit reported when it does not pass `tc_diagnostics()`, caps the labelling criterion at *developing*.
+- Code that does not run from a clean R session caps the reproducibility criterion at *developing*.
+
+## Use of generative AI
+
+You may use AI tools to learn faster, provided the econometrics remains yours. The rules below apply to every assessed component, alongside Al Ain University's academic integrity rules.
+
+**Permitted, with disclosure**
+
+- Using an AI assistant to explain a concept, a proposition or an error message, or to suggest or debug R and Quarto code.
+- Using AI to check grammar and clarity of text you have written yourself.
+
+**Not permitted**
+
+- Submitting AI-generated text, code, figures or answers as your own analysis without disclosure.
+- Using any AI tool to answer the concept quizzes, or sharing the midterm or its answers.
+- Letting AI invent numbers, results or references. A fabricated or unverifiable citation, or a number with no traceable source, is treated as an academic integrity breach, whoever produced it.
+- Uploading confidential data from your organisation, or another person's work, to an external AI service. In the capstone, use the package simulators instead.
+
+**What you remain responsible for**
+
+- Every number you report must run from your own code in a clean R session and carry the right label (est, sim, truth, MC or diag). "The AI said so" is not a source.
+- You must be able to explain and reproduce any part of your submission in a short oral check, if asked.
+
+**How to disclose.** End each lab, the methods brief and the capstone with a short *AI-use declaration*: the tool and version, what you used it for, and which parts of the work it affected. Write "No AI tools used" if none were. Disclosed, permitted use is never penalised. Undisclosed use is handled under the university's academic integrity procedures.

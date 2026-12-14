@@ -1,0 +1,18 @@
+---
+title: "Lectures"
+description: "Lectures essentielles, recommandées et d'approfondissement pour chaque semaine."
+---
+
+Les textes de référence de chaque semaine sont l'article TriCopula pour le Journal of Statistical Software (version 3.0.0), les vignettes et le manuel de référence du package, et les articles du package sur les résultats conjoints de développement durable (versions de travail), aux sections indiquées. Les références proviennent de la bibliographie de ces articles, plus un guide des études de simulation, Heckman sur la dépendance d'état et le manuel de Wooldridge. Les références sont données dans leur langue d'origine.
+
+Téléchargements : <a href="../../materials/docs/Reading_list.docx" download>Liste de lectures (Word)</a> · <a href="../../materials/docs/readings.bib" download>BibTeX (readings.bib)</a>
+
+```{r}
+source("../../R/site.R")
+md(paste(vapply(seq_along(course$weeks), function(n) {
+  w <- wk(n); r <- w$readings
+  paste0("## Semaine ", n, ". ", w$title, "\n\n**Essentiel.** ", r$core, "\n\n**Recommandé**\n\n",
+         paste0("- ", unlist(r$recommended), collapse = "\n"), "\n\n**Pour aller plus loin**\n\n",
+         paste0("- ", unlist(r$extension), collapse = "\n"), "\n")
+}, ""), collapse = "\n"))
+```

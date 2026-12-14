@@ -1,0 +1,25 @@
+---
+title: "Research agenda"
+description: "What TriCopula 3.0.0 does not do yet, and why each item is hard."
+---
+
+The package documents its limits in `?tc_limitations`, and its articles end with what they leave open. These are questions, not results, and they are natural topics for doctoral capstones.
+
+| Layer | Not done yet | Why it is hard |
+|---|---|---|
+| Outcomes | More than three outcomes; discrete or mixed discrete-continuous margins | Design scope of the package; with discrete margins the copula is no longer unique |
+| Copula | A profile-likelihood interval for the Student-t degrees of freedom near the Gaussian limit; IFM for non-simplified vines | The likelihood is flat in ν as ν grows; the two-step estimator needs a different conditioning |
+| Inference | Exact intervals and tests for smooth terms; selection after smooth terms; the bootstrap for panel fits | Smoothing-parameter uncertainty; cost of refitting the selection |
+| Panels | Lags in the scale, shape or copula predictors; cross-lags; non-linear transitions; random effects in scale or copula parameters | Computation and identification |
+| Maps | Spatial lags of the outcomes; spatial copulas of the residuals; the Leroux model; space-time interactions of Knorr-Held types II-IV | Identification against the fields in the margins |
+| Data | An open subnational data backbone | The articles' data cannot be shared |
+
+## From a limitation to a capstone
+
+- **Discrete outcomes.** Three binary decisions of a household, as in the author's applied studies: what replaces the uniqueness of the copula?
+- **A fourth dimension.** Education beside income, health and environment: vine structures in higher dimensions.
+- **ν near infinity.** A profile or score interval for the degrees of freedom, with its Monte Carlo coverage.
+- **Dependence over time.** Score-driven dynamic copulas for the link between income and emission shocks.
+- **Open data.** A joint-attainment analysis rebuilt on an open regional data set.
+
+See the [doctoral track](../tracks/doctoral.qmd) for how these become capstones.

@@ -1,0 +1,53 @@
+---
+title: "Présentation du cours"
+description: "Ce que couvre le cours, comment il est enseigné et ce qu'il faut pour commencer."
+---
+
+Beaucoup de questions de gestion et de politique publique sont conjointes. Une région atteint-elle en même temps ses seuils de revenu, de santé et d'environnement ? Une entreprise à forte production verse-t-elle aussi des salaires élevés, à capital donné ? Une région en dessous de ses seuils aujourd'hui les atteindra-t-elle tous dans cinq ans ? Ce cours enseigne comment répondre à ces questions avec un modèle conjoint pour trois résultats continus, à l'aide du package R TriCopula. Chaque résultat a une **régression distributionnelle**, avec des prédicteurs pour sa position, son échelle et sa forme. Une **copule** trivariée relie les trois : gaussienne, de Student, ou une C-vigne de copules par paires dont les paramètres peuvent dépendre de covariables.
+
+Le cours gravit l'échelle des modèles du package :
+
+- **Coupes transversales :** estimation, inférence, choix du modèle, termes lisses, pondérations, données manquantes et censurées.
+- **Atteinte conjointe :** des seuils, et la probabilité de tous les atteindre ensemble.
+- **Panels dynamiques :** dépendance variable dans le temps, effets aléatoires pays, transitions et résilience.
+- **Panels spatiaux :** champs BYM2, surfaces de risque conjoint et cartes.
+
+Chaque méthode est d'abord enseignée avec un simulateur dont la vérité est connue, pour que les étudiants voient quand un estimateur fonctionne et quand il échoue. Elle est ensuite appliquée à des données publiques ou simulées : les entreprises manufacturières espagnoles de `plm::Snmesp`, les données régionales simulées `tc_regions` et `tc_regions_panel`, et la carte des comtés de Caroline du Nord.
+
+Le cours tient une même discipline. Chaque chiffre est étiqueté : estimation (est), simulation (sim), vérité d'un simulateur (truth), résumé de Monte Carlo (MC) ou diagnostic (diag). Un ajustement qui ne passe pas ses contrôles n'est pas présenté. Les intervalles des quantités de queue tiennent compte du choix du modèle. Chaque semaine se termine par ce qu'elle n'affirme pas.
+
+## Informations sur le cours
+
+| | |
+|---|---|
+| Intitulé (anglais) | Joint Outcomes with Copula Regression in R: Trivariate Distributional Models for Cross-sections, Panels and Maps |
+| Code du cours | Attribué lors de l'adoption |
+| Niveau | Master (niveau 7 du CEC), avec un parcours de recherche doctoral et un parcours de certificat professionnel |
+| Programme proposé | Module optionnel du Master of Science in Business Data Analytics, Université d'Al Ain (sous réserve d'approbation) |
+| Crédits | 3 heures-crédits |
+| Temps de contact | 14 semaines ; 3 heures par semaine (séance de concepts de 90 minutes et TP en R de 90 minutes) |
+| Travail personnel | Environ 7 heures par semaine : lectures, TP, évaluations |
+| Langue d'enseignement | Anglais. Ce site est aussi disponible en français |
+| Responsable du cours | Pr Ibrahim Niankara, professeur d'économie appliquée et d'innovation numérique |
+| Permanences et contact | Sur rendez-vous ; <Ibrahim.niankara@aau.ac.ae>. Voir [Responsable du cours](instructor.qmd) |
+
+## Comment il est enseigné
+
+- Les séances de concepts s'ouvrent par un rappel et une question d'ouverture, présentent chaque modèle par des équations et des sorties R en direct, et se terminent par des questions de vérification, des idées reçues et une question de sortie.
+- Les TP en R sont des documents Quarto à trois niveaux : à maîtriser (partie A), à comprendre (partie B) et approfondissement (partie C). Les étudiants rendent le fichier compilé.
+- Les simulateurs à vérité connue sont la méthode principale des TP : estimer, comparer à la vérité en unités d'écart-type, et voir ce que font une mauvaise marge, une mauvaise copule ou un effet omis.
+- La semaine 13 rassemble les preuves (les campagnes de Monte Carlo du package, la norme de présentation, les outils Shiny) et la semaine 14 le programme de recherche.
+
+## Prérequis
+
+- La régression et le maximum de vraisemblance ; les fonctions de répartition et les quantiles.
+- Une pratique de R : data frames, fonctions, packages. Aucune connaissance préalable des copules n'est supposée : la semaine 3 part du théorème de Sklar.
+- Logiciels : R 4.1 ou plus ; RStudio ou Positron ; Quarto (inclus dans les deux) ; le package TriCopula, version 3.0.0, fourni aux étudiants inscrits. Exécutez le [script d'installation](../labs/setup.qmd) avant la semaine 1.
+
+## Ressources principales
+
+- **Article.** Niankara, I. *TriCopula: Joint Maximum-Likelihood Estimation of Trivariate Copula Distributional Regression Models in R* (article pour le Journal of Statistical Software, version 3.0.0 ; version soumise).
+- **Logiciel.** Le [package R TriCopula](../resources/package.qmd), version 3.0.0, ses quatre vignettes et son manuel de référence, et l'[explorateur Shiny](../resources/shiny.qmd) du cours.
+- **Ouvrages de référence.** Joe (2014), *Dependence Modeling with Copulas* ; Czado (2019), *Analyzing Dependent Data with Vine Copulas* ; Nelsen (2006), *An Introduction to Copulas*.
+- **Documents.** Diapositives, TP Quarto, dictionnaire des données et script d'installation, publiés [semaine par semaine](../schedule.qmd).
+- <a href="../../materials/docs/Syllabus_Joint_Outcomes_Copula_Regression.docx" download>Plan de cours (Word, en anglais)</a> · [Lectures](../resources/readings.qmd)

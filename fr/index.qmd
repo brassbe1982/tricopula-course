@@ -1,0 +1,131 @@
+---
+title: "Résultats conjoints et régression par copules"
+subtitle: "Trois résultats, un modèle : coupes transversales, atteinte conjointe, panels et cartes avec R"
+description: "Un cours de master, de doctorat et de formation professionnelle sur la modélisation conjointe de trois résultats par régression distributionnelle et copules, enseigné avec le package R TriCopula."
+toc: false
+page-layout: full
+body-classes: page-home
+---
+
+::: {.hero}
+# Une région atteint-elle en même temps ses seuils de revenu, de santé et d'environnement ? Une entreprise à forte production verse-t-elle aussi des salaires élevés, à capital donné ?
+
+[Les questions importantes sont souvent conjointes, et trois régressions séparées ne peuvent pas y répondre. Ce cours enseigne un modèle conjoint pour trois résultats : une régression pour chaque paramètre de chaque marge et une copule pour leur dépendance. Il va de la coupe transversale à l'atteinte conjointe, aux panels dynamiques et aux cartes. Il est enseigné en R avec un package conçu pour cela, et chaque chiffre porte une étiquette honnête.]{.lead}
+
+[Découvrir le cours](about/overview.qmd){.btn .btn-light .btn-lg} [Parcours doctoral](tracks/doctoral.qmd){.btn .btn-outline-light .btn-lg} [Être informé](tracks/register.qmd){.btn .btn-outline-light .btn-lg}
+:::
+
+::: {.callout-note appearance="simple"}
+Le cours est enseigné en anglais ; les diapositives, les TP et les évaluations sont en anglais. Ce site est disponible en français et en anglais.
+:::
+
+::: {.stat-row}
+::: {.stat}
+[14]{.num}
+[semaines : une séance de concepts de 90 minutes et un TP en R de 90 minutes chaque semaine]{.what}
+:::
+::: {.stat}
+[4]{.num}
+[échelons de l'échelle des modèles : coupe transversale, atteinte conjointe, panel, carte]{.what}
+:::
+::: {.stat}
+[12]{.num}
+[TP Quarto avec des simulateurs à vérité connue, dans RStudio ou Positron]{.what}
+:::
+::: {.stat}
+[3]{.num}
+[parcours : module de master, parcours de recherche doctoral, certificat professionnel]{.what}
+:::
+:::
+
+## Pourquoi ce cours
+
+::: {.card-grid}
+::: {.tile}
+### Questions conjointes, modèles conjoints
+La probabilité que les trois objectifs soient atteints n'est pas le produit de trois probabilités. Vous apprenez à modéliser séparément les marges et leur dépendance, puis à les réunir : les probabilités conjointes viennent avec un intervalle.
+:::
+::: {.tile}
+### Plus qu'une moyenne
+Chaque marge est une régression distributionnelle : position, échelle et forme peuvent dépendre des covariables, pour dix familles, de la gaussienne et la log-normale à la bêta, la Student et la Dagum. La copule peut être gaussienne, de Student ou une vigne de copules par paires dont la dépendance varie avec les covariables.
+:::
+::: {.tile}
+### Honnête sur les preuves
+Chaque chiffre est étiqueté : une estimation [est]{.label-chip}, une simulation [sim]{.label-chip}, la vérité d'un simulateur [truth]{.label-chip}, un résumé de Monte Carlo [MC]{.label-chip} ou un diagnostic [diag]{.label-chip}. Un ajustement qui échoue à ses contrôles n'est pas présenté, et les intervalles après choix du modèle sont rendus honnêtes. [Pourquoi](resources/evidence-labels.qmd).
+:::
+::: {.tile}
+### Reproductible par construction
+Tout le travail se fait en R et Quarto avec le package TriCopula. Chaque méthode est d'abord vérifiée sur un simulateur dont la vérité est connue, puis appliquée à des données publiques : entreprises manufacturières espagnoles, panels régionaux simulés et carte des comtés de Caroline du Nord.
+:::
+:::
+
+## L'échelle des modèles, quatorze semaines
+
+::: {.card-grid}
+::: {.tile}
+#### [Fondements]{.model-tag} Semaines 1-4
+Marges en régression distributionnelle ; copules gaussienne, de Student et en vignes ; dépendance de rang et de queue
+:::
+::: {.tile}
+#### [Inférence]{.model-tag} Semaines 5-6
+Estimation conjointe et en deux étapes, écarts-types sandwich et bootstrap, choix du modèle et inférence après sélection
+:::
+::: {.tile}
+#### [Applications]{.model-tag} Semaines 7-9
+Entreprises espagnoles ; termes lisses, pondérations, données manquantes et censurées ; atteinte conjointe de seuils et rapports
+:::
+::: {.tile}
+#### [Panels]{.model-tag} Semaines 10-11
+Marges dynamiques, dépendance variable dans le temps, effets aléatoires pays, transitions et résilience
+:::
+::: {.tile}
+#### [Cartes]{.model-tag} Semaine 12
+Graphes de voisinage, champs BYM2, surfaces de risque conjoint, grappes et alertes précoces
+:::
+::: {.tile}
+#### Semaines 13-14
+Preuves de Monte Carlo, norme de présentation, outils Shiny ; programme de recherche et présentations des projets finaux
+:::
+:::
+
+[Voir le calendrier complet →](schedule.qmd)
+
+## Un aperçu
+
+::: {layout-ncol="2"}
+![Semaine 1 : la dépendance sur l'échelle des rangs entre revenu, éducation et score environnemental (sim).](images/slide-ranks.png){.slide-shot fig-alt="Diapositive avec trois nuages de points de paires de résultats régionaux simulés, transformés en rangs."}
+
+![Semaine 4 : à quoi ressemblent les familles de copules par paires, de Clayton à Gumbel pivotée (sim).](images/slide-families.png){.slide-shot fig-alt="Diapositive avec six nuages de points de tirages de copules par paires Clayton, Gumbel, Frank, Joe et pivotées."}
+:::
+
+::: {layout-ncol="2"}
+![Semaine 7 : comment la dépendance entre production, emploi et salaires de 738 entreprises espagnoles change avec le capital (est).](images/slide-firms.png){.slide-shot fig-alt="Diapositive avec un graphique de trois corrélations de copule en fonction du stock de capital."}
+
+![Semaine 12 : une carte de privation conjointe avec hachures d'incertitude, sur des résultats simulés pour les 100 comtés de Caroline du Nord (sim).](images/slide-map.png){.slide-shot fig-alt="Diapositive avec une carte choroplèthe des comtés de Caroline du Nord colorés selon la probabilité de privation conjointe."}
+:::
+
+## Pour qui
+
+::: {.card-grid}
+::: {.tile}
+### Étudiants de master
+Un module optionnel pour les programmes d'analyse de données, d'économie, de finance et de développement durable. Il faut la régression, le maximum de vraisemblance et une pratique de R. [Parcours master →](tracks/masters.qmd)
+:::
+::: {.tile}
+### Doctorants et chercheurs
+Le même cours, avec le niveau d'approfondissement obligatoire et un projet final méthodologique sur un problème ouvert du programme de recherche du package. [Parcours doctoral →](tracks/doctoral.qmd)
+:::
+::: {.tile}
+### Professionnels
+Les analystes qui suivent plusieurs indicateurs à la fois : objectifs ESG et de développement durable, risques de crédit et d'assurance, résultats clients et salariés. Le projet final porte sur une question de votre organisation. [Certificat →](tracks/professional.qmd)
+:::
+::: {.tile}
+### Comités de programme
+Sept acquis d'apprentissage reliés aux acquis du programme, des grilles analytiques et un processus qualité documenté. [Acquis d'apprentissage →](about/outcomes.qmd)
+:::
+:::
+
+::: {.callout-cta}
+### Intéressé par le cours, comme étudiant ou comme établissement ?
+Manifestez votre intérêt : nous vous enverrons les dates, les frais et les conditions d'admission dès qu'ils seront confirmés. [Être informé](tracks/register.qmd){.btn .btn-primary} [Télécharger la brochure](brochure.qmd){.btn .btn-outline-primary}
+:::

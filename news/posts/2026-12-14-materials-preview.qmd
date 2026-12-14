@@ -1,0 +1,10 @@
+---
+title: "Course materials open for preview"
+date: 2026-12-14
+categories: [materials]
+description: "Slides and labs for all fourteen weeks can be previewed on the schedule page."
+---
+
+Slides and student labs for all fourteen weeks are on the [schedule](../../schedule.qmd), so prospective students and colleagues can see exactly what the course teaches. Solutions are released to enrolled students after each lab closes.
+
+New to R or Quarto? Start with the [setup guide](../../labs/setup.qmd).

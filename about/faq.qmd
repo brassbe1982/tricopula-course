@@ -1,0 +1,58 @@
+---
+title: "Frequently asked questions"
+---
+
+::: {.callout-note collapse="false" appearance="simple"}
+## Why three outcomes, and why a copula?
+Because the questions that matter are often about several outcomes at once: all targets met, all risks realised together. A copula lets each outcome keep its own distribution and regression, and models only what is left: their dependence given the covariates. Three is the scope of the package: enough for economic, social and environmental dimensions, and still estimable jointly with analytic scores.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## What background do I need?
+Regression and maximum likelihood, distribution functions and quantiles, and working R. No prior knowledge of copulas is assumed: Week 3 starts from Sklar's theorem.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## RStudio or Positron?
+Either. The labs are Quarto documents and plain R scripts, and they run in both. See the [setup guide](../labs/setup.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## What are est, sim, truth, MC and diag?
+Labels. Every number in the course says whether it is an estimate on real data, a simulation, a simulator's true value, a Monte Carlo summary or a diagnostic. See [Labels](../resources/evidence-labels.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## How long do the computations take?
+Most labs render in under two minutes on a laptop; the joint-attainment lab of Week 9 takes about seven. The random-effect panel fit and the spatial fit take five to seven minutes each, so in class they are read from results stored with the package and refitted at home.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Where do I get TriCopula 3.0.0?
+Enrolled students receive version 3.0.0 from the course leader with the setup script. The public line of the package on GitHub (0.17.x) covers the cross-sectional weeks only. See [Package](../resources/package.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Can I use data from my organisation?
+Yes, on the professional track the capstone can address a question from your organisation. If the data are confidential, you simulate data with the same structure with the package's simulators, and the work is marked on method and reporting.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Is there a doctoral version?
+Yes. The [doctoral track](../tracks/doctoral.qmd) uses the same materials with the extension tier compulsory and a methods capstone on one of the open problems of the [research agenda](../resources/agenda.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## How is the course assessed?
+Labs 25%, weekly quizzes 5%, a take-home midterm 20%, a critical methods brief 15% and a capstone project 35%. See [Assessments](../assessments/index.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## When does it start, and what does it cost?
+The course is being proposed to the College of Business at Al Ain University. Dates, fees and the admission route will be set once it is adopted. [Register interest](../tracks/register.qmd) to be told when they are confirmed.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Is the course available in French?
+This website is available in French and English (use the FR | EN switch at the top of each page). The course is taught in English, and the slides, labs and assessments are in English.
+:::

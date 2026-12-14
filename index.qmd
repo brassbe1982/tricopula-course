@@ -1,0 +1,127 @@
+---
+title: "Joint Outcomes with Copula Regression"
+subtitle: "Three outcomes, one model: cross-sections, joint attainment, panels and maps with R"
+description: "A master's, doctoral and professional course on modelling three outcomes jointly with distributional regression and copulas, taught with the TriCopula R package."
+toc: false
+page-layout: full
+body-classes: page-home
+---
+
+::: {.hero}
+# Is a region above its income, health and environmental thresholds at the same time? Is a firm with high output also paying high wages, given its capital?
+
+[Questions that matter are often joint. Three separate regressions cannot answer them. This course teaches a joint model for three outcomes, with a regression for every parameter of each margin and a copula for their dependence. It goes from cross-sections to joint attainment, dynamic panels and maps. It is taught in R with a package built for it, and every number carries an honest label.]{.lead}
+
+[Explore the course](about/overview.qmd){.btn .btn-light .btn-lg} [Doctoral track](tracks/doctoral.qmd){.btn .btn-outline-light .btn-lg} [Register interest](tracks/register.qmd){.btn .btn-outline-light .btn-lg}
+:::
+
+::: {.stat-row}
+::: {.stat}
+[14]{.num}
+[weeks: a 90-minute concept session and a 90-minute R lab each week]{.what}
+:::
+::: {.stat}
+[4]{.num}
+[rungs of the model ladder: cross-section, joint attainment, panel, map]{.what}
+:::
+::: {.stat}
+[12]{.num}
+[Quarto labs with simulators of known truth, run in RStudio or Positron]{.what}
+:::
+::: {.stat}
+[3]{.num}
+[tracks: master's elective, doctoral research track, professional certificate]{.what}
+:::
+:::
+
+## Why this course
+
+::: {.card-grid}
+::: {.tile}
+### Joint questions need joint models
+The probability that all three targets are met is not the product of three probabilities. You learn to model the margins and their dependence separately, then put them together, so joint probabilities come with an interval.
+:::
+::: {.tile}
+### More than a mean
+Each margin is a distributional regression: location, scale and shape can all depend on covariates, for ten families from Gaussian and log-normal to Beta, Student-t and Dagum. The copula can be Gaussian, Student-t or a vine of pair copulas whose dependence changes with covariates.
+:::
+::: {.tile}
+### Honest about the evidence
+Every number is labelled: an estimate [est]{.label-chip}, a simulation [sim]{.label-chip}, a simulator's truth [truth]{.label-chip}, a Monte Carlo summary [MC]{.label-chip} or a diagnostic [diag]{.label-chip}. A fit that fails its checks is not reported, and intervals after model selection are made honest. [Read why](resources/evidence-labels.qmd).
+:::
+::: {.tile}
+### Reproducible by design
+All work is in R and Quarto with the TriCopula package. Every method is first checked on a simulator whose truth is known, then applied to public data: Spanish manufacturing firms, simulated regional panels and the county map of North Carolina.
+:::
+:::
+
+## The model ladder, fourteen weeks
+
+::: {.card-grid}
+::: {.tile}
+#### [Foundations]{.model-tag} Weeks 1-4
+Margins as distributional regressions; Gaussian, Student-t and vine copulas; rank and tail dependence
+:::
+::: {.tile}
+#### [Inference]{.model-tag} Weeks 5-6
+Joint and two-step estimation, sandwich and bootstrap errors, model choice and inference after selection
+:::
+::: {.tile}
+#### [Applications]{.model-tag} Weeks 7-9
+Spanish firms; smooth terms, weights, missing and censored data; joint attainment of thresholds and reports
+:::
+::: {.tile}
+#### [Panels]{.model-tag} Weeks 10-11
+Dynamic margins, time-varying dependence, country random effects, transitions and resilience
+:::
+::: {.tile}
+#### [Maps]{.model-tag} Week 12
+Neighbourhood graphs, BYM2 fields, joint risk surfaces, clusters and early warnings
+:::
+::: {.tile}
+#### Weeks 13-14
+Monte Carlo evidence, the reporting standard, Shiny tools; the research agenda and capstone presentations
+:::
+:::
+
+[See the full schedule →](schedule.qmd)
+
+## A look inside
+
+::: {layout-ncol="2"}
+![Week 1: dependence on the rank scale between income, education and an environmental score (sim).](images/slide-ranks.png){.slide-shot fig-alt="Slide with three scatter plots of rank-transformed pairs of simulated regional outcomes."}
+
+![Week 4: what the pair-copula families look like, Clayton to rotated Gumbel (sim).](images/slide-families.png){.slide-shot fig-alt="Slide with six scatter plots of draws from Clayton, Gumbel, Frank, Joe and rotated pair copulas."}
+:::
+
+::: {layout-ncol="2"}
+![Week 7: how the dependence of output, employment and wages of 738 Spanish firms changes with capital (est).](images/slide-firms.png){.slide-shot fig-alt="Slide with a line chart of three copula correlations against the capital stock."}
+
+![Week 12: a joint deprivation map with uncertainty hatching, on simulated outcomes for the 100 counties of North Carolina (sim).](images/slide-map.png){.slide-shot fig-alt="Slide with a choropleth map of North Carolina counties coloured by the probability of joint deprivation."}
+:::
+
+## Who it is for
+
+::: {.card-grid}
+::: {.tile}
+### Master's students
+An elective for business data analytics, economics, finance and sustainability programmes. You need regression and maximum likelihood, and working R. [Master's track →](tracks/masters.qmd)
+:::
+::: {.tile}
+### Doctoral students and researchers
+The same course with the extension tier compulsory and a methods capstone on an open problem of the package's research agenda. [Doctoral track →](tracks/doctoral.qmd)
+:::
+::: {.tile}
+### Professionals
+Analysts who track several indicators at once: ESG and sustainability targets, credit and insurance risk, customer and employee outcomes. The capstone uses a question from your organisation. [Certificate track →](tracks/professional.qmd)
+:::
+::: {.tile}
+### Programme committees
+Seven course learning outcomes mapped to programme outcomes, analytic rubrics and a documented quality process. [Learning outcomes →](about/outcomes.qmd)
+:::
+:::
+
+::: {.callout-cta}
+### Interested in joining or offering the course?
+Register your interest and we will send dates, fees and admission details when they are confirmed. [Register interest](tracks/register.qmd){.btn .btn-primary} [Download the brochure](brochure.qmd){.btn .btn-outline-primary}
+:::

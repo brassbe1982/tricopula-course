@@ -1,0 +1,8 @@
+---
+title: "Semaine 10. Panels I : lacunes, retards et marges dynamiques"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(10, root = "../../")
+```

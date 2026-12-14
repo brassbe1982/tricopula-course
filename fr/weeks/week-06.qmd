@@ -1,0 +1,8 @@
+---
+title: "Semaine 6. Choix du modèle et inférence après sélection"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(6, root = "../../")
+```

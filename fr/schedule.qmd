@@ -1,0 +1,17 @@
+---
+title: "Calendrier"
+description: "Quatorze semaines, un échelon de l'échelle TriCopula à la fois."
+---
+
+```{r}
+source("../R/site.R")
+md(if (is.null(course$start_date)) "Les dates des semaines apparaîtront ici dès que la date de rentrée sera fixée. " else
+     paste0("Le semestre commence la semaine du ", week_date(1), ". "),
+   "Les documents sont publiés jusqu'à la semaine ", course$release_through, ".")
+```
+
+```{r}
+schedule_table(root = "../")
+```
+
+Chaque semaine comprend une séance de concepts de 90 minutes et un TP en R de 90 minutes. La semaine 13 est un atelier de projet final et la semaine 14 accueille les présentations ; le rapport final est dû en semaine 15.

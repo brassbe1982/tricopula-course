@@ -1,0 +1,143 @@
+---
+title: "Lab 9: Joint attainment and reports"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 9"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Define thresholds with direction and provenance.
+2. *(Compute)* Joint attainment, deprivation and any shortfall at chosen rows and averaged over the sample.
+3. *(Compare)* Copulas and the independence benchmark for joint tail events.
+4. *(Create, should understand)* A data contract and a reproducible report.
+5. *(Derive, extension)* The eight orthant probabilities by inclusion-exclusion.
+
+**Reading.** Article 1 (quoted in deck D09); vignette `sustainability-core`; deck D09.
+
+```{r}
+#| label: setup
+library(TriCopula)
+fm <- list(income ~ urban + density, educ ~ urban + coastal, env ~ urban + density + coastal)
+mg <- c("lognormal", "beta", "gaussian")
+fit_t <- tricopula(fm, tc_regions, margins = mg, copula = "student")
+fit_g <- tricopula(fm, tc_regions, margins = mg, copula = "gaussian")
+```
+
+# Part A. Must master
+
+## A1. Thresholds
+
+Define thresholds at the sample medians of the three outcomes, with label, version and source.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+## A2. Joint risks at three rows
+
+Compute the joint risks at urban = 0.2, 0.5 and 0.8 (density 0, not coastal) with delta-method SEs, and show deprivation, attainment and any shortfall.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+**Question.** How does attainment change with urbanisation?
+
+*Your answer:*
+
+
+
+## A3. Against independence
+
+For the same rows, compute attainment under independence from the three marginal probabilities (`predict()`), and the ratio.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## A4. Average over the sample
+
+Compute the averaged risks with `average = TRUE, se = "none"`.
+
+```{r}
+#| label: task-A4
+# Your code here
+
+```
+
+# Part B. Should understand
+
+## B1. Gaussian against Student-t in the tails
+
+Use stricter thresholds (the 20 % quantiles) and compare joint deprivation under the two copulas, averaged over the sample.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## B2. A direction that flips
+
+Suppose the third outcome were an emission (lower is better). Redefine the thresholds with `direction = c("higher", "higher", "lower")` and recompute the averaged attainment.
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## B3. A report
+
+Write a basic report to a temporary file with `tc_report_basic()` and the median thresholds, and list its first section headings.
+
+```{r}
+#| label: task-B3
+# Your code here
+
+```
+
+# Part C. Extension
+
+## C1. Inclusion-exclusion
+
+For the first row of `nd`, compute joint deprivation directly as C(u₁, u₂, u₃) by Monte Carlo: draw 100,000 points from the fitted Student-t copula with `tc_rcopula()` and count those below (u₁, u₂, u₃). Compare with `tc_joint_risk()`.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

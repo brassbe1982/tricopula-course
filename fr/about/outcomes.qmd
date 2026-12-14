@@ -1,0 +1,50 @@
+---
+title: "Acquis d'apprentissage"
+description: "Sept acquis d'apprentissage du cours, leurs niveaux de Bloom et leur lien avec les acquis du programme."
+---
+
+## Acquis d'apprentissage du cours (AA)
+
+À la fin du cours, les étudiants seront capables de :
+
+| AA | Acquis | Niveau de Bloom |
+|---|---|---|
+| AA1 | Expliquer pourquoi des résultats conjoints appellent un modèle conjoint (théorème de Sklar, marges et dépendance) et étiqueter chaque chiffre (est, sim, truth, MC, diag) | Comprendre |
+| AA2 | Spécifier et estimer des marges en régression distributionnelle (10 familles, un prédicteur pour chaque paramètre, fonctions de lien) et les contrôler par la PIT | Appliquer |
+| AA3 | Spécifier, estimer et interpréter des copules trivariées gaussienne, de Student et en C-vigne avec une dépendance fonction des covariables, et calculer le tau de Kendall, la dépendance de queue et des probabilités conjointes | Appliquer / Analyser |
+| AA4 | Choisir l'estimateur et l'inférence (MV complet, IFM avec écarts-types de Godambe, sandwich, bootstrap, inférence après sélection) et évaluer l'hypothèse de simplification et le choix du modèle | Analyser / Évaluer |
+| AA5 | Analyser des résultats conjoints longitudinaux et spatiaux : panels avec règles de lacunes, marges dynamiques, dépendance variable dans le temps, effets aléatoires, transitions et résilience, structures de voisinage et surfaces de risque spatial | Analyser |
+| AA6 | Évaluer ce qu'un modèle peut et ne peut pas fournir, à l'aide des preuves de Monte Carlo, du catalogue des limites et des diagnostics | Évaluer |
+| AA7 | Concevoir et livrer une analyse reproductible de risque conjoint (rapport Quarto ou outil Shiny) avec une incertitude honnête | Créer |
+
+## Lien avec les acquis du programme
+
+Le cours est proposé comme module optionnel du MSc Business Data Analytics de l'Université d'Al Ain (sous réserve d'approbation). I = introduit, P = pratiqué, M = maîtrisé.
+
+| AA | PLO1 | PLO2 | PLO3 | PLO4 | PLO5 | PLO6 | PLO7 | PLO8 |
+|---|---|---|---|---|---|---|---|---|
+| AA1 | I |  |  |  | I |  | I |  |
+| AA2 | P |  |  |  |  |  | P |  |
+| AA3 | P | I | I |  |  |  | P |  |
+| AA4 |  |  | P |  |  |  | M |  |
+| AA5 | P | P | P |  | P | I | P |  |
+| AA6 |  |  | M |  | P |  | M |  |
+| AA7 |  | M | M | P | M | P |  | P |
+
+Le PLO5 (éthique et développement durable) est central : les applications demandent si des objectifs économiques, sociaux et environnementaux sont atteints ensemble, et aucune donnée sous licence n'est redistribuée. Les huit acquis du programme (PLO) sont ceux publiés par le programme ; voir la [version anglaise](../../about/outcomes.html) pour leur libellé officiel.
+
+## Comment les acquis sont évalués
+
+```{r}
+source("../../R/site.R")
+assessment_table()
+```
+
+Chaque élément a une grille analytique à quatre niveaux (excellent, maîtrisé, en progrès, insuffisant). Voir [Évaluations](../assessments/index.qmd).
+
+## Contrôles qualité
+
+- Chaque chiffre d'une diapositive est calculé par le script de la présentation avec TriCopula 3.0.0, ou cité avec son étiquette depuis l'article du package ou ses rapports de validation. Le journal d'exécution de chaque présentation est conservé avec les documents du cours.
+- Chaque fonction citée est une fonction exportée du package (62 fonctions distinctes, vérifiées par script).
+- Les corrigés de chaque TP et l'examen se compilent sans avertissement ni erreur, et les chiffres des réponses sont produits par le code.
+- Les méthodes sont enseignées sur des simulateurs à vérité connue avant les données ; aucune donnée sous licence n'est utilisée ni redistribuée.

@@ -1,0 +1,8 @@
+---
+title: "Semaine 8. Extensions : termes lisses, pondérations, données manquantes, censure"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(8, root = "../../")
+```

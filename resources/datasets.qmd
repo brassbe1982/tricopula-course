@@ -1,0 +1,26 @@
+---
+title: "Datasets"
+description: "Public and simulated data used in the course, and the simulators."
+---
+
+All data ship with R packages; nothing is downloaded and nothing licensed is redistributed. The package's articles on regional sustainability use Global Data Lab data, whose licence forbids sharing. They are not used in the course.
+
+| Data set | Package | Units | Kind | Weeks |
+|---|---|---|---|---|
+| `tc_regions` | TriCopula | 600 regions in 30 fictitious countries: income, education index, environmental score | simulated, known truth | 1-6, 8-9, 13 |
+| `tc_regions_panel` | TriCopula | 160 regions × 2005-2020, unbalanced: income, life expectancy, CO₂ | simulated, known truth | 10-11 |
+| `Snmesp` | plm | 738 Spanish manufacturing firms, 1983-1990: output, employment, wages, capital | public (Alonso-Borrego and Arellano 1999) | 7 |
+| North Carolina counties | sf | 100 county boundaries | real geometry, simulated outcomes | 12 |
+| Stored fits | TriCopula (`inst/extdata`) | random-effect panel fit; spatial panel fit with risk surface | simulated | 11-12 |
+
+<a href="../materials/docs/DATA_DICTIONARY.md" download>Data dictionary</a> · <a href="../materials/docs/course_data.R" download>course_data.R</a> (prepares the data as in the decks)
+
+## Simulators with known truth
+
+| Layer | Simulator | What it gives |
+|---|---|---|
+| Copulas | `tc_rcopula()`, `tc_rpcc()` | uniforms from a Gaussian or Student-t copula, or from a C-vine with any pair families |
+| Cross-section | `tc_spec()` + `simulate()` | three outcomes with chosen margins, predictors and copula; `tc_spec(from = fit)` turns a fit into a simulator |
+| Panels | `tc_panel_spec()` + `simulate()` | dynamic panels with AR(1) margins, group random effects, time-varying dependence and gaps |
+
+The simulated data sets carry their truth in `attr(x, "truth")`.

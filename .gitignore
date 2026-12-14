@@ -1,0 +1,19 @@
+/.quarto/
+/materials/
+*_files/
+/_site_public/
+.Rproj.user/
+.Rhistory
+.RData
+# Instructor-only content stays on your computer, never in the public repository
+/_materials/instructor/
+/instructor/
+/_quarto-instructor.yml
+
+**/*.quarto_ipynb
+/fr/images/
+/fr/theme/
+/fr/.quarto/
+
+# The unreleased package tarball never goes into the public repository
+*.tar.gz

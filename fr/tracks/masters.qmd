@@ -1,0 +1,26 @@
+---
+title: "Module optionnel de master"
+description: "Un module de 14 semaines pour les programmes d'analyse de données, d'économie, de finance et de développement durable."
+---
+
+Le cours est proposé comme module optionnel du **MSc Business Data Analytics** de l'Université d'Al Ain (sous réserve d'approbation). Il convient à tout master d'économie, de finance, d'analyse de données ou de développement durable qui répond aux prérequis ci-dessous.
+
+| | |
+|---|---|
+| Niveau | Master (niveau 7 du CEC) |
+| Durée | 14 semaines ; 3 heures de contact par semaine (séance de concepts et TP en R) et environ 7 heures de travail personnel |
+| Crédits | 3 heures-crédits |
+| Évaluation | TP 25 %, quiz 5 %, mi-parcours 20 %, note méthodologique 15 %, projet final 35 % |
+| Prérequis | Régression et maximum de vraisemblance ; fonctions de répartition et quantiles ; pratique de R |
+
+## Ce que les diplômés emportent
+
+- La maîtrise pratique, en R, de modèles conjoints pour trois résultats : marges en régression distributionnelle, copules gaussienne, de Student et en vignes, et dépendance qui varie avec les covariables, dans le temps et dans l'espace.
+- Un jugement sur les preuves : quels intervalles résistent au choix du modèle, ce que disent les diagnostics avant de présenter un résultat, et ce que chaque modèle ne peut pas fournir.
+- Un portfolio : douze TP Quarto compilés, une note méthodologique sur une étude publiée, et un rapport ou un outil Shiny sur une question conjointe.
+
+Voir les [acquis d'apprentissage et le lien au programme](../about/outcomes.qmd) et le [calendrier](../schedule.qmd).
+
+::: {.callout-cta}
+[Être informé](register.qmd){.btn .btn-primary}
+:::

@@ -1,0 +1,42 @@
+---
+title: "Certificat professionnel"
+description: "Le même cours pour les analystes qui suivent plusieurs résultats à la fois, avec un projet final en entreprise."
+---
+
+::: {.lead}
+Pour les analystes et data scientists de la banque, de l'assurance, du conseil, du reporting de développement durable et des administrations, qui doivent dire avec quelle probabilité plusieurs objectifs sont atteints, ou plusieurs risques réalisés, en même temps.
+:::
+
+## Ce que vous saurez faire
+
+- Modéliser conjointement trois indicateurs d'une même unité (profit, emploi et émissions ; revenu, santé et environnement ; fréquence, gravité et durée des sinistres), avec la bonne loi pour chacun.
+- Calculer la probabilité que tous les objectifs soient atteints, ou que tout se dégrade ensemble, avec un intervalle, et la comparer à ce que dirait l'indépendance.
+- Savoir si les extrêmes conjoints sont plus probables que ne le suggèrent les moyennes (dépendance de queue), et choisir un modèle qui le dit honnêtement.
+- Suivre des unités dans le temps : persistance, dépendance changeante, probabilité de sortir de la privation conjointe ou d'y rester.
+- Cartographier le risque conjoint entre régions avec son incertitude, et signaler les zones où il augmente.
+- Construire un petit outil reproductible, un rapport Quarto ou une application Shiny, pour une question de votre organisation.
+
+## Format
+
+- Le parcours de certificat a les mêmes acquis d'apprentissage, les mêmes documents et les mêmes évaluations.
+- Organisation : sept blocs tous les quinze jours, ou une semaine intensive de cinq jours suivie de quatre TP en ligne. Le format est choisi lors de l'adoption du cours.
+- Le projet final porte sur une question de l'organisation du participant. Les données confidentielles peuvent être remplacées par des données simulées avec les simulateurs du package.
+
+| | |
+|---|---|
+| Temps | Environ 10 heures par semaine pendant 14 semaines, ou le format en blocs ci-dessus |
+| Documents | Les mêmes diapositives, TP et évaluations que le parcours master |
+| Projet final | Une question de votre organisation ; données simulées si les vraies données sont confidentielles |
+| Certificat | Délivré par l'Université d'Al Ain ; 3 heures-crédits |
+| Prérequis | Régression et notions de maximum de vraisemblance ; pratique de R |
+
+## Exemples de projets en entreprise
+
+- Quelle part de nos agences atteint ensemble ses objectifs de profit, de service et d'émissions, et comment cela change-t-il avec leur taille ?
+- Les défauts conjoints de trois types de prêts sont-ils plus probables les mauvaises années que ne le suggèrent leurs taux de défaut séparés ?
+- Quelle est la probabilité qu'une région sorte de la privation conjointe en cinq ans, et la réponse change-t-elle avec un scénario d'investissement ?
+- Quels districts montrent un risque conjoint en hausse cette année, avec quelle incertitude, pour un rapport de suivi ?
+
+::: {.callout-cta}
+[Être informé](register.qmd){.btn .btn-primary} [Télécharger la brochure](../brochure.qmd){.btn .btn-outline-primary}
+:::

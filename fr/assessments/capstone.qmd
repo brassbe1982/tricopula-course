@@ -1,0 +1,28 @@
+---
+title: "Projet final"
+description: "Répondre à une question conjointe par une analyse reproductible, à la force que les preuves permettent."
+---
+
+| | |
+|---|---|
+| Poids | 35 % (proposition, présentation, rapport ou outil) |
+| Étapes | Proposition semaine 9 · atelier semaine 13 · présentation semaine 14 · rendu final semaine 15 |
+| Travail | Équipes de 2 ou 3 avec une charte d'équipe et une évaluation par les pairs, ou individuel dans le parcours professionnel |
+| Acquis visés | AA5, AA6, AA7 |
+
+## Deux formats
+
+| | Option A : rapport | Option B : outil Shiny |
+|---|---|---|
+| Livrable | Rapport Quarto d'environ 4 000 mots | Application Shiny sur TriCopula avec une note technique de 2 000 mots |
+| Question type | Quelle est la probabilité que tous les objectifs soient atteints ensemble, et pourquoi ? | Comment le risque conjoint change-t-il avec les données qu'un décideur fournit ? |
+
+## Chaque projet comprend
+
+- Une question conjointe en une phrase et le décideur qui agirait sur la réponse.
+- Des données publiques avec leur licence, ou des données simulées qui imitent des données confidentielles.
+- Un contrôle sur données simulées à vérité connue (en doctorat, une petite étude de Monte Carlo).
+- La norme de présentation de la semaine 13, cochée : `tc_diagnostics()`, contrôles par la PIT, intervalles tenant compte de la sélection et contrôles propres au modèle utilisé.
+- Une section sur ce que l'analyse n'affirme pas, et une note de décision d'une page.
+
+<a href="../../materials/docs/Capstone_brief.docx" download>Consignes (Word, en anglais)</a> · <a href="../../materials/docs/Capstone_template.qmd" download>Modèle Quarto</a> · [Explorateur Shiny](../resources/shiny.qmd)

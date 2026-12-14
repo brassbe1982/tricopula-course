@@ -1,0 +1,48 @@
+---
+title: "Résultats conjoints et régression par copules avec R"
+subtitle: "Brochure du cours · Module de master, parcours doctoral et certificat professionnel"
+toc: false
+format:
+  html: default
+  typst:
+    papersize: a4
+    margin:
+      x: 2cm
+      y: 1.8cm
+    fontsize: 10.5pt
+    output-file: brochure.pdf
+format-links: [typst]
+---
+
+**Une région atteint-elle en même temps ses seuils de revenu, de santé et d'environnement ? Une entreprise à forte production verse-t-elle aussi des salaires élevés, à capital donné ?** Ce cours enseigne un modèle conjoint pour trois résultats, de la coupe transversale à l'atteinte conjointe, aux panels dynamiques et aux cartes. Il est enseigné en R, avec un package conçu pour cela, et une étiquette honnête sur chaque chiffre.
+
+## Ce que vous apprenez
+
+- **Des marges bien faites.** Une régression distributionnelle pour chaque résultat : position, échelle et forme, dix familles, contrôlées par les transformées intégrales de probabilité.
+- **Les copules.** Copules gaussienne, de Student et en vignes, dépendance de rang et de queue, et dépendance qui varie avec les covariables.
+- **Une inférence qui résiste au choix du modèle.** Estimation conjointe et en deux étapes, écarts-types sandwich et bootstrap, et intervalles après sélection.
+- **L'atteinte conjointe.** La probabilité que tous les seuils soient atteints ensemble, face à ce que dirait l'indépendance.
+- **Panels et cartes.** Persistance, dépendance changeante, effets pays, transitions et résilience ; champs spatiaux et cartes de risque conjoint.
+- **Preuves et outils.** Preuves de Monte Carlo, une norme de présentation et un explorateur Shiny.
+
+## Organisation
+
+| | |
+|---|---|
+| Durée | 14 semaines : une séance de concepts de 90 minutes et un TP en R de 90 minutes chaque semaine |
+| Logiciels | R, RStudio ou Positron, Quarto et le package TriCopula (version 3.0.0) |
+| TP | 12 TP Quarto avec des simulateurs à vérité connue et des données publiques |
+| Évaluation | TP 25 %, quiz 5 %, mi-parcours 20 %, note méthodologique 15 %, projet final 35 % |
+| Parcours | Module de master (proposé pour le MSc Business Data Analytics de l'Université d'Al Ain, sous réserve d'approbation), parcours de recherche doctoral et certificat professionnel délivré par l'Université d'Al Ain |
+| Responsable | Pr Ibrahim Niankara, auteur du package TriCopula |
+| Langue | Le cours est enseigné en anglais |
+
+## Pour qui
+
+Étudiants de master et doctorants en économie, finance, gestion, analyse de données et développement durable ; analystes qui suivent plusieurs objectifs ou risques à la fois ; chercheurs qui veulent utiliser ou prolonger la régression par copules.
+
+## Prochaine étape
+
+Trois heures-crédits. Le cours est proposé au College of Business de l'Université d'Al Ain. Les dates, les frais et les modalités d'admission seront fixés lors de son adoption. Manifestez votre intérêt sur <https://brassbe1982.github.io/tricopula-course/fr/> ou par courriel à Ibrahim.niankara@aau.ac.ae.
+
+*BRASS Digital Lab · Résultats conjoints et régression par copules avec R*

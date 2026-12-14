@@ -1,0 +1,8 @@
+---
+title: "Semaine 13. Intégration : preuves de Monte Carlo, norme de présentation et outils Shiny"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(13, root = "../../")
+```

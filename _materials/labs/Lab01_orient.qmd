@@ -1,0 +1,145 @@
+---
+title: "Lab 1: Joint outcomes and labels"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 1"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Install TriCopula 3.0.0 and run a smoke test.
+2. *(Describe)* The three outcomes of `tc_regions`, their supports and their rank dependence.
+3. *(Apply)* Compute joint and independent exceedance frequencies at chosen thresholds.
+4. *(Classify)* Numbers as est, sim, truth, MC or diag.
+5. *(Apply, should understand)* Describe the data with a contract (`tc_contract()`, `tc_data()`, `tc_data_report()`).
+6. *(Analyse, extension)* Compare a simulated joint exceedance with its closed form.
+
+**Reading.** JSS article Sections 1-2; `?tc_regions`; deck D01.
+
+**Labels.** `tc_regions` is simulated: every estimate on it is **sim**; its generating values are **truth**.
+
+**Tiers.** Part A is *must master*, Part B *should understand*, Part C *extension*.
+
+```{r}
+#| label: setup
+library(TriCopula)
+packageVersion("TriCopula")
+```
+
+# Part A. Must master
+
+## A1. Smoke test
+
+Run `07_Data-and-scripts/00_setup.R` once (it installs what is missing). Then check that the package version is 3.0.0 and that a small fit runs: fit `tricopula()` with three Gaussian margins and a Gaussian copula to the first 200 rows of `tc_regions`, with the formulas `income ~ urban`, `educ ~ urban`, `env ~ urban`, and print its log-likelihood.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** Why are Gaussian margins a poor choice for `income` and `educ`, even if the fit converges?
+
+*Your answer:*
+
+
+
+## A2. The three outcomes
+
+Report the range and the median of each outcome, and the matrix of Spearman rank correlations.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+**Question.** Which pair is most strongly dependent, and which pair is negatively dependent?
+
+*Your answer:*
+
+
+
+## A3. Joint against independent exceedance
+
+Write a function `exceed(q)` that, for a probability `q`, sets each threshold at the `q`-quantile of its outcome and returns the share of regions above all three thresholds and the product of the three marginal shares. Evaluate it at `q = 0.25, 0.5, 0.75`.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+**Question.** At which quantile is the ratio joint/independent largest? Why does dependence matter more there?
+
+*Your answer:*
+
+
+
+## A4. Labels
+
+Label each number: (a) the Spearman correlation of income and education in A2; (b) `attr(tc_regions, "truth")$R[1, 2]`; (c) the log-likelihood of A1; (d) a convergence code; (e) a coverage of 0.93 from 500 simulated data sets.
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. A data contract
+
+Write a contract for `tc_regions` with `tc_contract()` (roles E = income, S = educ, ENV = env; supports positive, unit interval, real), validate the data with `tc_data()` and print `tc_data_report()`.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+**Question.** What would `tc_data()` do if an education value were exactly 1?
+
+*Your answer:*
+
+
+
+## B2. Dependence by world region
+
+Compute the Spearman correlation of income and education within each of the four world regions.
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+**Question.** The simulator uses one copula for all regions. Are the differences between world regions consistent with that?
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. A Gaussian pair in closed form
+
+For a bivariate standard normal pair with correlation 0.5, the probability that both exceed 0 is 1/4 + arcsin(0.5)/(2π). Simulate 100,000 pairs with `tc_rcopula()` (use the first two columns of a trivariate draw with `R[1, 2] = 0.5`), compute the share above the median in both, and compare with the closed form.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

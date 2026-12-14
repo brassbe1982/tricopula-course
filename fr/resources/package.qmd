@@ -1,0 +1,43 @@
+---
+title: "Le package R TriCopula"
+description: "Régression distributionnelle par copule trivariée au maximum de vraisemblance conjoint, pour coupes transversales, panels et cartes."
+---
+
+**TriCopula** (licence MIT) estime un modèle de régression conjoint pour trois résultats continus. Chaque résultat a sa propre loi et des régressions pour ses paramètres, et une copule trivariée relie les trois. Tous les paramètres sont estimés ensemble par maximum de vraisemblance, avec des scores analytiques. Le cours utilise la **version 3.0.0**, qui ajoute les panels et les cartes au moteur en coupe transversale.
+
+::: {.callout-note}
+## Quelle version ?
+La version publique sur GitHub, <https://github.com/brassbe1982/TriCopula> (0.17.x), contient le moteur en coupe transversale des semaines 1 à 8. La version 3.0.0, avec l'atteinte conjointe, les panels et les cartes, n'est pas encore publique. Les étudiants inscrits la reçoivent du responsable du cours avec le script d'installation (voir le [guide d'installation](../labs/setup.qmd)).
+:::
+
+| Niveau | Fonctions principales | Simulation et vérité | Quantités et contrôles |
+|---|---|---|---|
+| Coupe transversale | `tricopula()` ; marges et copules listées par `tc_families()` | `tc_spec()` + `simulate()`, `tc_rcopula()`, `tc_rpcc()` | `tc_dependence()`, `tc_tau()`, `tc_taildep()`, `tc_jointprob()`, `tc_effects()`, `tc_diagnostics()`, `tc_pit_tests()` |
+| Inférence et choix | `tc_lrtest()`, `tc_bootstrap()`, `tc_select()`, `tc_compare()`, `tc_margin_sensitivity()` | | `tc_simplifying_test()`, `tc_cens_check()`, `tc_smooth()` |
+| Atteinte conjointe et rapports | `tc_threshold()`, `tc_joint_risk()`, `tc_contract()`, `tc_data()` | | `tc_report_basic()`, `tc_report_json()`, `tc_table()` |
+| Panels | `tc_panel_data()`, `tc_lag()`, `tricopula_panel()`, `tc_panel_select()` | `tc_panel_spec()` + `simulate()` | `tc_dynamics()`, `VarCorr()`, `tc_icc()`, `tc_serial_check()`, `tc_transition()`, `tc_exit()`, `tc_resilience()` |
+| Cartes | `tc_nb()`, `tricopula_spatial()` | | `tc_risk_surface()`, `tc_map()`, `tc_lisa()`, `tc_early_warning()`, `tc_monitoring_report()`, `tc_nb_sensitivity()` |
+
+## Ce qu'il fait
+
+- **Marges :** gaussienne, log-normale, gamma, Weibull, inverse gaussienne, bêta, Student, Pareto généralisée, Dagum et Singh-Maddala, avec des prédicteurs pour la position, l'échelle et la forme, des fonctions de lien au choix et des termes lisses pénalisés.
+- **Copules :** gaussienne et de Student trivariées, ou une C-vigne de paires gaussiennes, Student, Clayton, Gumbel, Frank et Joe avec leurs rotations, simplifiée ou non ; la dépendance et les degrés de liberté peuvent dépendre de covariables.
+- **Problèmes de données dans la vraisemblance :** pondérations de fréquence et d'échantillonnage, résultats manquants au hasard, troncature et censure.
+- **Inférence :** information observée, matrices sandwich et de Godambe, bootstrap paramétrique et non paramétrique, et inférence après sélection (division de l'échantillon, bootstrap avec sélection répétée).
+- **Panels et cartes :** marges autorégressives, dépendance variable dans le temps, effets aléatoires corrélés, champs BYM2, ICAR et CAR propre estimés par une approximation de Laplace creuse.
+- **Garde-fous :** un panel est refusé par l'ajustement en coupe transversale, les retards n'utilisent jamais le futur, et les supports sont vérifiés avant l'ajustement.
+
+## Comment le package a été testé
+
+Trois campagnes de Monte Carlo, une par génération, vérifient la récupération des paramètres, la précision des écarts-types et la couverture. Dans la grille de récupération de la génération 1 (160 000 ajustements), le plus grand biais absolu d'une corrélation de copule est de 0,0035 [MC]{.label-chip}. La seule faiblesse acceptée est la couverture des degrés de liberté de la copule près de la limite gaussienne, documentée dans `?tc_limitations`. La semaine 13 du cours lit ces résultats.
+
+## Pour commencer
+
+```r
+# après avoir installé l'archive du cours (voir le guide d'installation)
+library(TriCopula)
+fit <- tricopula(list(income ~ urban + density, educ ~ urban + coastal, env ~ urban + density + coastal),
+                 tc_regions, margins = c("lognormal", "beta", "gaussian"), copula = "student")
+tc_dependence(fit)
+vignette("TriCopula", package = "TriCopula")
+```

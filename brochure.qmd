@@ -1,0 +1,47 @@
+---
+title: "Joint Outcomes with Copula Regression in R"
+subtitle: "Course brochure · Master's elective, doctoral track and professional certificate"
+toc: false
+format:
+  html: default
+  typst:
+    papersize: a4
+    margin:
+      x: 2cm
+      y: 1.8cm
+    fontsize: 10.5pt
+    output-file: brochure.pdf
+format-links: [typst]
+---
+
+**Is a region above its income, health and environmental thresholds at the same time? Is a firm with high output also paying high wages, given its capital?** This course teaches a joint model for three outcomes, from cross-sections to joint attainment, dynamic panels and maps. It is taught in R, with a package built for it, and with an honest label on every number.
+
+## What you learn
+
+- **Margins done right.** Distributional regression for each outcome: location, scale and shape, ten families, checked by probability integral transforms.
+- **Copulas.** Gaussian, Student-t and vine copulas, rank and tail dependence, and dependence that changes with covariates.
+- **Inference that survives model choice.** Joint and two-step estimation, sandwich and bootstrap errors, and intervals after selection.
+- **Joint attainment.** The probability that all thresholds are met together, against what independence would say.
+- **Panels and maps.** Persistence, changing dependence, country effects, transitions and resilience; spatial fields and joint risk maps.
+- **Evidence and tools.** Monte Carlo evidence, a reporting standard and a Shiny explorer.
+
+## How it works
+
+| | |
+|---|---|
+| Length | 14 weeks: a 90-minute concept session and a 90-minute R lab each week |
+| Software | R, RStudio or Positron, Quarto and the TriCopula package (version 3.0.0) |
+| Labs | 12 Quarto labs with simulators of known truth and public data |
+| Assessment | Labs 25%, quizzes 5%, midterm 20%, methods brief 15%, capstone 35% |
+| Tracks | Master's elective (proposed for the MSc Business Data Analytics, Al Ain University, subject to approval), doctoral research track, and a professional certificate awarded by Al Ain University |
+| Course leader | Prof. Ibrahim Niankara, author of the TriCopula package |
+
+## Who it is for
+
+Master's and doctoral students in economics, finance, management, analytics and sustainability; analysts who track several targets or risks at once; researchers who want to use or extend copula regression.
+
+## Next step
+
+Three credit hours. The course is being proposed to the College of Business at Al Ain University. Dates, fees and the admission route will be set once it is adopted. Register your interest at <https://brassbe1982.github.io/tricopula-course/> or by email to Ibrahim.niankara@aau.ac.ae.
+
+*BRASS Digital Lab · Joint Outcomes with Copula Regression in R*

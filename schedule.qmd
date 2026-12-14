@@ -1,0 +1,17 @@
+---
+title: "Schedule"
+description: "Fourteen weeks, one rung of the TriCopula ladder at a time."
+---
+
+```{r}
+source("R/site.R")
+md(if (is.null(course$start_date)) "Week dates appear here once the term start date is set. " else
+     paste0("The term starts in the week of ", week_date(1), ". "),
+   "Materials are released through Week ", course$release_through, ".")
+```
+
+```{r}
+schedule_table()
+```
+
+Each week has a 90-minute concept session and a 90-minute R lab. Week 13 is a capstone clinic and Week 14 holds the capstone presentations; the final report is due in Week 15.

@@ -1,0 +1,8 @@
+---
+title: "Week 12. Maps: spatial fields and joint risk surfaces"
+---
+
+```{r}
+source("../R/site.R")
+week_page(12)
+```

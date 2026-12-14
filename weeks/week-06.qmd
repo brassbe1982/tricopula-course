@@ -1,0 +1,8 @@
+---
+title: "Week 6. Model choice and inference after selection"
+---
+
+```{r}
+source("../R/site.R")
+week_page(6)
+```

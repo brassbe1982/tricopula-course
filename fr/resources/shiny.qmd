@@ -1,0 +1,28 @@
+---
+title: "Explorateur Shiny"
+description: "L'explorateur de risque conjoint : simuler, ajuster et comparer à la vérité, avec les diagnostics à côté du résultat."
+---
+
+La semaine 13 montre comment une analyse devient un outil. L'application pédagogique du cours, l'**explorateur de risque conjoint**, tient en un seul fichier.
+
+![L'explorateur de risque conjoint : résultats simulés sur l'échelle des rangs, diagnostics de l'ajustement, dépendance face à la vérité et risques conjoints à des seuils choisis (sim).](../images/app-explorer.png){.slide-shot fig-alt="Capture d'écran de l'explorateur de risque conjoint avec un nuage de rangs, un panneau de diagnostics, un tableau des corrélations de copule face à leur vérité et un tableau des risques conjoints."}
+
+## Ce qu'il fait
+
+- Choisir la copule de la vérité (gaussienne ou de Student), ses trois corrélations et ses degrés de liberté, et le nombre de régions.
+- Simuler trois résultats avec les marges de `tc_regions` (revenu log-normal, éducation bêta, environnement gaussien) à l'aide de `tc_spec()`.
+- Les ajuster avec la même copule ou une autre, et lire d'abord `tc_diagnostics()`.
+- Comparer la dépendance et la dépendance de queue estimées à la vérité, en unités d'écart-type.
+- Calculer la privation et l'atteinte conjointes à des seuils en quantiles, face à leurs fréquences dans les données simulées.
+
+```r
+shiny::runApp("shiny_app.R")
+```
+
+<a href="../../materials/docs/shiny_app.R" download>Télécharger l'application (shiny_app.R)</a>. Elle utilise shiny, bslib, ggplot2 et TriCopula 3.0.0 ; sa logique serveur est testée avec `shiny::testServer()`, y compris le refus d'une matrice de corrélation invalide.
+
+## Règles de conception pour l'option B du projet final
+
+- Chaque entrée et chaque sortie portent leur étiquette (sim, est).
+- Les contrôles échoués sont montrés, jamais cachés : les diagnostics apparaissent avec chaque résultat.
+- Les ajustements lents tournent hors de la boucle réactive, sont mis en cache, ou sont lus dans des résultats stockés.

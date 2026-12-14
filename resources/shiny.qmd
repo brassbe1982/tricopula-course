@@ -1,0 +1,28 @@
+---
+title: "Shiny explorer"
+description: "The joint-risk explorer: simulate, fit and compare with the truth, with the diagnostics beside the result."
+---
+
+Week 13 shows how an analysis becomes a tool. The course's teaching app, the **joint-risk explorer**, is one file.
+
+![The joint-risk explorer: simulated outcomes on the rank scale, the diagnostics of the fit, dependence against the truth, and joint risks at chosen thresholds (sim).](../images/app-explorer.png){.slide-shot fig-alt="Screenshot of the joint-risk explorer with a scatter plot of ranks, a diagnostics panel, a table of copula correlations against their truth and a table of joint risks."}
+
+## What it does
+
+- Choose the copula of the truth (Gaussian or Student-t), its three correlations and degrees of freedom, and the number of regions.
+- Simulate three outcomes with the margins of `tc_regions` (log-normal income, Beta education, Gaussian environment) using `tc_spec()`.
+- Fit them with the same or a different copula, and read `tc_diagnostics()` first.
+- Compare the estimated dependence and tail dependence with the truth in standard-error units.
+- Compute joint deprivation and joint attainment at chosen quantile thresholds, against their frequencies in the simulated data.
+
+```r
+shiny::runApp("shiny_app.R")
+```
+
+<a href="../materials/docs/shiny_app.R" download>Download the app (shiny_app.R)</a>. It uses shiny, bslib, ggplot2 and TriCopula 3.0.0; its server logic is tested with `shiny::testServer()`, including the refusal of an invalid correlation matrix.
+
+## Design rules for the capstone's Option B
+
+- Every input and output carries its label (sim, est).
+- Failed checks are shown, never hidden: the diagnostics appear next to each result.
+- Slow fits run outside the reactive loop, are cached, or are read from stored results.

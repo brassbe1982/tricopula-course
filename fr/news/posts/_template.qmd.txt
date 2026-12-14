@@ -1,0 +1,8 @@
+---
+title: "Documents de la semaine N publiés"
+date: AAAA-MM-JJ
+categories: [documents]
+description: "Une phrase pour la liste."
+---
+
+Ce qui est nouveau, ce qui est à rendre et quand. Lien vers la page de la semaine : [Semaine N](../../weeks/week-NN.qmd).

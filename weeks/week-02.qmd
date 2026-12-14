@@ -1,0 +1,8 @@
+---
+title: "Week 2. Margins: distributional regression and PIT checks"
+---
+
+```{r}
+source("../R/site.R")
+week_page(2)
+```

@@ -1,0 +1,35 @@
+<!-- FR | EN language switch. The French site is the same page tree under fr/. -->
+<script>
+(function () {
+  var lang = (document.documentElement.lang || "en").slice(0, 2);
+  var brand = document.querySelector("a.navbar-brand");
+  if (!brand) return;
+  var root = brand.href.replace(/[^\/]*$/, "");            // folder of this site's home page
+  var here = window.location.href.split("#")[0].split("?")[0];
+  var rel = here.indexOf(root) === 0 ? here.slice(root.length) : "";
+  var enRoot = lang === "fr" ? root.replace(/fr\/$/, "") : root;
+  var frRoot = lang === "fr" ? root : root + "fr/";
+  var target = { en: enRoot + rel, fr: frRoot + rel };
+  var box = document.createElement("div");
+  box.className = "lang-toggle";
+  box.setAttribute("role", "group");
+  box.setAttribute("aria-label", lang === "fr" ? "Langue" : "Language");
+  ["fr", "en"].forEach(function (l, i) {
+    if (i === 1) { var s = document.createElement("span"); s.className = "sep"; s.textContent = "|"; s.setAttribute("aria-hidden", "true"); box.appendChild(s); }
+    var a = document.createElement(l === lang ? "span" : "a");
+    a.textContent = l.toUpperCase();
+    a.setAttribute("lang", l);
+    if (l === lang) { a.className = "active"; a.setAttribute("aria-current", "true"); }
+    else { a.href = target[l]; a.className = "no-external"; a.title = l === "fr" ? "Version française" : "English version";
+           a.addEventListener("click", function () { try { localStorage.setItem("course-lang", l); } catch (e) {} }); }
+    box.appendChild(a);
+  });
+  setTimeout(function () { document.querySelectorAll(".lang-toggle a").forEach(function (x) { x.removeAttribute("target"); x.removeAttribute("rel"); }); }, 0);
+  var right = document.querySelector("#navbarCollapse ul.navbar-nav.ms-auto");
+  var mob = box.cloneNode(true); mob.classList.add("lang-mobile");
+  var tog = document.querySelector("nav.navbar .navbar-toggler");
+  if (tog) tog.parentNode.insertBefore(mob, tog);
+  if (right) right.parentNode.insertBefore(box, right.nextSibling);
+  else (document.querySelector("#navbarCollapse") || document.querySelector("nav.navbar")).appendChild(box);
+})();
+</script>

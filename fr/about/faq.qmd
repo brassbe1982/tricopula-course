@@ -1,0 +1,58 @@
+---
+title: "Questions fréquentes"
+---
+
+::: {.callout-note collapse="false" appearance="simple"}
+## Pourquoi trois résultats, et pourquoi une copule ?
+Parce que les questions importantes portent souvent sur plusieurs résultats à la fois : tous les objectifs atteints, tous les risques réalisés ensemble. Une copule laisse à chaque résultat sa propre loi et sa propre régression, et ne modélise que ce qui reste : leur dépendance à covariables données. Trois est le périmètre du package : assez pour les dimensions économique, sociale et environnementale, et encore estimable conjointement avec des scores analytiques.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Quels prérequis ?
+La régression et le maximum de vraisemblance, les fonctions de répartition et les quantiles, et une pratique de R. Aucune connaissance préalable des copules n'est supposée : la semaine 3 part du théorème de Sklar.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## RStudio ou Positron ?
+L'un ou l'autre. Les TP sont des documents Quarto et des scripts R, et ils fonctionnent dans les deux. Voir le [guide d'installation](../labs/setup.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Que veulent dire est, sim, truth, MC et diag ?
+Ce sont des étiquettes. Chaque chiffre du cours indique s'il s'agit d'une estimation sur données réelles, d'une simulation, de la vraie valeur d'un simulateur, d'un résumé de Monte Carlo ou d'un diagnostic. Voir [Étiquettes](../resources/evidence-labels.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Combien de temps prennent les calculs ?
+La plupart des TP se compilent en moins de deux minutes sur un ordinateur portable ; le TP d'atteinte conjointe de la semaine 9 en prend environ sept. L'ajustement du panel à effets aléatoires et l'ajustement spatial prennent chacun cinq à sept minutes : en séance, ils sont lus dans des résultats fournis avec le package et réajustés à la maison.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Où obtenir TriCopula 3.0.0 ?
+Les étudiants inscrits reçoivent la version 3.0.0 du responsable du cours, avec le script d'installation. La version publique du package sur GitHub (0.17.x) ne couvre que les semaines en coupe transversale. Voir [Package](../resources/package.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Puis-je utiliser des données de mon organisation ?
+Oui, dans le parcours professionnel, le projet final peut porter sur une question de votre organisation. Si les données sont confidentielles, vous simulez des données de même structure avec les simulateurs du package, et le travail est noté sur la méthode et la présentation.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Existe-t-il une version doctorale ?
+Oui. Le [parcours doctoral](../tracks/doctoral.qmd) utilise les mêmes documents, avec le niveau d'approfondissement obligatoire et un projet final méthodologique sur un des problèmes ouverts du [programme de recherche](../resources/agenda.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Comment le cours est-il évalué ?
+TP 25 %, quiz hebdomadaires 5 %, examen de mi-parcours à domicile 20 %, note méthodologique critique 15 % et projet final 35 %. Voir [Évaluations](../assessments/index.qmd).
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Quand commence-t-il, et combien coûte-t-il ?
+Le cours est proposé au College of Business de l'Université d'Al Ain. Les dates, les frais et les modalités d'admission seront fixés lors de son adoption. [Manifestez votre intérêt](../tracks/register.qmd) pour être prévenu dès leur confirmation.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Le cours existe-t-il en français ?
+Ce site est disponible en français et en anglais (bouton FR | EN en haut de chaque page). Le cours est enseigné en anglais, et les diapositives, les TP et les évaluations sont en anglais.
+:::

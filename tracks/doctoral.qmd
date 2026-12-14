@@ -1,0 +1,34 @@
+---
+title: "Doctoral research track"
+description: "The same course as a research methods course: compulsory extensions and a methods capstone on an open problem."
+---
+
+::: {.lead}
+For PhD and DBA students in economics, finance, management and sustainability who model several outcomes of the same firms, households or regions, and for researchers who want to use or extend copula regression.
+:::
+
+## How the track differs
+
+- **Extension tier compulsory.** Part C of every lab: derivations checked numerically (Kendall's tau, tail dependence, orthant probabilities), small Monte Carlo studies of coverage and efficiency, and misspecification experiments (a wrong margin, a symmetric copula on asymmetric tails, omitted country effects read as persistence).
+- **Primary literature.** The extension readings of each week: Joe, Czado, Aas and co-authors, Marra and Radice, Godambe, Berk and co-authors, Wooldridge, Besag, Riebler and others.
+- **Methods capstone.** Take one open item of the research agenda, write the simulator first, design and run a Monte Carlo with replications chosen from target Monte Carlo standard errors, and apply the result to public data.
+
+## Example capstone topics (from the package's limitations)
+
+- A profile-likelihood interval for the Student-t degrees of freedom near the Gaussian limit, and its coverage.
+- Joint attainment with a fourth outcome: vine structure selection beyond three dimensions.
+- Discrete or mixed margins in a trivariate copula regression: what replaces the uniqueness of the copula.
+- Score-driven, time-varying dependence between income and emission shocks in a regional panel.
+- A spatial copula of the residuals, against the fields in the margins that the package uses now.
+
+See the [research agenda](../resources/agenda.qmd) for the full list and the [package](../resources/package.qmd) for the code base.
+
+| | |
+|---|---|
+| Credit | 3 credit hours, as the master's elective (credit in a doctoral programme is set by that programme) |
+| Assessment | As the master's track; the capstone is a methods paper of about 6,000 words with its code |
+| Outcome | A working-paper draft with a reproducible Monte Carlo and an application |
+
+::: {.callout-cta}
+[Register interest](register.qmd){.btn .btn-primary}
+:::

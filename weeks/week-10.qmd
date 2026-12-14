@@ -1,0 +1,8 @@
+---
+title: "Week 10. Panels I: gaps, lags and dynamic margins"
+---
+
+```{r}
+source("../R/site.R")
+week_page(10)
+```

@@ -1,0 +1,10 @@
+---
+title: "Les documents du cours sont consultables"
+date: 2026-12-14
+categories: [documents]
+description: "Les diapositives et les TP des quatorze semaines sont consultables sur la page du calendrier."
+---
+
+Les diapositives et les TP étudiants des quatorze semaines sont sur le [calendrier](../../schedule.qmd), pour que les futurs étudiants et les collègues voient exactement ce que le cours enseigne. Les corrigés sont publiés aux étudiants inscrits après la clôture de chaque TP.
+
+Nouveau dans R ou Quarto ? Commencez par le [guide d'installation](../../labs/setup.qmd).

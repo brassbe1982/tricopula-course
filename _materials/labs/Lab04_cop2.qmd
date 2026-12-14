@@ -1,0 +1,147 @@
+---
+title: "Lab 4: Vines and dependence that varies"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 4"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Compare)* Pair families and rotations by τ and by the corner of their tail dependence.
+2. *(Apply)* Simulate a C-vine with `tc_spec()` and `simulate()` and fit it with `tricopula(copula = "pcc")`.
+3. *(Analyse)* Recover a dependence parameter that varies with a covariate.
+4. *(Evaluate, should understand)* The simplifying assumption with `tc_simplifying_test()`.
+5. *(Apply, extension)* The effect of the root; a non-simplified vine.
+
+**Reading.** JSS article Sections 2.3 and 7; Czado (2019) Ch 4-5; deck D04.
+
+```{r}
+#| label: setup
+library(TriCopula)
+```
+
+# Part A. Must master
+
+## A1. Families and their τ
+
+For Clayton (θ = 2), Gumbel (θ = 2), Frank (θ = 5.74) and Joe (θ = 2.86) draw 2000 observations of the pair (1, 2) with `tc_rpcc()` (the other two pairs Gaussian with ρ = 0). Compute the sample τ and the corner frequencies Pr(U₂ ≤ 0.05 | U₁ ≤ 0.05) and Pr(U₂ > 0.95 | U₁ > 0.95).
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** Which families have their mass in the lower corner, which in the upper corner?
+
+*Your answer:*
+
+
+
+## A2. A rotation
+
+Draw 2000 pairs from `clayton90` with θ = 2 and from `gumbel180` with θ = 2. Report τ and describe each corner.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## A3. A simulated vine with dependence on x
+
+Simulate n = 1000 rows from the vine of deck D04 (Clayton (1, 2) with log θ = log 1.5 + 0.6 x, Gumbel (1, 3) with θ = 1.8, Gaussian (2, 3 | 1) with ρ = 0.3; Gaussian margins) and fit it with the true families and `dependence = list(~ x, ~ 1, ~ 1)`.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## A4. Dependence at chosen x
+
+Use `predict(type = "dependence")` at x = −2, 0, 2 and compare θ₁₂ with 1.5 exp(0.6 x).
+
+```{r}
+#| label: task-A4
+# Your code here
+
+```
+
+# Part B. Should understand
+
+## B1. Is the variation needed?
+
+Fit the same vine with constant dependence and test it against `fit_x`. Also fit the trivariate Gaussian copula and compare the three with `tc_compare()`.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## B2. The simplifying assumption
+
+Run `tc_simplifying_test()` on `fit_c` with k = 4 and k = 6.
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. The root
+
+Fit the constant-dependence PCC with `root = 2` and `root = 3` (families chosen by `tc_select(..., root = "auto")`) and compare the log-likelihoods with the root-1 fit.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## C2. A non-simplified vine
+
+Fit `simplified = FALSE` on the constant-dependence vine and plot the conditional dependence as a function of u₁ with `tc_smooth()`.
+
+```{r}
+#| label: task-C2
+# Your code here
+
+```
+
+*Your answer:*
+
+

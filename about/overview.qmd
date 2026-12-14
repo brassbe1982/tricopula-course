@@ -1,0 +1,53 @@
+---
+title: "Course overview"
+description: "What the course covers, how it is taught and what you need to start."
+---
+
+Many questions in business and policy are joint. Is a region above its income, health and environmental thresholds at the same time? Does a firm with high output also pay high wages, given its capital? Will a region that falls short today meet all its targets in five years? This course teaches how to answer such questions with a joint model for three continuous outcomes, using the TriCopula R package. Each outcome has a **distributional regression**, with predictors for its location, scale and shape. A trivariate **copula** joins the three: Gaussian, Student-t, or a C-vine of pair copulas whose parameters may depend on covariates.
+
+The course climbs the package's model ladder:
+
+- **Cross-sections:** estimation, inference, model choice, smooth terms, weights, missing and censored data.
+- **Joint attainment:** thresholds and the probability that all of them are met together.
+- **Dynamic panels:** time-varying dependence, country random effects, transitions and resilience.
+- **Spatial panels:** BYM2 fields, joint risk surfaces and maps.
+
+Every method is first taught with a simulator whose truth is known, so that students see when an estimator works and when it does not. It is then applied to public or simulated data: the Spanish manufacturing firms of `plm::Snmesp`, the simulated regional data `tc_regions` and `tc_regions_panel`, and the North Carolina county map.
+
+The course holds one discipline throughout. Every number is labelled as an estimate (est), a simulation (sim), a simulator's truth (truth), a Monte Carlo summary (MC) or a diagnostic (diag). A fit that does not pass its checks is not reported. Intervals for tail quantities allow for the choice of the model. Each week ends with what it does not claim.
+
+## Course facts
+
+| | |
+|---|---|
+| Course title | Joint Outcomes with Copula Regression in R: Trivariate Distributional Models for Cross-sections, Panels and Maps |
+| Course code | Assigned on adoption |
+| Level | Master's (EQF / FHEQ level 7), with a doctoral research track and a professional certificate track |
+| Proposed programme | Elective in the Master of Science in Business Data Analytics, Al Ain University (subject to approval) |
+| Credit value | 3 credit hours |
+| Contact time | 14 weeks; 3 hours a week (90-minute concept session and 90-minute R lab) |
+| Independent study | About 7 hours a week: reading, lab completion, assessments |
+| Delivery language | English. This website is also available in French |
+| Course leader | Prof. Ibrahim Niankara, Professor of Applied Economics and Digital Innovation |
+| Office hours and contact | By appointment; <Ibrahim.niankara@aau.ac.ae>. See [Course leader](instructor.qmd) |
+
+## How it is taught
+
+- Concept sessions open with a recap and an opening question, present each model through equations and live R output, and close with checks for understanding, common misconceptions and an exit question.
+- R labs are Quarto documents in three tiers: must master (Part A), should understand (Part B) and extension (Part C). Students submit the rendered file.
+- Simulators with known truth are the main laboratory method: estimate, compare with the truth in standard-error units, and see what a wrong margin, a wrong copula or an omitted effect does.
+- Week 13 integrates the evidence (the Monte Carlo campaigns behind the package, the reporting standard, Shiny tools) and Week 14 the research agenda.
+
+## Prerequisites
+
+- Regression and maximum likelihood; distribution functions and quantiles.
+- Working knowledge of R: data frames, functions, packages. No prior knowledge of copulas is assumed: Week 3 teaches them from Sklar's theorem.
+- Software: R 4.1 or later; RStudio or Positron; Quarto (bundled with both); the TriCopula package, version 3.0.0, provided to enrolled students. Run the [setup script](../labs/setup.qmd) before Week 1.
+
+## Core resources
+
+- **Article.** Niankara, I. *TriCopula: Joint Maximum-Likelihood Estimation of Trivariate Copula Distributional Regression Models in R* (article for the Journal of Statistical Software, version 3.0.0; submission draft).
+- **Software.** The [TriCopula R package](../resources/package.qmd), version 3.0.0, its four vignettes and its reference manual, and the course's [Shiny explorer](../resources/shiny.qmd).
+- **Standard texts.** Joe (2014), *Dependence Modeling with Copulas*; Czado (2019), *Analyzing Dependent Data with Vine Copulas*; Nelsen (2006), *An Introduction to Copulas*.
+- **Materials.** Slides, Quarto labs, data dictionary and setup script, released [week by week](../schedule.qmd).
+- <a href="../materials/docs/Syllabus_Joint_Outcomes_Copula_Regression.docx" download>Syllabus (Word)</a> · [Reading list](../resources/readings.qmd)

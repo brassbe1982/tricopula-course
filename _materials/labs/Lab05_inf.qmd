@@ -1,0 +1,124 @@
+---
+title: "Lab 5: Estimation and inference"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 5"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Fit a model by FML and by IFM and read `tc_diagnostics()`.
+2. *(Compare)* Model-based, sandwich, Godambe and bootstrap standard errors.
+3. *(Analyse, should understand)* Run a small Monte Carlo of coverage and efficiency for FML and IFM.
+4. *(Evaluate, extension)* The behaviour of the Student-t degrees of freedom on Gaussian data (decision D7).
+
+**Reading.** JSS article Sections 3-4; WP1.6 report; deck D05.
+
+**Labels.** Simulated data: **sim**; simulator inputs: **truth**; Monte Carlo summaries: **MC** (give R).
+
+```{r}
+#| label: setup
+library(TriCopula)
+fm <- list(income ~ urban + density, educ ~ urban + coastal, env ~ urban + density + coastal)
+mg <- c("lognormal", "beta", "gaussian")
+```
+
+# Part A. Must master
+
+## A1. A design with strong dependence
+
+Fit a Gaussian-copula model to `tc_regions`, take it as a simulator with `tc_spec(from = )`, and raise the correlation of the pair (1, 2) to 0.9 by changing the coefficient `atanh_partial_rho12`. Simulate one data set of 600 rows.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+## A2. FML, IFM and the diagnostics
+
+Fit the model to `d1` by FML and by IFM. Print `tc_diagnostics()` of the FML fit and a table of both estimates and SEs for the first margin and the dependence.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+**Question.** For which parameters is the IFM standard error larger, and by how much?
+
+*Your answer:*
+
+
+
+## A3. Sandwich standard errors
+
+Compute the ratio of sandwich to model-based SEs for the FML fit.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. A small Monte Carlo
+
+Simulate R = 40 data sets from `sp`, fit FML and IFM to each, and report for `margin1_urban` and `atanh_partial_rho12`: the mean estimate, the empirical SD, the mean SE, the coverage of 95 % Wald intervals, and the efficiency RMSE(FML)²/RMSE(IFM)². (About one minute.)
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+**Question.** Interpret the coverages and the efficiencies. How precise are they?
+
+*Your answer:*
+
+
+
+## B2. Godambe against the bootstrap
+
+For one data set, compare the Godambe SEs of the IFM fit with nonparametric bootstrap SEs of the IFM fit (B = 50).
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. ν on Gaussian data
+
+Simulate 15 data sets from the Gaussian-copula fit `fit0` and fit a Student-t copula to each. Record the estimated ν and whether its SE is available. (About two minutes.)
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

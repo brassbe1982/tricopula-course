@@ -1,0 +1,28 @@
+---
+title: "Capstone project"
+description: "Answer one joint question with a reproducible analysis, at the strength the evidence allows."
+---
+
+| | |
+|---|---|
+| Weight | 35% (proposal, presentation, report or tool) |
+| Milestones | Proposal Week 9 · clinic Week 13 · presentation Week 14 · final Week 15 |
+| Work | Teams of 2-3 with a team charter and peer evaluation, or individual on the professional track |
+| CLOs | CLO5, CLO6, CLO7 |
+
+## Two formats
+
+| | Option A: report | Option B: Shiny tool |
+|---|---|---|
+| Deliverable | Quarto report, about 4,000 words | Shiny app on TriCopula with a 2,000-word technical note |
+| Typical question | How likely is it that all targets are met together, and why? | How does joint risk change with inputs a manager supplies? |
+
+## Every project includes
+
+- A joint question in one sentence and the decision-maker who would act on the answer.
+- Public data with their licence, or simulated data that mimic confidential data.
+- A check on simulated data with known truth (on the doctoral track, a small Monte Carlo).
+- The reporting standard of Week 13, ticked: `tc_diagnostics()`, PIT checks, selection-aware intervals and the checks of the model used.
+- A section on what the analysis does not claim, and a one-page decision memo.
+
+<a href="../materials/docs/Capstone_brief.docx" download>Capstone brief (Word)</a> · <a href="../materials/docs/Capstone_template.qmd" download>Quarto template</a> · [Shiny tools](../resources/shiny.qmd)

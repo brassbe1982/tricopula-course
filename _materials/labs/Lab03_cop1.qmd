@@ -1,0 +1,134 @@
+---
+title: "Lab 3: Gaussian and Student-t copulas"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 3"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Draw from trivariate Gaussian and Student-t copulas with `tc_rcopula()`.
+2. *(Compute)* Kendall's τ from the copula parameter and compare it with sample values.
+3. *(Show)* That Pearson's r changes under monotone transformations while τ does not.
+4. *(Compare)* Tail behaviour of the two copulas by conditional corner frequencies.
+5. *(Apply, should understand)* Fit Gaussian and Student-t copulas to `tc_regions` and compare τ, tail dependence and ν with the truth.
+6. *(Analyse, extension)* Study the tail-dependence function λ(q) as q → 0.
+
+**Reading.** JSS article Section 2.2; Joe (2014) Ch 4; deck D03.
+
+**Labels.** Draws and estimates on simulated data: **sim**; formula values at the generating parameters: **truth**.
+
+```{r}
+#| label: setup
+library(TriCopula)
+R <- attr(tc_regions, "truth")$R
+R
+```
+
+# Part A. Must master
+
+## A1. Draws and Kendall's τ
+
+Draw 3000 observations from a Gaussian copula and from a Student-t copula with 4 df, both with correlation matrix `R`. For each of the three pairs compute the sample τ and the formula (2/π) arcsin ρ.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** Do the degrees of freedom change τ?
+
+*Your answer:*
+
+
+
+## A2. Pearson's r under transformations
+
+For the pair (1, 2) of the Gaussian draws compute Pearson's r and Kendall's τ of (i) the uniforms, (ii) the normal scores `qnorm()`, (iii) `exp(5 * u1)` and `u2^4`.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+**Question.** Which column changes, and why?
+
+*Your answer:*
+
+
+
+## A3. Corners
+
+Compute the conditional frequency Pr(U₂ ≤ q | U₁ ≤ q) for the pair (1, 2) at q = 0.10, 0.05 and 0.01 for both copulas.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+**Question.** How do the two rows behave as q falls, and what is the limit for the t copula?
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. Fits to tc_regions
+
+Fit the model with log-normal, Beta and Gaussian margins (formulas as in Week 2) with a Gaussian and with a Student-t copula. Report the LR test, `tc_dependence()` of the t fit, `tc_tau(se = "delta")` and `tc_taildep()`.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+**Question.** Compare ρ₁₂, ρ₁₃, ρ₂₃ and ν with the truth (0.55, −0.25, 0.15, 6) in SE units.
+
+*Your answer:*
+
+
+
+## B2. Rank correlations implied by the fit
+
+Compute `tc_rho_s()` for the t fit and compare it with the sample Spearman correlations of the PITs (`tc_pit()`).
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. λ(q) as q → 0
+
+With 200,000 draws from each copula, plot Pr(U₂ ≤ q | U₁ ≤ q) for q from 0.2 down to 0.002 on a log scale, with the t limit as a horizontal line.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

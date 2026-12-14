@@ -1,0 +1,34 @@
+---
+title: "Examen de mi-parcours"
+description: "Un examen à domicile de 48 heures sur les semaines 1 à 6, avec une partie R."
+---
+
+| | |
+|---|---|
+| Poids | 20 % |
+| Publication | Semaine 7 |
+| Durée | 48 heures à partir de la publication |
+| Périmètre | Semaines 1 à 6 : marges, copules, vignes, estimation et inférence, choix du modèle |
+| Format | Six questions, 100 points, sur un jeu de données simulé de 700 entreprises ; rendre le `.html` produit et sa source `.qmd` (en anglais) |
+| Règles | Individuel, documents autorisés (article, vignettes, diapositives, TP, aide) |
+
+## Les six questions
+
+1. Marges : supports, tests de la PIT et sensibilité à la famille (15 points).
+2. Dépendance de rang : tau de Kendall et r de Pearson sous une transformation (15).
+3. Choisir la copule : gaussienne, de Student et une vigne sélectionnée, et la dépendance de queue qu'implique chacune (20).
+4. Une dépendance qui varie avec une covariable : la tester, la lire, la comparer à la vérité (20).
+5. Estimation et inférence : deux étapes contre estimation conjointe, écarts-types sandwich, diagnostics (15).
+6. Inférence après sélection : quels intervalles sont touchés, et le bootstrap avec sélection (15).
+
+## Barème
+
+Pour chaque question, environ la moitié des points va au code qui s'exécute et renvoie le bon objet, environ un tiers à l'interprétation, et le reste aux étiquettes sur chaque chiffre. Les erreurs reportées ne sont pas pénalisées deux fois.
+
+## Se préparer
+
+- Refaire la partie A des TP 1 à 6 depuis une session R vierge.
+- S'entraîner à lire `tc_diagnostics()` et la table de sélection de `tc_select()`.
+- Revoir la diapositive « What this week does not claim » à la fin de chaque présentation.
+
+Le sujet est publié sur la page du cours au début des 48 heures.

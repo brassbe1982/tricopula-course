@@ -1,0 +1,22 @@
+---
+title: "Labels: every number carries one"
+description: "est, sim, truth, MC and diag: the evidence discipline of the course."
+---
+
+Every number in the course, on a slide, in a lab answer or in a student's report, carries one of five labels.
+
+| Label | Meaning | Example |
+|---|---|---|
+| [est]{.label-chip} | An estimate on real data, with its standard error | The partial correlation −0.45 of employment and wages given output for 738 Spanish firms (`plm::Snmesp`, 1990) |
+| [sim]{.label-chip} | A simulation input, or an estimate on simulated data | Any coefficient fitted on `tc_regions` |
+| [truth]{.label-chip} | The true value of a simulator | The copula correlation 0.55 of income and education in `attr(tc_regions, "truth")` |
+| [MC]{.label-chip} | A Monte Carlo summary, with the number of replications and the version | Coverage of the copula log-degrees of freedom 0.86-0.91 at ν = 30, n = 1000 (Generation 1 campaign) |
+| [diag]{.label-chip} | A diagnostic or test | A PIT test p-value, a likelihood-ratio statistic, `tc_simplifying_test()` |
+
+## The rules behind the labels
+
+- Never present a sim, truth or MC number as an estimate of anything in the world.
+- A fit that does not pass `tc_diagnostics()` is not reported as an estimate. The failure is reported instead.
+- Intervals for tail dependence and joint tail probabilities allow for the choice of the copula (the bootstrap with selection).
+- Licensed data are not used; results on them are quoted only as aggregates, with the source named.
+- Each week ends with what it does not claim.

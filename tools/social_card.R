@@ -1,0 +1,12 @@
+# Social card (1200 x 630) for link previews. Run from site/: Rscript tools/social_card.R
+png("images/social-card.png", 1200, 630, type = "cairo")
+par(mar = c(0, 0, 0, 0), bg = "#14453D"); plot.new(); plot.window(c(0, 1200), c(0, 630), xaxs = "i", yaxs = "i")
+segments(c(960, 960, 830), c(430, 430, 200), c(830, 1090, 1090), c(200, 200, 200), col = "#D98E04", lwd = c(9, 9, 6), lty = c(1, 1, 2))
+points(c(960, 830, 1090), c(430, 200, 200), pch = 19, cex = 6, col = "white")
+text(70, 470, "Joint Outcomes with", adj = 0, col = "white", cex = 5.0, font = 2, family = "serif")
+text(70, 395, "Copula Regression in R", adj = 0, col = "white", cex = 5.0, font = 2, family = "serif")
+text(70, 300, "Three outcomes, one model: cross-sections,", adj = 0, col = "#D5ECE6", cex = 2.5)
+text(70, 255, "joint attainment, panels and maps", adj = 0, col = "#D5ECE6", cex = 2.5)
+rect(70, 120, 560, 175, col = "#D98E04", border = NA); text(90, 147, "Built on the TriCopula R package", adj = 0, col = "#14453D", cex = 2.1, font = 2)
+text(70, 60, "Prof. Ibrahim Niankara  |  Al Ain University  |  BRASS Digital Lab", adj = 0, col = "#9FC8BD", cex = 1.8)
+dev.off()

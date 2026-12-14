@@ -1,0 +1,25 @@
+---
+title: "Programme de recherche"
+description: "Ce que TriCopula 3.0.0 ne fait pas encore, et pourquoi chaque point est difficile."
+---
+
+Le package documente ses limites dans `?tc_limitations`, et ses articles se terminent par ce qu'ils laissent ouvert. Ce sont des questions, pas des résultats, et des sujets naturels de projets finaux doctoraux.
+
+| Niveau | Pas encore fait | Pourquoi c'est difficile |
+|---|---|---|
+| Résultats | Plus de trois résultats ; marges discrètes ou mixtes discrètes-continues | Périmètre du package ; avec des marges discrètes, la copule n'est plus unique |
+| Copule | Un intervalle de vraisemblance profilée pour les degrés de liberté de Student près de la limite gaussienne ; l'IFM pour les vignes non simplifiées | La vraisemblance est plate en ν quand ν grandit ; l'estimateur en deux étapes demande un autre conditionnement |
+| Inférence | Intervalles et tests exacts pour les termes lisses ; sélection après termes lisses ; bootstrap des ajustements de panel | Incertitude des paramètres de lissage ; coût du réajustement de la sélection |
+| Panels | Retards dans les prédicteurs d'échelle, de forme ou de copule ; retards croisés ; transitions non linéaires ; effets aléatoires sur les paramètres d'échelle ou de copule | Calcul et identification |
+| Cartes | Retards spatiaux des résultats ; copules spatiales des résidus ; modèle de Leroux ; interactions espace-temps de Knorr-Held de types II à IV | Identification face aux champs dans les marges |
+| Données | Une base de données régionale ouverte | Les données des articles ne peuvent pas être partagées |
+
+## D'une limite à un projet final
+
+- **Résultats discrets.** Trois décisions binaires d'un ménage, comme dans les études appliquées de l'auteur : qu'est-ce qui remplace l'unicité de la copule ?
+- **Une quatrième dimension.** L'éducation à côté du revenu, de la santé et de l'environnement : structures de vignes en plus grande dimension.
+- **ν vers l'infini.** Un intervalle profilé ou par le score pour les degrés de liberté, avec sa couverture par Monte Carlo.
+- **Dépendance dans le temps.** Des copules dynamiques pilotées par le score pour le lien entre chocs de revenu et d'émissions.
+- **Données ouvertes.** Une analyse d'atteinte conjointe refaite sur une base régionale ouverte.
+
+Voir le [parcours doctoral](../tracks/doctoral.qmd) pour la façon dont ces questions deviennent des projets finaux.

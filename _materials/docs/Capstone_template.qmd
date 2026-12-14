@@ -1,0 +1,97 @@
+---
+title: "Capstone: <your question in one line>"
+subtitle: "Joint Outcomes with Copula Regression in R"
+author: "<team members>"
+date: today
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-fold: true
+    embed-resources: true
+execute:
+  echo: true
+  warning: true
+---
+
+<!-- Template for format A (report) and for the technical note of format B (Shiny tool).
+     Every number in the text must come from inline R, and every number carries a label:
+     est (estimate on real data), sim, truth, MC or diag. Delete these comments. -->
+
+```{r}
+#| label: setup
+#| include: false
+library(TriCopula)
+set.seed(1)                       # state every seed you use
+pkg <- as.character(packageVersion("TriCopula"))
+```
+
+# Question and decision
+
+One paragraph: the organisational, policy or methodological question, stated as a **joint** question, who would act on the answer, and the quantity that answers it (a joint or tail probability, a dependence parameter, a marginal effect, a transition or resilience probability, a coverage rate).
+
+# Data
+
+Source, licence and citation; units, periods, neighbourhoods; the three outcomes and their supports; how variables were built (code below). If the data are licensed, do not submit them: say how to obtain them. If they are simulated to stand in for confidential data, say so and describe the structure they mimic. A data contract (`tc_contract()`, `tc_data()`, `tc_data_report()`) is recommended.
+
+```{r}
+#| label: data
+# d <- ...
+# ct <- tc_contract(E = tc_outcome(...), S = tc_outcome(...), ENV = tc_outcome(...), unit_id = "...")
+# tc_data_report(tc_data(d, ct))
+```
+
+# Model and its choice
+
+Margins (families, predictors for location, scale and shape, links), copula (family, dependence predictors, vine root), and for panels or maps the dynamics, random effects or fields. How each choice was made (theory, `tc_margin_sensitivity()`, `tc_select()`, LR tests) and which alternatives you kept as sensitivity analyses.
+
+# A check on simulated data with known truth
+
+Simulate data with the structure of your application (`tc_spec()` + `simulate()`, `tc_panel_spec()`, or the fitted model with `tc_spec(from = fit)`), fit your specification and compare with the truth in SE units. For a methods capstone, this section is a small Monte Carlo (quantities, performance measures, replications chosen from target Monte Carlo standard errors, seeds).
+
+```{r}
+#| label: sim-check
+```
+
+# Results
+
+```{r}
+#| label: fit
+# fit <- tricopula(...) / tricopula_panel(...) / tricopula_spatial(...)
+# tc_dependence(fit); tc_joint_risk(fit, thr, ...)
+```
+
+Report the answer to the question first, with its interval and label. Then the supporting parameters.
+
+# Diagnostics (the reporting standard of Week 13)
+
+Tick every line that applies to your model and show the evidence.
+
+| Item | Done | Evidence |
+|---|---|---|
+| `tc_diagnostics()`: convergence, gradient, positive-definite information | [ ] | |
+| Margins: supports checked; PIT histograms and `tc_pit_tests()`; family sensitivity | [ ] | |
+| Copula: family justified (theory and AIC); Gaussian against Student-t LR test; tail dependence with the family's caveat | [ ] | |
+| Vines: `tc_simplifying_test()` | [ ] | |
+| Model-based against sandwich SEs; two-stage against joint estimates | [ ] | |
+| Selection: intervals for tail quantities from `tc_bootstrap(select = TRUE)` or the reason they are not needed | [ ] | |
+| Extensions: smooth edf and corrected intervals; weights type; missing-data policy; `tc_cens_check()` | [ ] | |
+| Panels: gap policy; `tc_check_leakage()`; `tc_serial_check()`; initial-condition treatment; random effects or the reason for none | [ ] | |
+| Maps: `tc_nb_summary()` (components, islands, policy); sensitivity to the graph | [ ] | |
+| Every number labelled; package version `r pkg`; seeds stated; `fit$provenance` printed | [ ] | |
+
+# What this analysis does not claim
+
+At least three statements, including the entries of `?tc_limitations` that apply.
+
+# Decision memo (at most one page)
+
+For a non-technical reader: the question, the answer with its uncertainty, what to do and what not to conclude.
+
+# Reproducibility
+
+```{r}
+#| label: session
+# str(fit$provenance)
+sessionInfo()
+```

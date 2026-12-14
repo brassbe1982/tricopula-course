@@ -1,0 +1,62 @@
+---
+title: "Learning outcomes"
+description: "Seven course learning outcomes, their Bloom levels and their map to programme outcomes."
+---
+
+## Course learning outcomes
+
+On completing the course, students will be able to:
+
+| CLO | Outcome | Bloom level |
+|---|---|---|
+| CLO1 | Explain why joint outcomes need a joint model (Sklar's theorem, margins versus dependence) and label every number (est, sim, truth, MC, diag) | Understand |
+| CLO2 | Specify and estimate distributional regression margins (10 families, a predictor for every parameter, links) and check them with PIT diagnostics | Apply |
+| CLO3 | Specify, estimate and interpret trivariate Gaussian, Student-t and C-vine copulas with covariate-dependent dependence, and compute Kendall's tau, tail dependence and joint probabilities | Apply / Analyse |
+| CLO4 | Choose estimators and inference (full ML, IFM with Godambe SEs, sandwich, bootstrap, inference after selection) and evaluate the simplifying assumption and model choice | Analyse / Evaluate |
+| CLO5 | Analyse longitudinal and spatial joint outcomes: panel data with gap policies, dynamic margins, time-varying dependence, random effects, transitions and resilience, neighbourhood structures and spatial risk surfaces | Analyse |
+| CLO6 | Evaluate what a model can and cannot deliver, using Monte Carlo evidence, the limitations catalogue and diagnostics | Evaluate |
+| CLO7 | Design and deliver a reproducible joint-risk analysis (Quarto report or Shiny tool) with honest uncertainty | Create |
+
+## Map to programme learning outcomes
+
+The course is proposed as an elective in the MSc Business Data Analytics at Al Ain University (subject to approval). I = introduced, P = practised, M = mastered.
+
+| CLO | PLO1 | PLO2 | PLO3 | PLO4 | PLO5 | PLO6 | PLO7 | PLO8 |
+|---|---|---|---|---|---|---|---|---|
+| CLO1 | I |  |  |  | I |  | I |  |
+| CLO2 | P |  |  |  |  |  | P |  |
+| CLO3 | P | I | I |  |  |  | P |  |
+| CLO4 |  |  | P |  |  |  | M |  |
+| CLO5 | P | P | P |  | P | I | P |  |
+| CLO6 |  |  | M |  | P |  | M |  |
+| CLO7 |  | M | M | P | M | P |  | P |
+
+PLO5 (ethics and sustainability) is strong here: the applications ask whether economic, social and environmental targets are met together, and licensed data are never redistributed.
+
+::: {.callout-note collapse="true"}
+## The eight programme learning outcomes
+- PLO1: Examine business situations using data analytics, big data and machine learning in local and global contexts.
+- PLO2: Demonstrate effective communication skills by presenting complex business data and insights through advanced technology and data visualization tools.
+- PLO3: Synthesize critical thinking and problem-solving skills to develop innovative, data-driven solutions to business challenges.
+- PLO4: Manage professional teams and build relationships reflecting on socio-cultural norms to achieve strategic goals.
+- PLO5: Appraise practices of ethics, corporate social responsibility and sustainability in business decisions through data insights and ethical considerations.
+- PLO6: Apply integrated knowledge and advanced skills needed in General Management through data analytics tools across various business functions.
+- PLO7: Develop research and analytical skills to address complex business problems using statistical and analytics techniques.
+- PLO8: Plan organizational change initiatives using data analytics to drive decisions in dynamic business environments.
+:::
+
+## How the outcomes are assessed
+
+```{r}
+source("../R/site.R")
+assessment_table()
+```
+
+Each component has an analytic rubric with four levels (excellent, proficient, developing, insufficient). See [Assessments](../assessments/index.qmd).
+
+## Quality controls
+
+- Every number on a slide is computed by its deck script against TriCopula 3.0.0, or quoted with its label from the package's article or validation reports. Each deck's run log is kept with the course materials.
+- Every function named in the materials is an exported function of the package (62 distinct functions, checked by script).
+- Every lab's solutions and the midterm render without warnings or errors, and the numbers in written answers are produced by the code.
+- Methods are taught on simulators with known truth before they meet data; licensed data are never used or redistributed.

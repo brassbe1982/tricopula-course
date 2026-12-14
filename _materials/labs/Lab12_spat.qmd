@@ -1,0 +1,131 @@
+---
+title: "Lab 12: Spatial fields and joint risk maps"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 12"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Construct)* Neighbourhood graphs (queen, rook, k-nearest) and read their summaries.
+2. *(Interpret)* A stored spatial copula panel: dynamics, field SDs and spatial shares.
+3. *(Apply)* A joint-risk map with uncertainty hatching, LISA clusters and early warnings.
+4. *(Communicate, should understand)* A map caption for a regional authority.
+5. *(Evaluate, extension, at home)* The fit with another neighbourhood graph.
+
+**Reading.** Article 3 Sections 2-5; vignette `sustainability-spatial`; deck D12.
+
+**Labels.** County boundaries are real (sf); all outcomes are simulated: **sim**.
+
+```{r}
+#| label: setup
+library(TriCopula)
+nc <- sf::st_read(system.file("shape/nc.shp", package = "sf"), quiet = TRUE)
+x <- readRDS(system.file("extdata", "spatial_vignette.rds", package = "TriCopula"))
+```
+
+# Part A. Must master
+
+## A1. Three neighbourhood graphs
+
+Build queen and rook contiguity graphs of the 100 counties and a 5-nearest-neighbour graph of their centroids (`tc_nb()` takes a matrix of coordinates for `type = "knn"`), and compare their summaries.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** Which graph has the most links, and does any have islands or several components?
+
+*Your answer:*
+
+
+
+## A2. The stored fit
+
+Print the field summary and the dynamics of the stored spatial fit and compare with the truth (income field SD 0.25, share 0.8; life-expectancy field SD 1.5, share 0.6; φ = 0.8, 0.7, 0.6).
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## A3. The risk map
+
+Draw the map of joint deprivation with `tc_map()`, with hatching for the most uncertain counties.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+## A4. Clusters and early warnings
+
+Compute LISA clusters of the deprivation probabilities (FDR 5 %) and print the early-warning table.
+
+```{r}
+#| label: task-A4
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. A caption for an authority
+
+Write a caption of at most 60 words for the map of A3, with labels.
+
+*Your answer:*
+
+
+
+## B2. Sensitivity of the clusters to the graph
+
+Recompute the LISA clusters with the rook and the k = 5 graphs and compare the number of significant counties.
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension (at home)
+
+## C1. Refit with rook contiguity
+
+Refit the stored panel (`x$data`) with the rook graph (about 6 minutes) and compare the field SDs.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

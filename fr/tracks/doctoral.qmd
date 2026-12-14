@@ -1,0 +1,34 @@
+---
+title: "Parcours de recherche doctoral"
+description: "Le même cours comme cours de méthodes de recherche : approfondissements obligatoires et projet final méthodologique sur un problème ouvert."
+---
+
+::: {.lead}
+Pour les doctorants (PhD et DBA) en économie, finance, gestion et développement durable qui modélisent plusieurs résultats des mêmes entreprises, ménages ou régions, et pour les chercheurs qui veulent utiliser ou prolonger la régression par copules.
+:::
+
+## Ce qui change
+
+- **Approfondissement obligatoire.** La partie C de chaque TP : dérivations vérifiées numériquement (tau de Kendall, dépendance de queue, probabilités d'orthants), petites études de Monte Carlo de couverture et d'efficacité, et expériences de mauvaise spécification (une mauvaise marge, une copule symétrique sur des queues asymétriques, des effets pays omis pris pour de la persistance).
+- **Littérature primaire.** Les lectures d'approfondissement de chaque semaine : Joe, Czado, Aas et coauteurs, Marra et Radice, Godambe, Berk et coauteurs, Wooldridge, Besag, Riebler et d'autres.
+- **Projet final méthodologique.** Prendre un point ouvert du programme de recherche, écrire d'abord le simulateur, concevoir et exécuter une étude de Monte Carlo dont le nombre de réplications est fixé par les erreurs-types de Monte Carlo visées, et appliquer le résultat à des données publiques.
+
+## Exemples de sujets (issus des limites du package)
+
+- Un intervalle de vraisemblance profilée pour les degrés de liberté de la copule de Student près de la limite gaussienne, et sa couverture.
+- L'atteinte conjointe avec un quatrième résultat : choix de la structure de vigne au-delà de trois dimensions.
+- Des marges discrètes ou mixtes dans une régression par copule trivariée : ce qui remplace l'unicité de la copule.
+- Une dépendance pilotée par le score, variable dans le temps, entre les chocs de revenu et d'émissions dans un panel régional.
+- Une copule spatiale des résidus, face aux champs dans les marges qu'utilise aujourd'hui le package.
+
+Voir le [programme de recherche](../resources/agenda.qmd) pour la liste complète et le [package](../resources/package.qmd) pour le code.
+
+| | |
+|---|---|
+| Crédits | 3 heures-crédits, comme le module de master (les crédits d'un programme doctoral sont fixés par ce programme) |
+| Évaluation | Comme le parcours master ; le projet final est un article méthodologique d'environ 6 000 mots avec son code |
+| Résultat | Un projet de document de travail, avec une étude de Monte Carlo reproductible et une application |
+
+::: {.callout-cta}
+[Être informé](register.qmd){.btn .btn-primary}
+:::

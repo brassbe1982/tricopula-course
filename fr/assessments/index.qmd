@@ -1,0 +1,47 @@
+---
+title: "Évaluations"
+description: "Cinq éléments, chacun avec une grille analytique reliée aux acquis d'apprentissage."
+---
+
+```{r}
+source("../../R/site.R")
+assessment_table()
+```
+
+| Élément | Consignes | Grille |
+|---|---|---|
+| Portfolio de TP | [TP](../labs/index.qmd) | Grille 1 |
+| Quiz hebdomadaires | 10 questions par semaine, en ligne | Automatique |
+| Mi-parcours | [Examen de mi-parcours](midterm.qmd) | Barème 2 |
+| Note méthodologique critique | [Note méthodologique](methods-brief.qmd) | Grille 3 |
+| Projet final | [Projet final](capstone.qmd) | Grilles 4-7 |
+
+Toutes les grilles : <a href="../../materials/docs/Rubrics.docx" download>Grilles (Word, en anglais)</a>. Chaque grille a quatre niveaux : excellent, maîtrisé, en progrès et insuffisant.
+
+## Deux règles valables partout
+
+- Un chiffre présenté comme une estimation alors qu'il s'agit d'une entrée ou d'une sortie de simulation, ou un ajustement rapporté alors qu'il ne passe pas tc_diagnostics(), plafonne le critère d'étiquetage à *en progrès*.
+- Un code qui ne s'exécute pas depuis une session R vierge plafonne le critère de reproductibilité à *en progrès*.
+
+## Usage de l'IA générative
+
+Vous pouvez utiliser des outils d'IA pour apprendre plus vite, pourvu que la modélisation reste la vôtre. Les règles ci-dessous s'appliquent à toutes les évaluations, avec les règles d'intégrité académique de l'Université d'Al Ain.
+
+**Autorisé, avec déclaration**
+
+- Utiliser un assistant d'IA pour expliquer un concept, une proposition ou un message d'erreur, ou pour suggérer ou déboguer du code R et Quarto.
+- Utiliser l'IA pour vérifier la grammaire et la clarté d'un texte que vous avez écrit vous-même.
+
+**Interdit**
+
+- Rendre comme votre propre analyse un texte, un code, des figures ou des réponses générés par IA sans le déclarer.
+- Utiliser un outil d'IA pour répondre aux quiz, ou partager l'examen de mi-parcours ou ses réponses.
+- Laisser l'IA inventer des chiffres, des résultats ou des références. Une citation fabriquée ou invérifiable, ou un chiffre sans source traçable, est traité comme un manquement à l'intégrité académique, quel qu'en soit l'auteur.
+- Téléverser des données confidentielles de votre organisation, ou le travail d'une autre personne, vers un service d'IA externe. Dans le projet final, utilisez plutôt les simulateurs du package.
+
+**Ce dont vous restez responsable**
+
+- Chaque chiffre rapporté doit être produit par votre propre code dans une session R vierge et porter la bonne étiquette (est, sim, truth, MC ou diag). « L'IA l'a dit » n'est pas une source.
+- Vous devez pouvoir expliquer et reproduire toute partie de votre travail lors d'un bref contrôle oral, si on vous le demande.
+
+**Comment déclarer.** Terminez chaque TP, la note méthodologique et le projet final par une courte *déclaration d'usage de l'IA* : l'outil et sa version, l'usage que vous en avez fait, et les parties du travail concernées. Écrivez « Aucun outil d'IA utilisé » le cas échéant. Un usage autorisé et déclaré n'est jamais pénalisé. Un usage non déclaré relève des procédures d'intégrité académique de l'université.

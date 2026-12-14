@@ -1,0 +1,3 @@
+# Instructor build of the French site: same public pages, written into the instructor site's fr/ folder.
+project:
+  output-dir: ../../_site-instructor/fr

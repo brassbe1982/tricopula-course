@@ -1,0 +1,8 @@
+---
+title: "Semaine 3. Copules I : gaussienne et Student, dépendance de rang et de queue"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(3, root = "../../")
+```

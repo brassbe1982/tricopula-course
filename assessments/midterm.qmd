@@ -1,0 +1,34 @@
+---
+title: "Midterm examination"
+description: "A 48-hour take-home on Weeks 1-6 with an R component."
+---
+
+| | |
+|---|---|
+| Weight | 20% |
+| Released | Week 7 |
+| Duration | 48 hours from release |
+| Scope | Weeks 1-6: margins, copulas, vines, estimation and inference, model choice |
+| Format | Six questions, 100 marks, on a simulated data set of 700 firms; submit the rendered `.html` and its `.qmd` source |
+| Rules | Individual, open book (article, vignettes, slides, labs, help pages) |
+
+## The six questions
+
+1. Margins: supports, PIT tests and family sensitivity (15 marks).
+2. Rank dependence: Kendall's tau and Pearson's r under a transformation (15).
+3. Choosing the copula: Gaussian, Student-t and a selected vine, and the tail dependence each implies (20).
+4. Dependence that varies with a covariate: test it, read it, compare it with the truth (20).
+5. Estimation and inference: two-step against joint estimation, sandwich errors, diagnostics (15).
+6. Inference after selection: which intervals are affected, and the bootstrap with selection (15).
+
+## How it is marked
+
+Within each question, about half the marks are for code that runs and returns the right object, about a third for the interpretation, and the rest for labels on every number. Errors carried forward are not penalised twice.
+
+## How to prepare
+
+- Redo Part A of Labs 1-6 from a clean R session.
+- Practise reading `tc_diagnostics()` and the selection table of `tc_select()`.
+- Revise the "What this week does not claim" slide at the end of each deck.
+
+The paper itself is posted on the course page when the 48 hours start.

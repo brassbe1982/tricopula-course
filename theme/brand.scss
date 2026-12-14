@@ -1,0 +1,69 @@
+/*-- scss:defaults --*/
+// One place for the brand (same palette as the decks). An AAU-branded version changes only this block and the logo.
+$brand-primary: #14453D;   // deep green
+$brand-accent:  #D98E04;   // amber (large text only on white)
+$brand-accent-dark: #8C2F39;
+$brand-soft:    #EEF3F6;
+
+$primary: $brand-primary;
+$secondary: #5E6B78;
+$link-color: #1D5C52;
+$navbar-bg: $brand-primary;
+$navbar-fg: #FFFFFF;
+$footer-bg: #F4F6F8;
+$font-family-sans-serif: "Calibri", "Carlito", "Segoe UI", system-ui, -apple-system, sans-serif;
+$headings-font-family: "Cambria", "Caladea", Georgia, serif;
+$headings-color: $brand-primary;
+$headings-font-weight: 700;
+$border-radius: .5rem;
+
+/*-- scss:rules --*/
+.hero {
+  background: linear-gradient(135deg, $brand-primary 0%, #1D5C52 100%); color: #fff; padding: 3.2rem 2rem 2.6rem; border-radius: 1rem; margin: 1rem 0 2rem;
+  h1, h2, p { color: #fff; }
+  h1 { font-size: 2.4rem; margin-bottom: .6rem; }
+  .lead { font-size: 1.25rem; max-width: 48rem; }
+  .btn { margin: .4rem .6rem 0 0; font-weight: 600; }
+  .btn-light { color: $brand-primary; }
+  .btn-outline-light:hover { color: $brand-primary; }
+}
+.label-chip {
+  display: inline-block; padding: .05rem .55rem; border-radius: 1rem; font-size: .85rem; font-weight: 700;
+  background: $brand-soft; color: $brand-primary; border: 1px solid darken($brand-soft, 12%); margin-right: .15rem;
+}
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.card-grid .tile {
+  border: 1px solid #D5DEE5; border-radius: .75rem; padding: 1rem 1.1rem; background: #fff;
+  h3, h4 { margin-top: 0; font-size: 1.1rem; }
+  p { margin-bottom: .3rem; }
+  code { color: $brand-accent-dark; background: transparent; }
+}
+.model-tag { display: inline-block; background: $brand-primary; color: #fff; border-radius: .4rem; padding: 0 .5rem; font-weight: 700; margin-right: .4rem; }
+.stat-row { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0 2rem; }
+.stat { flex: 1 1 10rem; background: $brand-soft; border-radius: .75rem; padding: 1rem;
+  .num { font-family: $headings-font-family; font-size: 2rem; color: $brand-primary; font-weight: 700; display: block; }
+  .what { font-size: .95rem; }
+}
+.callout-cta { background: $brand-soft; border-radius: .75rem; padding: 1.4rem 1.6rem; margin: 2rem 0; }
+.release-note { color: $secondary; font-style: italic; }
+.week-meta { color: $secondary; font-size: .95rem; }
+table.schedule td:first-child { white-space: nowrap; font-weight: 600; }
+.slide-shot { border: 1px solid #D5DEE5; border-radius: .5rem; }
+.page-home #title-block-header { display: none; }
+
+/* FR | EN language switch (theme/lang-toggle.html) */
+.lang-toggle {
+  display: inline-flex; align-items: center; gap: .35rem;
+  margin: 0 .6rem; padding: .3rem .85rem;
+  background: #fff; border: 1px solid #d9dde3; border-radius: 999px;
+  font-size: .9rem; font-weight: 600; letter-spacing: .02em; line-height: 1.2;
+  a { color: #8a929e; text-decoration: none; }
+  a:hover, a:focus { color: #14453D; text-decoration: underline; }
+  .active { color: #1f2a37; font-weight: 800; }
+  .sep { color: #b8bec7; font-weight: 400; }
+}
+.lang-toggle.lang-mobile { display: none; }
+@media (max-width: 991.98px) {
+  .lang-toggle.lang-mobile { display: inline-flex; margin: 0 .25rem 0 auto; padding: .2rem .6rem; font-size: .8rem; order: 2; }
+  #navbarCollapse .lang-toggle { display: none; }
+}

@@ -1,0 +1,8 @@
+---
+title: "Week 3. Copulas I: Gaussian and Student-t, rank and tail dependence"
+---
+
+```{r}
+source("../R/site.R")
+week_page(3)
+```

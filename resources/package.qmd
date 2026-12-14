@@ -1,0 +1,43 @@
+---
+title: "The TriCopula R package"
+description: "Joint maximum-likelihood trivariate copula distributional regression, for cross-sections, panels and maps."
+---
+
+**TriCopula** (MIT licence) estimates a joint regression model for three continuous outcomes. Each outcome has its own distribution and regressions for its parameters, and a trivariate copula joins the three. All parameters are estimated together by maximum likelihood with analytic scores. The course uses **version 3.0.0**, which adds panels and maps to the cross-sectional engine.
+
+::: {.callout-note}
+## Which version?
+The public line on GitHub, <https://github.com/brassbe1982/TriCopula> (0.17.x), contains the cross-sectional engine of Weeks 1-8. Version 3.0.0, with joint attainment, panels and maps, is not public yet. Enrolled students receive it from the course leader with the setup script (see the [setup guide](../labs/setup.qmd)).
+:::
+
+| Layer | Main functions | Simulation and truth | Quantities and checks |
+|---|---|---|---|
+| Cross-section | `tricopula()`; margins and copulas listed by `tc_families()` | `tc_spec()` + `simulate()`, `tc_rcopula()`, `tc_rpcc()` | `tc_dependence()`, `tc_tau()`, `tc_taildep()`, `tc_jointprob()`, `tc_effects()`, `tc_diagnostics()`, `tc_pit_tests()` |
+| Inference and choice | `tc_lrtest()`, `tc_bootstrap()`, `tc_select()`, `tc_compare()`, `tc_margin_sensitivity()` | | `tc_simplifying_test()`, `tc_cens_check()`, `tc_smooth()` |
+| Joint attainment and reports | `tc_threshold()`, `tc_joint_risk()`, `tc_contract()`, `tc_data()` | | `tc_report_basic()`, `tc_report_json()`, `tc_table()` |
+| Panels | `tc_panel_data()`, `tc_lag()`, `tricopula_panel()`, `tc_panel_select()` | `tc_panel_spec()` + `simulate()` | `tc_dynamics()`, `VarCorr()`, `tc_icc()`, `tc_serial_check()`, `tc_transition()`, `tc_exit()`, `tc_resilience()` |
+| Maps | `tc_nb()`, `tricopula_spatial()` | | `tc_risk_surface()`, `tc_map()`, `tc_lisa()`, `tc_early_warning()`, `tc_monitoring_report()`, `tc_nb_sensitivity()` |
+
+## What it does
+
+- **Margins:** Gaussian, log-normal, Gamma, Weibull, inverse Gaussian, Beta, Student-t, generalized Pareto, Dagum and Singh-Maddala, with predictors for location, scale and shape, links chosen per margin, and penalized smooth terms.
+- **Copulas:** trivariate Gaussian and Student-t, or a C-vine of Gaussian, Student-t, Clayton, Gumbel, Frank and Joe pairs with rotations, simplified or not; dependence and degrees of freedom can depend on covariates.
+- **Data problems in the likelihood:** frequency and sampling weights, responses missing at random, truncation and censoring.
+- **Inference:** observed information, sandwich and Godambe covariances, the parametric and nonparametric bootstrap, and inference after selection (sample splitting, the bootstrap with the selection repeated).
+- **Panels and maps:** autoregressive margins, time-varying dependence, correlated random effects, BYM2, ICAR and proper CAR fields estimated by a sparse Laplace approximation.
+- **Guards:** a panel is refused by the cross-sectional fit, lags never use the future, and supports are checked before fitting.
+
+## How the package was tested
+
+Three Monte Carlo campaigns, one per generation, check recovery, standard-error accuracy and coverage. In the Generation 1 recovery grid (160,000 fits), the largest absolute bias of a copula correlation was 0.0035 [MC]{.label-chip}. The one accepted weakness is the coverage of the copula degrees of freedom near the Gaussian limit, documented in `?tc_limitations`. Week 13 of the course reads these results.
+
+## Get started
+
+```r
+# after installing the course tarball (see the setup guide)
+library(TriCopula)
+fit <- tricopula(list(income ~ urban + density, educ ~ urban + coastal, env ~ urban + density + coastal),
+                 tc_regions, margins = c("lognormal", "beta", "gaussian"), copula = "student")
+tc_dependence(fit)
+vignette("TriCopula", package = "TriCopula")
+```

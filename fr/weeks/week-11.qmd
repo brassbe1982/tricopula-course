@@ -1,0 +1,8 @@
+---
+title: "Semaine 11. Panels II : dépendance changeante, effets pays, transitions et résilience"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(11, root = "../../")
+```

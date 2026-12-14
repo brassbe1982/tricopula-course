@@ -1,0 +1,121 @@
+---
+title: "Lab 8: Smooths, missing data and censoring"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 8"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Fit and plot penalized smooths in a mean and in a dependence predictor.
+2. *(Apply)* Use sampling weights and read the resulting standard errors.
+3. *(Compare, should understand)* Complete-case analysis and `missing = "likelihood"` under MAR in a small simulation.
+4. *(Evaluate, extension)* Naive treatment of top-coding against the censored likelihood at several caps.
+
+**Reading.** JSS article Sections 2.4-2.6 and 7; `?tc_limitations`; deck D08.
+
+```{r}
+#| label: setup
+library(TriCopula)
+fm <- list(income ~ urban + density, educ ~ urban + coastal, env ~ urban + density + coastal)
+mg <- c("lognormal", "beta", "gaussian")
+tr <- attr(tc_regions, "truth")$coefficients
+```
+
+# Part A. Must master
+
+## A1. A smooth in a mean and in a dependence
+
+Replace `urban` by `s(urban)` in the income mean and give the dependence of the pair (1, 2) the predictor `~ s(urban)` (Gaussian copula). Print the smooth table.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** What do the effective degrees of freedom say?
+
+*Your answer:*
+
+
+
+## A2. Plotting a smooth
+
+Plot the smooth of the income mean with `tc_smooth()`, with Bayesian and corrected intervals.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## A3. Sampling weights
+
+Draw weights `w <- round(runif(600, 0.5, 2.5), 2)` (seed 8), fit with `weights = w`, and compare coefficients and SEs of the income mean with the unweighted fit.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. Missing at random: one sample
+
+Delete `env` with probability `plogis(-2 + 2.5 * urban)` (seed 9) and compare complete-case and likelihood fits.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+## B2. Missing at random: 30 samples
+
+Repeat B1 for 30 data sets simulated from the Gaussian-copula fit `fu` (with the same deletion rule) and compare bias and RMSE of `margin1_urban` and `atanh_partial_rho13` for the two approaches. (About one minute.)
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. Top-coding at several caps
+
+Top-code income at its 95 %, 90 % and 80 % quantiles. For each cap fit the naive model (cap treated as a value) and the censored likelihood, and record the estimate of `margin1_log_scale` (truth −0.598).
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

@@ -1,0 +1,8 @@
+---
+title: "Semaine 7. Application : production, emploi et salaires d'entreprises espagnoles"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(7, root = "../../")
+```

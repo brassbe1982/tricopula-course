@@ -1,0 +1,8 @@
+---
+title: "Week N materials released"
+date: YYYY-MM-DD
+categories: [materials]
+description: "One sentence for the listing."
+---
+
+What is new, what is due and when. Link the week page: [Week N](../../weeks/week-NN.qmd).

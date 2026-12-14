@@ -1,0 +1,119 @@
+# French site: a separate Quarto project rendered into the English site's fr/ folder.
+# Render the English site first, then this one (R/render_all.R does both).
+profile:
+  default: public
+
+project:
+  type: website
+  output-dir: ../../_site/fr
+  render:
+    - "*.qmd"
+  pre-render: Rscript ../R/fr_prep.R
+  resources:
+    - images/
+
+website:
+  title: "Résultats conjoints et copules"
+  description: "Un cours de master, de doctorat et de formation professionnelle sur la modélisation conjointe de trois résultats par régression distributionnelle et copules, en coupe transversale, en panel et sur carte, enseigné avec le package R TriCopula."
+  site-url: "https://brassbe1982.github.io/tricopula-course/fr/"
+  repo-url: "https://github.com/brassbe1982/tricopula-course"
+  repo-actions: [issue]
+  issue-url: "https://github.com/brassbe1982/tricopula-course/issues/new"
+  favicon: images/logo.svg
+  image: images/social-card.png
+  open-graph:
+    locale: fr_FR
+  twitter-card: true
+  search: true
+  page-navigation: true
+  back-to-top-navigation: true
+  bread-crumbs: true
+  navbar:
+    logo: images/logo.svg
+    logo-alt: "Logo du cours : trois résultats reliés par une copule"
+    left:
+      - text: "Le cours"
+        menu:
+          - href: about/overview.qmd
+          - href: about/outcomes.qmd
+          - href: about/instructor.qmd
+          - href: about/faq.qmd
+      - text: "Parcours"
+        menu:
+          - href: tracks/masters.qmd
+          - href: tracks/doctoral.qmd
+          - href: tracks/professional.qmd
+          - href: tracks/register.qmd
+      - href: schedule.qmd
+        text: "Calendrier"
+      - href: labs/index.qmd
+        text: "TP"
+      - text: "Évaluations"
+        menu:
+          - href: assessments/index.qmd
+          - href: assessments/midterm.qmd
+          - href: assessments/methods-brief.qmd
+          - href: assessments/capstone.qmd
+      - text: "Ressources"
+        menu:
+          - href: resources/readings.qmd
+          - href: resources/package.qmd
+          - href: resources/datasets.qmd
+          - href: resources/shiny.qmd
+          - href: resources/evidence-labels.qmd
+          - href: resources/agenda.qmd
+      - href: news/index.qmd
+        text: "Actualités"
+    right:
+      - href: brochure.qmd
+        text: "Brochure"
+      - href: tracks/register.qmd
+        text: "Être informé"
+      - icon: github
+        href: https://github.com/brassbe1982/tricopula-course
+        aria-label: "Dépôt du cours sur GitHub"
+  sidebar:
+    - id: weeks
+      title: "Semaines"
+      style: docked
+      contents:
+        - schedule.qmd
+        - section: "Semaines 1-7"
+          contents:
+            - weeks/week-01.qmd
+            - weeks/week-02.qmd
+            - weeks/week-03.qmd
+            - weeks/week-04.qmd
+            - weeks/week-05.qmd
+            - weeks/week-06.qmd
+            - weeks/week-07.qmd
+        - section: "Semaines 8-14"
+          contents:
+            - weeks/week-08.qmd
+            - weeks/week-09.qmd
+            - weeks/week-10.qmd
+            - weeks/week-11.qmd
+            - weeks/week-12.qmd
+            - weeks/week-13.qmd
+            - weeks/week-14.qmd
+  page-footer:
+    left: "© 2026 [BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/) · Résultats conjoints et régression par copules avec R"
+    right: "Réalisé avec [Quarto](https://quarto.org) et TriCopula 3.0.0"
+
+lang: fr
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme/brand.scss]
+    toc: true
+    toc-depth: 2
+    link-external-newwindow: true
+    code-copy: true
+    include-after-body: theme/lang-toggle.html
+
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: false

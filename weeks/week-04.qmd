@@ -1,0 +1,8 @@
+---
+title: "Week 4. Copulas II: vines and dependence that varies with covariates"
+---
+
+```{r}
+source("../R/site.R")
+week_page(4)
+```

@@ -1,0 +1,37 @@
+---
+title: "Course leader"
+description: "Prof. Ibrahim Niankara, Professor of Applied Economics and Digital Innovation, Al Ain University."
+---
+
+**Prof. Ibrahim Niankara, PhD** is Professor of Applied Economics and Digital Innovation in the Finance and Banking Department of the College of Business at Al Ain University (Abu Dhabi campus), United Arab Emirates. He founded and directs the BRASS Digital Lab, a RegTech and SupTech firm serving the UAE's accredited higher education institutions.
+
+His empirical work covers applied econometrics, digital finance and financial inclusion, open innovation, strategic orientation and development economics, with a regional focus on the Gulf and Sub-Saharan Africa. Much of it models several household or firm decisions jointly. He is the author of the TriCopula R package, on which this course is built, and of its accompanying articles on joint sustainability outcomes.
+
+He holds a PhD in Economics from Oklahoma State University (2011), an MS in Economics with a graduate minor in Statistics (2009) and a BS in Economics (2007). Before Al Ain University he held positions at the University of Illinois College of Medicine at Peoria, the University of Houston-Downtown and Université Aube Nouvelle (Burkina Faso).
+
+At Al Ain University he teaches across doctoral, graduate and undergraduate levels, including Advanced Economics of Strategy, Managerial Economics, Principles of Micro- and Macroeconomics, Statistics for Business Decision-Making and Scientific Research Methodology. His teaching combines rigorous theory with applied computational methods on real data.
+
+## Related publications
+
+These applied studies model several decisions jointly, and they motivated the package:
+
+- Niankara and Traoret (2019), *International Journal of Education Economics and Development* 10(2), 148-172: literacy, labour market participation and poverty in Burkina Faso. [doi:10.1504/IJEED.2019.098679](https://doi.org/10.1504/IJEED.2019.098679)
+- Niankara (2022), *Journal of Open Innovation* 8(1), 26: the global supply and demand of entrepreneurial finance. [doi:10.3390/joitmc8010026](https://doi.org/10.3390/joitmc8010026)
+- Niankara (2022), *International Journal of Finance & Economics* 27(4), 4018-4047: electronic transfers and financial inclusion in ECOWAS. [doi:10.1002/ijfe.2357](https://doi.org/10.1002/ijfe.2357)
+- Niankara, Zoungrana and Traoret (2023), *International Journal of Economic Policy in Emerging Economies* 17(3), 307-332: energy, water and sanitation in Burkina Faso. [doi:10.1504/IJEPEE.2023.131037](https://doi.org/10.1504/IJEPEE.2023.131037)
+- Niankara, Zoungrana and Traoret (2024), gDigiHealth.KEE, IEEE, 1-13: COVID-19 preventive policies and behaviours. [doi:10.1109/gDigiHealth.KEE62309.2024.10761690](https://doi.org/10.1109/gDigiHealth.KEE62309.2024.10761690)
+- Niankara, Rahrouh and Traoret (2025), *Human Behavior and Emerging Technologies* 2025(1), 6040068: mobile financial services among women. [doi:10.1155/hbe2/6040068](https://doi.org/10.1155/hbe2/6040068)
+
+## Contact and profiles
+
+| | |
+|---|---|
+| Email | <Ibrahim.niankara@aau.ac.ae> |
+| Personal website | <https://brassbe1982.github.io/> |
+| ORCID | [0000-0001-7049-0859](https://orcid.org/0000-0001-7049-0859) |
+| GitHub | [brassbe1982](https://github.com/brassbe1982) |
+| Office hours | By appointment, by email |
+
+## Teaching team
+
+The course leader teaches all concept sessions and labs. There are no teaching assistants.

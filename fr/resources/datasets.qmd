@@ -1,0 +1,26 @@
+---
+title: "Jeux de données"
+description: "Les données publiques et simulées du cours, et les simulateurs."
+---
+
+Toutes les données sont fournies avec des packages R ; rien n'est téléchargé et rien de ce qui est sous licence n'est redistribué. Les articles du package sur le développement durable régional utilisent des données du Global Data Lab, dont la licence interdit le partage. Elles ne sont pas utilisées dans le cours.
+
+| Jeu de données | Package | Unités | Nature | Semaines |
+|---|---|---|---|---|
+| `tc_regions` | TriCopula | 600 régions dans 30 pays fictifs : revenu, indice d'éducation, score environnemental | simulé, vérité connue | 1-6, 8-9, 13 |
+| `tc_regions_panel` | TriCopula | 160 régions × 2005-2020, non cylindré : revenu, espérance de vie, CO₂ | simulé, vérité connue | 10-11 |
+| `Snmesp` | plm | 738 entreprises manufacturières espagnoles, 1983-1990 : production, emploi, salaires, capital | public (Alonso-Borrego et Arellano 1999) | 7 |
+| Comtés de Caroline du Nord | sf | 100 contours de comtés | géométrie réelle, résultats simulés | 12 |
+| Ajustements stockés | TriCopula (`inst/extdata`) | panel à effets aléatoires ; panel spatial avec surface de risque | simulé | 11-12 |
+
+<a href="../../materials/docs/DATA_DICTIONARY.md" download>Dictionnaire des données (en anglais)</a> · <a href="../../materials/docs/course_data.R" download>course_data.R</a> (prépare les données comme dans les diapositives)
+
+## Simulateurs à vérité connue
+
+| Niveau | Simulateur | Ce qu'il fournit |
+|---|---|---|
+| Copules | `tc_rcopula()`, `tc_rpcc()` | des uniformes d'une copule gaussienne ou de Student, ou d'une C-vigne avec n'importe quelles familles de paires |
+| Coupe transversale | `tc_spec()` + `simulate()` | trois résultats avec les marges, prédicteurs et copule choisis ; `tc_spec(from = fit)` transforme un ajustement en simulateur |
+| Panels | `tc_panel_spec()` + `simulate()` | des panels dynamiques avec marges AR(1), effets aléatoires de groupe, dépendance variable dans le temps et lacunes |
+
+Les jeux de données simulés portent leur vérité dans `attr(x, "truth")`.

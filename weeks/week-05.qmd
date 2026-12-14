@@ -1,0 +1,8 @@
+---
+title: "Week 5. Estimation and inference: FML, IFM, sandwich, bootstrap"
+---
+
+```{r}
+source("../R/site.R")
+week_page(5)
+```

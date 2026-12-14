@@ -1,0 +1,23 @@
+---
+title: "Être informé"
+description: "Être prévenu quand les dates, les frais et l'admission seront confirmés."
+toc: false
+---
+
+Le cours est proposé au College of Business de l'Université d'Al Ain. Les dates, les frais et les modalités d'admission seront fixés lors de son adoption. Ils seront annoncés ici et dans les [Actualités](../news/index.qmd).
+
+::: {.callout-cta}
+### Manifestez votre intérêt
+Écrivez au responsable du cours en indiquant votre nom, le parcours qui vous intéresse (master, doctorat ou professionnel) et votre organisation le cas échéant. Vous serez prévenu dès que les dates, les frais et l'admission seront confirmés.
+
+[Écrire pour manifester mon intérêt](mailto:Ibrahim.niankara@aau.ac.ae?subject=Joint%20Outcomes%20with%20Copula%20Regression%20course%20-%20registration%20of%20interest){.btn .btn-primary}
+
+:::
+
+## Pour les organisations
+
+Pour financer une promotion de collaborateurs dans le parcours professionnel, ou proposer le cours dans votre propre programme, écrivez à <Ibrahim.niankara@aau.ac.ae> avec « Partenariat » en objet, ou consultez le [BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/).
+
+## Confidentialité
+
+Ce site ne collecte aucune donnée personnelle et ne dépose aucun cookie de suivi. Si vous écrivez pour manifester votre intérêt, votre message est traité selon la politique de confidentialité de l'Université d'Al Ain et sert uniquement à vous informer sur ce cours.

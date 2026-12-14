@@ -1,0 +1,5 @@
+# Public build (the default): quarto render
+# Excludes the instructor section. Its files are never copied (see R/release.R and R/check_build.R).
+project:
+  render:
+    - "!instructor/"

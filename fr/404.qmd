@@ -1,0 +1,6 @@
+---
+title: "Page introuvable"
+toc: false
+---
+
+La page demandée n'existe pas. Essayez la [page d'accueil](index.qmd), le [calendrier](schedule.qmd) ou la recherche ci-dessus.

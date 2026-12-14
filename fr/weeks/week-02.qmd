@@ -1,0 +1,8 @@
+---
+title: "Semaine 2. Marges : régression distributionnelle et contrôles par la PIT"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(2, root = "../../")
+```

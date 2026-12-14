@@ -1,0 +1,8 @@
+---
+title: "Semaine 5. Estimation et inférence : MV complet, IFM, sandwich, bootstrap"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(5, root = "../../")
+```

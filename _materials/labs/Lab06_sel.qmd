@@ -1,0 +1,133 @@
+---
+title: "Lab 6: Model choice and inference after selection"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 6"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Select pair families with `tc_select()` and read its selection table.
+2. *(Compare)* Non-nested fits with `tc_compare()`.
+3. *(Explain)* Why tail dependence depends on the chosen family.
+4. *(Apply, should understand)* Sample splitting and the choice of the copula type; write a model-choice statement.
+5. *(Evaluate, extension)* Naive against selection-aware intervals for tail dependence with the bootstrap.
+
+**Reading.** JSS article Sections 4.5 and 7 (Table 11); deck D06.
+
+```{r}
+#| label: setup
+library(TriCopula)
+set.seed(6); n <- 600
+base <- data.frame(x = rnorm(n), y1 = 0, y2 = 0, y3 = 0)
+fmx <- list(y1 ~ x, y2 ~ x, y3 ~ x)
+truth <- c("margin1_(Intercept)" = 1, "margin1_x" = 0.5, "margin1_log_scale" = 0,
+           "margin2_(Intercept)" = 0, "margin2_x" = -0.3, "margin2_log_scale" = log(0.8),
+           "margin3_(Intercept)" = 2, "margin3_x" = 0.2, "margin3_log_scale" = log(1.2),
+           "pcc12_clayton_log_theta" = log(2), "pcc13_gumbel_log_theta_minus_1" = log(0.6),
+           "pcc23_given_1_frank_theta" = 3)
+sp <- tc_spec(fmx, base, margins = rep("gaussian", 3), copula = "pcc", families = c("clayton", "gumbel", "frank"), coefficients = truth)
+sim <- simulate(sp, nsim = 1, seed = 61); if (!is.data.frame(sim)) sim <- sim[[1]]
+```
+
+The data are the vine of deck D06: Clayton (1, 2) with θ = 2, Gumbel (1, 3) with θ = 1.6, Frank (2, 3 | 1) with θ = 3 (label **truth**).
+
+# Part A. Must master
+
+## A1. Selecting the families
+
+Run `tc_select()` with all candidate families. Print the selected families and, for each pair, the three best candidates by AIC.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** Which pair was selected least clearly?
+
+*Your answer:*
+
+
+
+## A2. Comparing candidates
+
+Fit the true PCC, the Gaussian and the Student-t copula and compare all with the selected fit.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+## A3. Tail dependence by family
+
+Write a function returning the lower-tail dependence of the pair (1, 2) of a fit (`tc_taildep()` returns a matrix for elliptical copulas and a data frame for a PCC) and apply it to the four fits.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+**Question.** What is the truth, and which fits get close?
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. Sample splitting
+
+Select on half of the rows and estimate on the other half. Compare the tail dependence and its standard error with the full-sample selected fit.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## B2. The copula type and a model-choice statement
+
+On `tc_regions` (formulas and margins of Week 2), let `tc_select()` choose the copula type with `copula = "auto"`. Then write a two-sentence model-choice statement.
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. The bootstrap with selection
+
+Run `tc_bootstrap(sel$fit, B = 30, type = "nonparametric", select = TRUE)`. Compare its interval for the lower-tail dependence of (1, 2) with the naive interval λ̂ ± 1.96 × model SE from the same printout. (About two minutes.)
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

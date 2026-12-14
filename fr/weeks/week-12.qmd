@@ -1,0 +1,8 @@
+---
+title: "Semaine 12. Cartes : champs spatiaux et surfaces de risque conjoint"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(12, root = "../../")
+```

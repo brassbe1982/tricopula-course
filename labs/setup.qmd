@@ -1,0 +1,39 @@
+---
+title: "Setup guide"
+description: "Install R, an IDE and TriCopula 3.0.0, then check everything works."
+---
+
+## 1. Install R and an IDE
+
+- R 4.1 or later from [CRAN](https://cloud.r-project.org). TriCopula is pure R, so Rtools is not needed.
+- [RStudio Desktop](https://posit.co/download/rstudio-desktop/) or [Positron](https://positron.posit.co). Both include Quarto.
+
+## 2. Create a course project
+
+In RStudio: *File → New Project → New Directory*. In Positron: open a new folder. Keep all labs in this folder.
+
+## 3. Run the setup script
+
+Download <a href="../materials/docs/00_setup.R" download>00_setup.R</a> and <a href="../materials/docs/course_data.R" download>course_data.R</a> into the project folder. Put the file `TriCopula_3.0.0.tar.gz` that the course leader gives you to enrolled students in the same folder, and run once:
+
+```r
+source("00_setup.R")
+```
+
+It installs the packages the labs use (plm, mgcv, MASS, mvtnorm, ggplot2, sf, spdep, shiny and others), installs TriCopula 3.0.0 from the tarball, then fits a cross-sectional and a panel model and builds the North Carolina neighbourhood graph, and prints the time taken (a few seconds).
+
+::: {.callout-note}
+## Why a tarball?
+Version 3.0.0 is not public yet; the public line on [GitHub](https://github.com/brassbe1982/TriCopula) (0.17.x) covers only the cross-sectional weeks. Once 3.0.0 is released, the setup script will install it from there.
+:::
+
+## 4. Check a lab renders
+
+Download <a href="../materials/labs/Lab01_orient.qmd" download>Lab 1</a>, open it and click *Render*. If it produces an HTML file, you are ready.
+
+## Getting help
+
+- `?function_name` shows the help page of any package function; `?tc_limitations` lists what the package does not do.
+- The <a href="../materials/docs/DATA_DICTIONARY.md" download>data dictionary</a> documents the data used in the course.
+- Technical problems with a lab or the site: [open an issue](https://github.com/brassbe1982/tricopula-course/issues/new) on the course repository (do not post assessed answers there).
+- Anything else: email <Ibrahim.niankara@aau.ac.ae> or come to office hours.

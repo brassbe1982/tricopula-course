@@ -1,0 +1,8 @@
+---
+title: "Semaine 14. Programme de recherche et présentations des projets finaux"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(14, root = "../../")
+```

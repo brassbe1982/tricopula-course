@@ -1,0 +1,8 @@
+---
+title: "Semaine 9. Atteinte conjointe : seuils, orthants et rapports"
+---
+
+```{r}
+source("../../R/site.R")
+week_page(9, root = "../../")
+```

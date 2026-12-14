@@ -1,0 +1,8 @@
+---
+title: "Week 7. Application: output, employment and wages of Spanish firms"
+---
+
+```{r}
+source("../R/site.R")
+week_page(7)
+```

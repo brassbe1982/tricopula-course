@@ -1,0 +1,142 @@
+---
+title: "Lab 11: Changing dependence, country effects and transitions"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 11"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Specify)* A trend and a break in a copula parameter, and test them.
+2. *(Evaluate)* Serial dependence left in a fit with `tc_serial_check()`.
+3. *(Compute)* Transition, exit and resilience probabilities with parameter-draw intervals.
+4. *(Interpret, should understand)* Country random effects from the stored random-effect fit.
+5. *(Apply, extension, at home)* The random-effect fit itself (about 6 minutes).
+
+**Reading.** Article 2 Sections 2-5; vignette `sustainability-panel`; deck D11.
+
+```{r}
+#| label: setup
+library(TriCopula)
+p <- suppressWarnings(tc_panel_data(tc_regions_panel, unit = "region", time = "year", country = "country"))
+fm <- list(income ~ urban, lifexp ~ urban, co2 ~ urban)
+mg <- c("lognormal", "gaussian", "lognormal")
+```
+
+# Part A. Must master
+
+## A1. A trend in ρ₁₃
+
+Fit the AR(1) model with constant dependence and with `dependence = list(~ 1, ~ trend(year, origin = 2012.5, scale = 7.5), ~ 1)`. Test the trend.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** Compare the trend coefficient with the truth (−0.35 on the atanh scale).
+
+*Your answer:*
+
+
+
+## A2. A break instead of a trend
+
+Replace the trend by a step at 2013 with `step(year, at = 2013)` and compare the two by AIC.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## A3. Serial checks
+
+Run `tc_serial_check()` with 2 lags on `f_t`, and on a fit without the lag in the life-expectancy margin.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+**Question.** What do the two sets of tests tell you?
+
+*Your answer:*
+
+
+
+## A4. Transitions and exit
+
+Compute the transition patterns (income and life expectancy should rise, CO₂ fall) and the exit probability from joint deprivation for thresholds income 30, life expectancy 65, CO₂ 2.5 (50 draws).
+
+```{r}
+#| label: task-A4
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. Resilience
+
+Compute the five-year resilience (`horizon = 5`) and the one-year value (`horizon = 1`) with `nsim = 200, draws = 20, nsim_draw = 50`.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## B2. Country effects (stored fit)
+
+Read the stored random-effect fit and compare its AR coefficients with `f_t`.
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension (at home)
+
+## C1. The random-effect fit
+
+Run the random-effect fit yourself (about 6 minutes) and check that it reproduces the stored results.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

@@ -1,0 +1,145 @@
+---
+title: "Lab 7: Output, employment and wages of Spanish firms"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 7"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Run the TriCopula workflow on a real cross-section.
+2. *(Interpret)* The conditional dependence of employment and wages given output.
+3. *(Compute)* Marginal effects and joint probabilities, and compare with independence.
+4. *(Evaluate, should understand)* The fit with sandwich SEs and the two-stage comparison.
+5. *(Evaluate, extension)* Stability of the findings in another year.
+
+**Reading.** JSS article Section 8; vignette `TriCopula`; deck D07.
+
+**Labels.** Estimates on real data: **est** (with SE); tests: **diag**.
+
+```{r}
+#| label: setup
+library(TriCopula)
+data("Snmesp", package = "plm")
+prep <- function(yr) {
+  f <- subset(Snmesp, year == yr)
+  f$output <- exp(f$y); f$employment <- exp(f$n); f$wage <- exp(f$w); f$capital <- f$k - mean(f$k)
+  f
+}
+firms <- prep(1990)
+forms <- list(output ~ capital, employment ~ capital, wage ~ capital)
+mar <- c("lognormal", "lognormal", "lognormal")
+nrow(firms)
+```
+
+# Part A. Must master
+
+## A1. Margins
+
+Compare log-normal and Gamma margins (all log-normal, log-normal + two Gamma, all Gamma) with a Gaussian copula.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+## A2. Copula
+
+Fit the Student-t copula and compare it with the Gaussian.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+## A3. Scale and dependence on capital
+
+Add `scale = ~ capital`, then `dependence = ~ capital`, and test each step.
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+**Question.** Interpret ρ₂₃|₁.
+
+*Your answer:*
+
+
+
+## A4. Joint probability against independence
+
+Compute the probability that a firm is below the sample median on all three outcomes at capital −2, 0 and 2, and the value under independence.
+
+```{r}
+#| label: task-A4
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. Effects
+
+Compute the average marginal effects of capital with `tc_effects()`.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+## B2. Checks
+
+Compute the sandwich/model SE ratios, and the difference between joint and two-stage estimates in SE units for the first twelve coefficients.
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## B3. For a manager
+
+Write three sentences on the joint-probability result for a manager, with labels.
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. Another year
+
+Refit the final model to the 1989 cross-section (an earlier year of the same panel) and compare ρ₂₃|₁ and the LR test for `dependence = ~ capital`.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

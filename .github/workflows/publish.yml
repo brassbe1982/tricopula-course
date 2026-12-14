@@ -1,0 +1,69 @@
+# Render the PUBLIC site in English and French and deploy it to GitHub Pages.
+# One-time setting: repository Settings > Pages > Build and deployment > Source = "GitHub Actions".
+# The instructor build is never made here: its files are not in the repository (.gitignore).
+name: Publish course website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - name: Install R packages used at render time
+        uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::knitr
+            any::rmarkdown
+            any::yaml
+
+      - name: Guard - no instructor material in the repository
+        run: |
+          if [ -d _materials/instructor ] || [ -d instructor ] || [ -n "$(find . -name '*.tar.gz' -print -quit)" ]; then
+            echo "::error::Instructor files are committed. Remove them before publishing."; exit 1
+          fi
+
+      - name: Render public site (English, then French into fr/)
+        run: Rscript R/render_all.R
+
+      - name: Move output into the workspace
+        run: mv ../_site ./_site_public
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site_public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

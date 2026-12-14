@@ -1,0 +1,8 @@
+---
+title: "Week 1. Orientation: joint outcomes, margins and copulas, the model ladder and labels"
+---
+
+```{r}
+source("../R/site.R")
+week_page(1)
+```

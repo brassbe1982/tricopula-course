@@ -1,0 +1,127 @@
+---
+title: "Lab 10: Panel data and dynamic margins"
+subtitle: "Joint Outcomes with Copula Regression in R, Week 10"
+author: "Prof. Ibrahim Niankara, Al Ain University, College of Business"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-tools: true
+    embed-resources: false
+execute:
+  echo: true
+  warning: true
+---
+
+## Before you start
+
+**Learning objectives.** By the end of this lab you will be able to:
+
+1. *(Apply)* Declare a panel and read its gap report.
+2. *(Compare)* Lag policies and check them for leakage.
+3. *(Apply)* Fit AR(1) margins with `tricopula_panel()` and compare persistence with the truth.
+4. *(Evaluate, should understand)* The lag order with `tc_panel_select()`.
+5. *(Analyse, extension)* The bias of φ when unit effects are omitted, with `tc_panel_spec()`.
+
+**Reading.** Article 2 Sections 2-3; vignette `sustainability-panel`; deck D10.
+
+```{r}
+#| label: setup
+library(TriCopula)
+```
+
+# Part A. Must master
+
+## A1. The panel and its gaps
+
+Declare `tc_regions_panel` as a panel (unit `region`, time `year`, country `country`). Print the summary and the number of units with gaps.
+
+```{r}
+#| label: task-A1
+# Your code here
+
+```
+
+**Question.** What does the summary say about gaps and single-period units, and why does it matter for a dynamic model?
+
+*Your answer:*
+
+
+
+## A2. Lags and leakage
+
+Add the lag of `income` under the policies `"NA"` and `"time-distance"`, and run `tc_check_leakage()`.
+
+```{r}
+#| label: task-A2
+# Your code here
+
+```
+
+**Question.** Why do the two policies differ in `n_available`?
+
+*Your answer:*
+
+
+
+## A3. AR(1) margins
+
+Fit `tricopula_panel()` with the formulas `income ~ urban`, `lifexp ~ urban`, `co2 ~ urban` and margins log-normal, Gaussian, log-normal. Compare φ with the truth (0.8, 0.75, 0.6).
+
+```{r}
+#| label: task-A3
+# Your code here
+
+```
+
+**Question.** Are the AR coefficients recovered? Explain.
+
+*Your answer:*
+
+
+
+# Part B. Should understand
+
+## B1. The lag order
+
+Run `tc_panel_select()` with orders 0 to 2 (all margins the same order) and print the table.
+
+```{r}
+#| label: task-B1
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+## B2. Copula of the innovations
+
+Print the dependence parameters of `fit` on their natural scale with `tc_dependence()` (or `fit$rho`).
+
+```{r}
+#| label: task-B2
+# Your code here
+
+```
+
+*Your answer:*
+
+
+
+# Part C. Extension
+
+## C1. Omitted unit effects
+
+Simulate two panels with `tc_panel_spec()` (N = 150, T = 8, Gaussian margins, φ = 0.5 in all margins): one without group effects and one with 30 groups and `Sigma_b = diag(0.5, 3)`. Fit AR(1) margins without random effects to both and compare φ.
+
+```{r}
+#| label: task-C1
+# Your code here
+
+```
+
+*Your answer:*
+
+

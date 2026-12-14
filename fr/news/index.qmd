@@ -1,0 +1,13 @@
+---
+title: "Actualités"
+description: "Annonces pour les étudiants et les candidats."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+  date-format: "D MMMM YYYY"
+page-layout: full
+toc: false
+---

@@ -1,0 +1,6 @@
+---
+title: "Page not found"
+toc: false
+---
+
+The page you asked for is not here. Try the [home page](index.qmd), the [schedule](schedule.qmd) or the search box above.

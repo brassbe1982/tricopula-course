@@ -1,0 +1,26 @@
+---
+title: "Travaux pratiques"
+description: "Douze TP Quarto à trois niveaux, chacun vérifié sur des simulateurs à vérité connue."
+---
+
+::: {.callout-note appearance="simple"}
+Le cours est enseigné en anglais ; les diapositives, les TP et les évaluations sont en anglais. Ce site est disponible en français et en anglais.
+:::
+
+Chaque TP est un document Quarto à trois niveaux : la **partie A** (à maîtriser) se fait en séance, la **partie B** (à comprendre) à la maison, la **partie C** (approfondissement) est facultative en master et obligatoire en doctorat. Vous rendez le fichier produit ; vos 10 meilleurs TP sur 12 comptent pour 25 % de la note.
+
+Avant le premier TP, suivez le [guide d'installation](setup.qmd).
+
+```{r}
+source("../../R/site.R")
+lab_table(root = "../../")
+```
+
+## Comment travailler un TP
+
+1. Téléchargez le fichier `.qmd` dans le dossier de votre projet.
+2. Ouvrez-le dans RStudio ou Positron et exécutez le bloc d'initialisation.
+3. Écrivez votre code dans les blocs vides et vos réponses sous *Your answer*, avec une étiquette sur chaque chiffre.
+4. Compilez en HTML et rendez les deux fichiers.
+
+La plupart des TP se compilent en moins de deux minutes. Le TP 5 (une petite étude de Monte Carlo) prend environ 3 minutes, le TP 6 (sélection et bootstrap avec sélection) environ 3 et le TP 9 (risques conjoints sous une copule de Student) environ 7. Dans les TP 11 et 12, les ajustements lents (effets aléatoires, modèle spatial) sont lus dans des résultats fournis avec le package ; les réajuster est un travail à la maison. Les corrigés sont publiés après la clôture de chaque TP.

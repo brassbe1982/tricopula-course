@@ -1,0 +1,8 @@
+---
+title: "Week 13. Integration: Monte Carlo evidence, reporting standard and Shiny tools"
+---
+
+```{r}
+source("../R/site.R")
+week_page(13)
+```

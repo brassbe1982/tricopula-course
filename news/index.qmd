@@ -1,0 +1,13 @@
+---
+title: "News"
+description: "Announcements for students and applicants."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+  date-format: "D MMMM YYYY"
+page-layout: full
+toc: false
+---

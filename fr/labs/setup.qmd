@@ -1,0 +1,39 @@
+---
+title: "Guide d'installation"
+description: "Installer R, un environnement de développement et TriCopula 3.0.0, puis vérifier que tout fonctionne."
+---
+
+## 1. Installer R et un environnement de développement
+
+- R 4.1 ou plus depuis le [CRAN](https://cloud.r-project.org). TriCopula est écrit entièrement en R : Rtools n'est pas nécessaire.
+- [RStudio Desktop](https://posit.co/download/rstudio-desktop/) ou [Positron](https://positron.posit.co). Les deux incluent Quarto.
+
+## 2. Créer un projet de cours
+
+Dans RStudio : *File → New Project → New Directory*. Dans Positron : ouvrez un nouveau dossier. Gardez tous les TP dans ce dossier.
+
+## 3. Exécuter le script d'installation
+
+Téléchargez <a href="../../materials/docs/00_setup.R" download>00_setup.R</a> et <a href="../../materials/docs/course_data.R" download>course_data.R</a> dans le dossier du projet. Placez dans le même dossier le fichier `TriCopula_3.0.0.tar.gz` que le responsable du cours remet aux étudiants inscrits, puis exécutez une fois :
+
+```r
+source("00_setup.R")
+```
+
+Le script installe les packages utilisés par les TP (plm, mgcv, MASS, mvtnorm, ggplot2, sf, spdep, shiny et d'autres), installe TriCopula 3.0.0 depuis l'archive, ajuste un modèle en coupe transversale et un modèle de panel, construit le graphe de voisinage de la Caroline du Nord et affiche le temps écoulé (quelques secondes).
+
+::: {.callout-note}
+## Pourquoi une archive ?
+La version 3.0.0 n'est pas encore publique ; la version publique sur [GitHub](https://github.com/brassbe1982/TriCopula) (0.17.x) ne couvre que les semaines en coupe transversale. Une fois la 3.0.0 publiée, le script d'installation l'installera depuis là.
+:::
+
+## 4. Vérifier qu'un TP se compile
+
+Téléchargez le <a href="../../materials/labs/Lab01_orient.qmd" download>TP 1</a>, ouvrez-le et cliquez sur *Render*. S'il produit un fichier HTML, tout est prêt.
+
+## Obtenir de l'aide
+
+- `?nom_de_fonction` affiche l'aide de toute fonction du package ; `?tc_limitations` liste ce que le package ne fait pas.
+- Le <a href="../../materials/docs/DATA_DICTIONARY.md" download>dictionnaire des données</a> décrit les données du cours (en anglais).
+- Problèmes techniques avec un TP ou le site : [ouvrez un ticket](https://github.com/brassbe1982/tricopula-course/issues/new) sur le dépôt du cours (n'y publiez pas de réponses évaluées).
+- Pour tout le reste : écrivez à <Ibrahim.niankara@aau.ac.ae> ou venez aux permanences.

@@ -1,0 +1,14 @@
+---
+title: "Nouveau cours : Résultats conjoints et régression par copules avec R"
+date: 2026-12-14
+categories: [annonce]
+description: "Un module de master, un parcours doctoral et un certificat professionnel sur la modélisation conjointe de trois résultats, de la coupe transversale aux panels et aux cartes."
+---
+
+Nous avons le plaisir d'annoncer **Résultats conjoints et régression par copules avec R : modèles distributionnels trivariés pour coupes transversales, panels et cartes**, un cours de 14 semaines fondé sur le package R TriCopula.
+
+Le cours gravit l'échelle du package : les marges comme régressions distributionnelles et leurs copules ; estimation, inférence et choix du modèle ; applications aux entreprises manufacturières espagnoles et à l'atteinte conjointe de seuils économiques, sociaux et environnementaux ; panels dynamiques ; cartes de risque spatial. Douze TP Quarto vérifient chaque méthode sur des simulateurs dont la vérité est connue.
+
+Il est proposé comme module optionnel de master, parcours de recherche doctoral et certificat professionnel. Il vaut 3 heures-crédits et est proposé au College of Business de l'Université d'Al Ain ; les dates et les frais seront annoncés ici après son adoption. [Manifester son intérêt](../../tracks/register.qmd).
+
+*Le cours est enseigné en anglais.*

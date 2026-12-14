@@ -1,0 +1,8 @@
+---
+title: "Week 14. Research agenda and capstone presentations"
+---
+
+```{r}
+source("../R/site.R")
+week_page(14)
+```

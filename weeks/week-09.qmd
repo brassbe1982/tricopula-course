@@ -1,0 +1,8 @@
+---
+title: "Week 9. Joint attainment: thresholds, orthants and reports"
+---
+
+```{r}
+source("../R/site.R")
+week_page(9)
+```

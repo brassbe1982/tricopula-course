@@ -1,0 +1,12 @@
+---
+title: "New course: Joint Outcomes with Copula Regression in R"
+date: 2026-12-14
+categories: [announcement]
+description: "A master's elective, doctoral track and professional certificate on modelling three outcomes jointly, from cross-sections to panels and maps."
+---
+
+We are pleased to announce **Joint Outcomes with Copula Regression in R: Trivariate Distributional Models for Cross-sections, Panels and Maps**, a 14-week course built on the TriCopula R package.
+
+The course climbs the package's ladder: margins as distributional regressions and their copulas; estimation, inference and model choice; applications to Spanish manufacturing firms and to the joint attainment of economic, social and environmental thresholds; dynamic panels; and spatial risk maps. Twelve Quarto labs check every method on simulators with known truth.
+
+It is offered as a proposed master's elective, a doctoral research track and a professional certificate. It carries 3 credit hours and is being proposed to the College of Business at Al Ain University; dates and fees will be announced here once it is adopted. [Register interest](../../tracks/register.qmd).

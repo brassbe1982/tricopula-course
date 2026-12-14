@@ -1,0 +1,23 @@
+---
+title: "Register interest"
+description: "Be told when dates, fees and admission details are confirmed."
+toc: false
+---
+
+The course is being proposed to the College of Business at Al Ain University. Dates, fees and the admission route will be set once it is adopted. They will be announced here and in [News](../news/index.qmd).
+
+::: {.callout-cta}
+### Register your interest
+Email the course leader with your name, the track you are interested in (master's, doctoral or professional) and your organisation, if any. You will be told when dates, fees and admission are confirmed.
+
+[Email to register interest](mailto:Ibrahim.niankara@aau.ac.ae?subject=Joint%20Outcomes%20with%20Copula%20Regression%20course%20-%20registration%20of%20interest){.btn .btn-primary}
+
+:::
+
+## For organisations
+
+If you would like to sponsor a cohort of staff on the professional track, or to offer the course in your own programme, email <Ibrahim.niankara@aau.ac.ae> with "Partnership" in the subject, or see the [BRASS Digital Lab](https://brassbe1982-bdlweb.share.connect.posit.cloud/).
+
+## Privacy
+
+This site does not collect personal data and sets no tracking cookies. If you email to register interest, your message is handled under Al Ain University's privacy policy and is used only to tell you about this course.

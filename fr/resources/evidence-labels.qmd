@@ -1,0 +1,22 @@
+---
+title: "Étiquettes : chaque chiffre en porte une"
+description: "est, sim, truth, MC et diag : la discipline de preuve du cours."
+---
+
+Chaque chiffre du cours, sur une diapositive, dans une réponse de TP ou dans le rapport d'un étudiant, porte l'une de cinq étiquettes.
+
+| Étiquette | Sens | Exemple |
+|---|---|---|
+| [est]{.label-chip} | Une estimation sur données réelles, avec son écart-type | La corrélation partielle −0,45 de l'emploi et des salaires à production donnée pour 738 entreprises espagnoles (`plm::Snmesp`, 1990) |
+| [sim]{.label-chip} | Une entrée de simulation, ou une estimation sur données simulées | Tout coefficient ajusté sur `tc_regions` |
+| [truth]{.label-chip} | La vraie valeur d'un simulateur | La corrélation de copule 0,55 entre revenu et éducation dans `attr(tc_regions, "truth")` |
+| [MC]{.label-chip} | Un résumé de Monte Carlo, avec le nombre de réplications et la version | Couverture 0,86-0,91 du log des degrés de liberté de la copule à ν = 30, n = 1000 (campagne de la génération 1) |
+| [diag]{.label-chip} | Un diagnostic ou un test | Une p-valeur d'un test de la PIT, une statistique du rapport de vraisemblance, `tc_simplifying_test()` |
+
+## Les règles derrière les étiquettes
+
+- Ne jamais présenter un chiffre sim, truth ou MC comme l'estimation de quoi que ce soit dans le monde.
+- Un ajustement qui ne passe pas `tc_diagnostics()` n'est pas présenté comme une estimation ; on présente l'échec à la place.
+- Les intervalles de la dépendance de queue et des probabilités conjointes de queue tiennent compte du choix de la copule (bootstrap avec sélection).
+- Aucune donnée sous licence n'est utilisée ; les résultats qui en proviennent ne sont cités que sous forme agrégée, avec leur source.
+- Chaque semaine se termine par ce qu'elle n'affirme pas.

@@ -1,0 +1,8 @@
+---
+title: "Week 11. Panels II: changing dependence, country effects, transitions and resilience"
+---
+
+```{r}
+source("../R/site.R")
+week_page(11)
+```
